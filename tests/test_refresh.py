@@ -1,7 +1,7 @@
 import unittest
 from datetime import datetime, timezone
 
-from scripts.refresh import collect_models, keep_active, refresh_one
+from scripts.refresh import collect_models, keep_active, model_document, refresh_one
 
 
 NOW = datetime(2026, 12, 4, tzinfo=timezone.utc)
@@ -17,6 +17,10 @@ def openrouter_row(model, prompt="0", completion="0", **extra):
 
 
 class RefreshTests(unittest.TestCase):
+    def test_generated_catalog_links_back_to_the_root_readme(self):
+        document = model_document({}, ["openrouter"])
+        self.assertIn("](../README.md)", document)
+
     def test_openrouter_requires_the_documented_free_route_and_both_zero_prices(self):
         rows = [
             openrouter_row("vendor/valid:free"),

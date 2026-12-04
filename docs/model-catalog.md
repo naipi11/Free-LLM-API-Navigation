@@ -1,13 +1,13 @@
-# 零价模型目录
+# Zero-price model catalog
 
-本页来自渠道公开的官方 API，按渠道列出符合免费路由规则、文本输出且输入和输出价格均为零的模型。
-免费档额度、接入方式和工具费用见[渠道导航](README.md)。同一模型由多个渠道提供时会分别列出。公开目录核对不代表已发起推理调用。
+This catalog lists routes with text output, zero input and output prices, and documented free access in each provider's public API catalog.
+The [provider directory](../README.md) covers quotas, access requirements, and tool fees. The same model can appear under multiple providers. The sync checks public catalog data and records no inference results.
 
 ## OpenRouter
 
-[官方目录 API](https://openrouter.ai/api/v1/models) · [免费路由规则](https://openrouter.ai/collections/free-models/)
+[Official catalog API](https://openrouter.ai/api/v1/models) · [Free routes](https://openrouter.ai/collections/free-models/)
 
-最近一次成功读取于 2026-12-04（北京时间），匹配 13 项。
+Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 13.
 
 - `baidu/ernie-5.5-flash-preview:free`
 - `google/gemma-4-26b-a4b-it:free`
@@ -25,9 +25,9 @@
 
 ## Kilo Gateway
 
-[官方目录 API](https://ai-gateway.kilo.ai/api/v1/models) · [免费路由规则](https://kilo.ai/docs/gateway/usage-and-billing)
+[Official catalog API](https://ai-gateway.kilo.ai/api/v1/models) · [Free routes](https://kilo.ai/docs/gateway/usage-and-billing)
 
-最近一次成功读取于 2026-12-04（北京时间），匹配 10 项。
+Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 10.
 
 - `baidu/ernie-5.5-flash-preview:free`
 - `kilo-auto/free`
@@ -42,9 +42,9 @@
 
 ## BazaarLink
 
-[官方目录 API](https://api.bazaarlink.ai/v1/models) · [免费路由规则](https://bazaarlink.ai/en/docs)
+[Official catalog API](https://api.bazaarlink.ai/v1/models) · [Free routes](https://bazaarlink.ai/en/docs)
 
-最近一次成功读取于 2026-12-04（北京时间），匹配 7 项。
+Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 7.
 
 - `auto:free`
 - `deepseek/deepseek-flash-free:free`
@@ -56,9 +56,9 @@
 
 ## Vercel AI Gateway
 
-[官方目录 API](https://ai-gateway.vercel.sh/v1/models) · [零价促销](https://vercel.com/ai-gateway/models?features=free)
+[Official catalog API](https://ai-gateway.vercel.sh/v1/models) · [Zero-price promotions](https://vercel.com/ai-gateway/models?features=free)
 
-最近一次成功读取于 2026-12-04（北京时间），匹配 5 项。
+Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 5.
 
 - `nvidia/nemotron-3.5-lightning-free`
 - `recursive/flint-v1.1`
@@ -68,9 +68,9 @@
 
 ## Requesty
 
-[官方目录 API](https://router.requesty.ai/v1/models) · [免费路由规则](https://www.requesty.ai/models/free)
+[Official catalog API](https://router.requesty.ai/v1/models) · [Free routes](https://www.requesty.ai/models/free)
 
-最近一次成功读取于 2026-12-04（北京时间），匹配 4 项。
+Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 4.
 
 - `google/gemma-4-31b-it`
 - `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`
@@ -79,9 +79,9 @@
 
 ## xKiro
 
-[官方目录 API](https://api.xkiro.com/v1/models) · [免费档价格](https://docs.xkiro.com/models/pricing/)
+[Official catalog API](https://api.xkiro.com/v1/models) · [Free-tier pricing](https://docs.xkiro.com/models/pricing/)
 
-最近一次成功读取于 2026-12-04（北京时间），匹配 38 项。
+Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 38.
 
 - `cohere/aya-expanse-32b`
 - `cohere/aya-vision-32b`
@@ -124,9 +124,9 @@
 
 ## ExosAI
 
-[官方目录 API](https://api.exosai.tech/v1/catalog) · [免费路由规则](https://exosai.tech/free-ai-api)
+[Official catalog API](https://api.exosai.tech/v1/catalog) · [Free routes](https://exosai.tech/free-ai-api)
 
-最近一次成功读取于 2026-12-04（北京时间），匹配 4 项。
+Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 4.
 
 - `deepseek-4.1-flash-1017-fast:free`
 - `moonshotai/kimi-k3.1-pro:free`

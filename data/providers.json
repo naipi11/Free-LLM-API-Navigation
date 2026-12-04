@@ -1,0 +1,746 @@
+[
+  {
+    "id": "groq",
+    "name": "GroqCloud",
+    "group": "recurring",
+    "offer": "All three listed chat models are limited to 30 requests per minute, 1,000 requests per day, 8,000 tokens per minute, and 200,000 tokens per day at the organization level.",
+    "models": [
+      "openai/gpt-oss-120b",
+      "openai/gpt-oss-20b",
+      "qwen/qwen3.8-27b"
+    ],
+    "base_url": "https://api.groq.com/openai/v1",
+    "access": "OpenAI-compatible. Sign up for an API key and use the Free Plan.",
+    "sources": {
+      "Rate limits": "https://console.groq.com/docs/rate-limits",
+      "Quickstart": "https://console.groq.com/docs/quickstart"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "gemini",
+    "name": "Google Gemini API",
+    "group": "recurring",
+    "offer": "Standard text input and output are free for select models. Check AI Studio for your project's actual limits. Free-tier data terms vary by region.",
+    "models": [
+      "gemini-4-hydrogen",
+      "gemini-3.8-flash",
+      "gemini-3.6-flash",
+      "gemini-3.5-flash-lite"
+    ],
+    "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
+    "access": "Use the OpenAI-compatible endpoint or the native Google API. Use a free-tier project key in a supported region.",
+    "sources": {
+      "Pricing": "https://ai.google.dev/gemini-api/docs/pricing",
+      "Rate limits": "https://ai.google.dev/gemini-api/docs/rate-limits",
+      "Supported regions": "https://ai.google.dev/gemini-api/docs/available-regions",
+      "OpenAI compatibility": "https://ai.google.dev/gemini-api/docs/openai"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "openrouter",
+    "name": "OpenRouter",
+    "group": "recurring",
+    "offer": "Free routes are limited to 20 requests per minute. Accounts that have not purchased credits get 50 requests per day. Use a `:free` variant or `openrouter/free`.",
+    "models": [
+      "openrouter/free"
+    ],
+    "base_url": "https://openrouter.ai/api/v1",
+    "access": "OpenAI-compatible. Sign up for an API key.",
+    "sources": {
+      "Free models and rules": "https://openrouter.ai/collections/free-models/",
+      "Models API": "https://openrouter.ai/api/v1/models"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "cloudflare",
+    "name": "Cloudflare Workers AI",
+    "group": "recurring",
+    "offer": "Workers Free includes a shared allowance of 10,000 neurons per day, resetting at 00:00 UTC. Some resource-intensive models require Workers Paid.",
+    "models": [
+      "@cf/google/gemma-4-26b-a4b-it",
+      "@cf/openai/gpt-oss-20b",
+      "@cf/zai-org/glm-4.7-flash"
+    ],
+    "base_url": "https://api.cloudflare.com/client/v4/accounts/{ACCOUNT_ID}/ai/v1",
+    "access": "OpenAI-compatible. You need a Cloudflare account ID and an API token with Workers AI permissions.",
+    "sources": {
+      "Pricing": "https://developers.cloudflare.com/workers-ai/platform/pricing/",
+      "Free plan restrictions": "https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/",
+      "OpenAI compatibility": "https://developers.cloudflare.com/workers-ai/configuration/open-ai-compatibility/"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "bigmodel",
+    "name": "Zhipu BigModel (China)",
+    "group": "recurring",
+    "offer": "Input and output tokens are free for select Flash models. Check pricing individually for newer Flash models.",
+    "models": [
+      "glm-4.7-flash",
+      "glm-4.6v-flash",
+      "glm-z1-flash"
+    ],
+    "base_url": "https://open.bigmodel.cn/api/paas/v4",
+    "access": "OpenAI-compatible. Use a China site account and API key, and complete verification as required by the platform.",
+    "sources": {
+      "Model pricing": "https://docs.bigmodel.cn/cn/guide/start/pricing",
+      "Developer documentation": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "zai",
+    "name": "Z.ai (International)",
+    "group": "recurring",
+    "offer": "Input and output are free for all three example models. For GLM-5.3-Flash, cache storage is the free item.",
+    "models": [
+      "glm-4.7-flash",
+      "glm-4.5-flash",
+      "glm-4.6v-flash"
+    ],
+    "base_url": "https://api.z.ai/api/paas/v4",
+    "access": "OpenAI-compatible. Use a separate international site account and API key.",
+    "sources": {
+      "Model pricing": "https://docs.z.ai/guides/overview/pricing",
+      "Developer documentation": "https://docs.z.ai/guides/overview/quick-start"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "siliconflow",
+    "name": "SiliconFlow (China)",
+    "group": "recurring",
+    "offer": "The pricing table identifies the free models. Other models are billed by usage. Xing Preview models may move to a different pricing tier.",
+    "models": [
+      "XingChenAGI/Xing4.0-29B",
+      "XingChenAGI/Xing4.1-Preview",
+      "THUDM/GLM-Z1-9B-0414",
+      "tencent/Hunyuan-MT-7B"
+    ],
+    "base_url": "https://api.siliconflow.cn/v1",
+    "access": "OpenAI-compatible. Sign up and create an API key.",
+    "sources": {
+      "Model pricing": "https://siliconflow.cn/pricing",
+      "Quickstart": "https://docs.siliconflow.com/cn/userguide/quickstart"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "sambanova",
+    "name": "SambaNova Cloud",
+    "group": "recurring",
+    "offer": "The official free-tier rate-limit table lists two preview models, each with 20 requests per minute, 20 requests per day, and 200,000 tokens per day. The official rate limits and signup plans pages describe payment requirements differently.",
+    "models": [
+      "gpt-oss-120b",
+      "gemma-4-31B-it"
+    ],
+    "base_url": "https://api.sambanova.ai/v1",
+    "access": "OpenAI-compatible. The rate-limit documentation classifies accounts without a payment method as Free Tier. Confirm signup eligibility in the console.",
+    "sources": {
+      "Free-tier rate-limit table": "https://docs.sambanova.ai/docs/en/models/rate-limits",
+      "Setup documentation": "https://docs.sambanova.ai/docs/en/get-started/overview",
+      "Plans": "https://cloud.sambanova.ai/plans"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "kilo",
+    "name": "Kilo Gateway",
+    "group": "recurring",
+    "offer": "The official gateway permits anonymous access to free models, with 200 requests per hour per IP address. Select a specific free model or `kilo-auto/free`.",
+    "models": [
+      "kilo-auto/free"
+    ],
+    "base_url": "https://ai-gateway.kilo.ai/api/v1",
+    "access": "OpenAI-compatible. Follow the official instructions for anonymous access to free models or use an account API key. The public anonymous route returned a complete text response in verification.",
+    "sources": {
+      "Authentication and anonymous limits": "https://kilo.ai/docs/gateway/authentication",
+      "Billing": "https://kilo.ai/docs/gateway/usage-and-billing"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "requesty",
+    "name": "Requesty",
+    "group": "recurring",
+    "offer": "The free plan requires no payment card and includes 200 requests per day and 20 per minute. Free model availability changes with the catalog.",
+    "models": [],
+    "base_url": "https://router.requesty.ai/v1",
+    "access": "OpenAI-compatible. Sign up for an API key and copy a current route ID from the free model catalog.",
+    "sources": {
+      "Live free model catalog": "https://www.requesty.ai/models/free",
+      "Free plan terms": "https://www.requesty.ai/terms",
+      "Rate limits": "https://www.requesty.ai/blog/openrouter-free-models"
+    },
+    "verified_on": "2026-12-04",
+    "use_live_examples": true
+  },
+  {
+    "id": "bazaarlink",
+    "name": "BazaarLink",
+    "group": "recurring",
+    "offer": "Accounts without a top-up share 60 weighted units per day, with a default limit of 10 requests per minute. Long contexts consume more units, and web access is metered separately.",
+    "models": [
+      "auto:free"
+    ],
+    "base_url": "https://api.bazaarlink.ai/v1",
+    "access": "OpenAI-compatible. Sign up for an API key and use a `:free` variant or `auto:free`. If the account has a balance, check paid fallback settings. For text requests, you can set `X-Free-Fallback: false`.",
+    "sources": {
+      "Free usage rules and setup": "https://bazaarlink.ai/en/docs",
+      "Free model catalog": "https://bazaarlink.ai/free"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "vercel",
+    "name": "Vercel AI Gateway",
+    "group": "recurring",
+    "offer": "Each team receives $5 in monthly credits for eligible models. Purchasing credits moves the team to the paid tier. A few promotional routes also have zero prices. Teams must add a valid payment method.",
+    "models": [],
+    "base_url": "https://ai-gateway.vercel.sh/v1",
+    "access": "OpenAI-compatible. Add a valid payment method to your Vercel team before using free credits, then create an API key.",
+    "sources": {
+      "Pricing": "https://vercel.com/docs/ai-gateway/pricing",
+      "Free-tier eligible models": "https://vercel.com/ai-gateway/models?freeTier=true",
+      "Zero-priced models": "https://vercel.com/ai-gateway/models?features=free",
+      "Setup requirements": "https://vercel.com/docs/ai-gateway/getting-started"
+    },
+    "verified_on": "2026-12-04",
+    "use_live_examples": true
+  },
+  {
+    "id": "spark",
+    "name": "iFLYTEK Spark Lite",
+    "group": "recurring",
+    "offer": "Claim the free Lite API allowance. Check the console for your actual concurrency limit.",
+    "models": [
+      "lite"
+    ],
+    "base_url": "https://spark-api-open.xf-yun.com/v1",
+    "access": "OpenAI-compatible. Create an application in the iFLYTEK Open Platform and configure `APIPassword` as documented.",
+    "sources": {
+      "HTTP API": "https://www.xfyun.cn/doc/spark/HTTP%E8%B0%83%E7%94%A8%E6%96%87%E6%A1%A3.html",
+      "Spark API service": "https://www.xfyun.cn/services/sparkapi"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "modelscope",
+    "name": "ModelScope API-Inference",
+    "group": "recurring",
+    "offer": "Account holders who link an identity-verified Alibaba Cloud account can earn 200 + 50 Magicube points daily by signing in. Requests cost 0.5, 1, or 2 points depending on the model. The service is intended for evaluation.",
+    "models": [
+      "Qwen/Qwen3.5-35B-A3B"
+    ],
+    "base_url": "https://api-inference.modelscope.cn/v1",
+    "access": "OpenAI-compatible. Link an identity-verified Alibaba Cloud account and an email address as required by ModelScope, then use a ModelScope access token.",
+    "sources": {
+      "Usage limits": "https://www.modelscope.cn/docs/model-service/API-Inference/limits",
+      "Magicube points rules": "https://www.modelscope.cn/docs/magicube/intro",
+      "Setup documentation": "https://www.modelscope.cn/docs/model-service/API-Inference/intro"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "tokenharbor",
+    "name": "Token Harbor",
+    "group": "recurring",
+    "offer": "The free allowance follows a rolling seven-day period that starts with the first call. It applies to `:free` routes. Check the current catalog for eligible models.",
+    "models": [],
+    "base_url": "https://tokenharbor.ai/v1",
+    "access": "OpenAI-compatible. Sign up for an API key and copy a current free model ID. Official regional restrictions include mainland China, Hong Kong, and Macao.",
+    "sources": {
+      "Pricing": "https://tokenharbor.ai/pricing",
+      "Free allowance rules": "https://tokenharbor.ai/docs/billing/cashback",
+      "Quickstart": "https://tokenharbor.ai/docs/getting-started/quickstart",
+      "Regional restrictions": "https://tokenharbor.ai/faq"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "onomeo",
+    "name": "Onomeo",
+    "group": "recurring",
+    "offer": "Free models are limited to 10 requests per account and 20 requests per network per day. These allowances are separate from web activity rewards.",
+    "models": [],
+    "base_url": "https://onomeo.com/v1",
+    "access": "OpenAI-compatible. Sign up for an API key and copy a free model ID from the model page.",
+    "sources": {
+      "Help and allowances": "https://onomeo.com/zh/help",
+      "Model catalog": "https://onomeo.com/zh/models"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "cheapllm",
+    "name": "CheapLLM",
+    "group": "recurring",
+    "offer": "Free accounts have an hourly allowance. The current integration page lists 25,000 input and 5,000 output tokens. The terms guarantee a minimum of 5,000 input and 1,000 output tokens.",
+    "models": [
+      "deepseek-v4.1-flash-1017"
+    ],
+    "base_url": "https://cheapllm.shop/v1",
+    "access": "OpenAI-compatible. Create an account and API key, then check the allowance and model list.",
+    "sources": {
+      "Homepage announcement": "https://cheapllm.shop/zh/",
+      "Terms": "https://cheapllm.shop/zh/terms/",
+      "Setup and current allowance": "https://cheapllm.shop/integrations"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "zro",
+    "name": "Zro (MoonMath)",
+    "group": "recurring",
+    "offer": "DeepSeek V4.1 Flash has a daily free allowance. The free tier may retain request contents and logs.",
+    "models": [
+      "deepseek-v4.1-flash"
+    ],
+    "base_url": "https://zro.moonmath.ai/v1",
+    "access": "OpenAI-compatible. Sign up and create an API key. Check your account for the actual allowance.",
+    "sources": {
+      "Pricing": "https://zro.moonmath.ai/pricing",
+      "Quickstart": "https://zro.moonmath.ai/docs/quickstart"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "aion",
+    "name": "Aion Labs",
+    "group": "recurring",
+    "offer": "The account-level free allowance includes 15 requests per minute, 20,000 tokens per minute, and 20,000 tokens per day after card verification. The example model has standard usage prices outside the free allowance.",
+    "models": [
+      "aion-labs/aion-3.5-mini"
+    ],
+    "base_url": "https://api.aionlabs.ai/v1",
+    "access": "OpenAI-compatible. Activate the free allowance under Billing by verifying a payment card. The provider states that verification does not charge the card.",
+    "sources": {
+      "Free-tier rate limits": "https://www.aionlabs.ai/docs/rate-limits/",
+      "Plans and pricing": "https://www.aionlabs.ai/pricing/",
+      "Model list": "https://www.aionlabs.ai/docs/models/"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "experiential",
+    "name": "Experiential Labs",
+    "group": "recurring",
+    "offer": "The free core models share limits of 10 requests per minute, 250,000 tokens per minute, and 1 million input and output tokens per day (UTC). The provider says the temporary $1 card verification charge is refunded to the original payment method.",
+    "models": [],
+    "base_url": "https://api.experientiallabs.ai/v1",
+    "access": "OpenAI-compatible. Free and promotional models require a temporary $1 card verification charge that the provider says it refunds.",
+    "sources": {
+      "Current setup and limits": "https://www.experientiallabs.ai/setup",
+      "Model catalog": "https://platform.experientiallabs.ai/models"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "orcarouter",
+    "name": "OrcaRouter",
+    "group": "recurring",
+    "offer": "A free automatic router and rotating free models are available to eligible accounts. New users should check the current GitHub account requirements for the free tier.",
+    "models": [
+      "orcarouter/free",
+      "deepseek/deepseek-v4.1-flash-free"
+    ],
+    "base_url": "https://api.orcarouter.ai/v1",
+    "access": "OpenAI-compatible. Use an API key from your OrcaRouter account.",
+    "sources": {
+      "Free models and eligibility": "https://www.orcarouter.ai/offers",
+      "Service homepage": "https://www.orcarouter.ai/",
+      "Example model": "https://www.orcarouter.ai/models/deepseek-v4.1-flash-free"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "typhoon",
+    "name": "SCB 10X Typhoon",
+    "group": "evaluation",
+    "offer": "Free API access for research. The official limits are 5 requests per second and 200 requests per minute.",
+    "models": [
+      "typhoon-v2.5-30b-a3b-instruct",
+      "typhoon-v2.1-12b-instruct"
+    ],
+    "base_url": "https://api.opentyphoon.ai/v1",
+    "access": "OpenAI-compatible. Sign up for an API key and follow the research-use terms.",
+    "sources": {
+      "Eligibility": "https://docs.opentyphoon.ai/en/faq/",
+      "Usage limits": "https://docs.opentyphoon.ai/en/rate-limits/",
+      "Quickstart": "https://docs.opentyphoon.ai/en/quickstart/"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "cohere",
+    "name": "Cohere",
+    "group": "evaluation",
+    "offer": "Evaluation keys allow 1,000 total API calls per month, with separate per-minute model limits. Production use requires a production key.",
+    "models": [
+      "command-a-plus-05-2026",
+      "command-a-03-2025"
+    ],
+    "base_url": "https://api.cohere.ai/compatibility/v1",
+    "access": "Use the OpenAI-compatible endpoint or Cohere's native API. Sign up for an evaluation key and follow Cohere's evaluation terms.",
+    "sources": {
+      "Limits and models": "https://docs.cohere.com/v1/docs/rate-limits",
+      "Evaluation and production": "https://docs.cohere.com/docs/going-live",
+      "OpenAI compatibility": "https://docs.cohere.com/docs/compatibility-api"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "nvidia",
+    "name": "NVIDIA API Catalog / NIM",
+    "group": "evaluation",
+    "offer": "Members of the NVIDIA Developer Program can access hosted preview APIs for prototyping at no cost. Check your account dashboard for available models and limits.",
+    "models": [
+      "minimaxai/minimax-m3.1-flash",
+      "moonshotai/kimi-k3.1-pro",
+      "nvidia/nemotron-3.5-super-vl-120b-a12b"
+    ],
+    "base_url": "https://integrate.api.nvidia.com/v1",
+    "access": "OpenAI-compatible. Join the developer program, choose a model with a hosted API, and generate an API key.",
+    "sources": {
+      "Free prototyping": "https://docs.api.nvidia.com/nim/docs/run-anywhere",
+      "Model APIs": "https://docs.api.nvidia.com/nim/reference/llm-apis",
+      "Preview model card": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "cerebras",
+    "name": "Cerebras Inference",
+    "group": "evaluation",
+    "offer": "New users get a $5 trial valid for 30 days. Access ends when the credits run out or expire. A verified payment method is required.",
+    "models": [
+      "gpt-oss-120b"
+    ],
+    "base_url": "https://api.cerebras.ai/v1",
+    "access": "OpenAI-compatible. Sign up and confirm the terms of the trial.",
+    "sources": {
+      "Trial limits": "https://inference-docs.cerebras.ai/support/rate-limits",
+      "Quickstart": "https://inference-docs.cerebras.ai/quickstart"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "tencent-tokenhub",
+    "name": "Tencent Cloud TokenHub",
+    "group": "promotion",
+    "offer": "The official documentation lists 1 million free tokens for language and multimodal models, valid for one year. Confirm the actual model allowances in the primary account. Service stops when the allowance is exhausted if postpaid billing stays disabled. New users can claim the current offer through 2026-12-31. Credits already granted have their own expiration dates.",
+    "models": [
+      "hy3",
+      "hy4",
+      "hy4-flash"
+    ],
+    "base_url": "https://tokenhub.tencentmaas.com/v1",
+    "access": "OpenAI-compatible. Activate TokenHub, create an API key, and check current models and remaining credits.",
+    "sources": {
+      "New-user offer": "https://cloud.tencent.com/document/product/1823/130053",
+      "API and models": "https://cloud.tencent.com/document/product/1823/130079"
+    },
+    "verified_on": "2026-12-04",
+    "expires_at": "2027-01-01T00:00:00+08:00"
+  },
+  {
+    "id": "baidu-aistudio",
+    "name": "Baidu PaddlePaddle AI Studio",
+    "group": "evaluation",
+    "offer": "Each developer receives 1 million free tokens. Models deduct from the allowance at different rates. Once it runs out, buy more tokens under the platform's terms.",
+    "models": [
+      "deepseek-v3",
+      "deepseek-r1"
+    ],
+    "base_url": "https://aistudio.baidu.com/llm/lmapi/v3",
+    "access": "OpenAI-compatible. Use a personal access token and query `/models` to get model IDs available to your account.",
+    "sources": {
+      "Official allowance and API documentation": "https://ai.baidu.com/ai-doc/AISTUDIO/rm344erns"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "vertex-express",
+    "name": "Google Cloud Gemini Enterprise Agent Platform Express Mode",
+    "group": "evaluation",
+    "offer": "Eligible new Google Cloud users get 90 days of free express mode access for supported APIs with available quota.",
+    "models": [],
+    "base_url": "https://aiplatform.googleapis.com/v1/publishers/google/models",
+    "access": "Use the native Google Cloud REST API. Follow the official setup guide to request an express mode API key. The URL shown is the publisher models path.",
+    "sources": {
+      "Express mode and free-tier eligibility": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview?hl=en"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "nebius-builder",
+    "name": "Nebius Token Factory Builders",
+    "group": "evaluation",
+    "offer": "Approved Builders applicants get $25 in Token Factory credits, valid for 90 days after issuance.",
+    "models": [],
+    "base_url": "https://api.tokenfactory.nebius.com/v1",
+    "access": "OpenAI-compatible. Apply and complete eligibility verification, then check the console for models and credits.",
+    "sources": {
+      "Application terms": "https://nebius.com/builders-terms-and-conditions",
+      "Developer documentation": "https://docs.tokenfactory.nebius.com/quickstart"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "reflection",
+    "name": "Reflection API",
+    "group": "promotion",
+    "offer": "The public beta is free. The allowance resets at midnight Pacific time each day. Check your account for the day's quota.",
+    "models": [
+      "beam"
+    ],
+    "base_url": "https://api.reflection.ai/openai/v1",
+    "access": "OpenAI-compatible. Sign up for Reflection and generate an API key.",
+    "sources": {
+      "Public beta pricing": "https://reflection.ai/legal/beta-pricing-information",
+      "Developer documentation": "https://developers.reflection.ai/"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "internai",
+    "name": "Intern InkStone",
+    "group": "promotion",
+    "offer": "The official pricing documentation lists three models that are currently free for a limited time. Check platform announcements and the console for changes.",
+    "models": [
+      "intern-s2",
+      "Atria-Dawn-Preview",
+      "Agents-A1"
+    ],
+    "base_url": "https://discovery-api.intern-ai.org.cn/v1",
+    "access": "Create an API key in your platform account and follow the Intern InkStone documentation to select the appropriate model.",
+    "sources": {
+      "Model limits and pricing": "https://discovery.intern-ai.org.cn/token-plan/home?dockey=04-model-limits-and-pricing.md&tabIndex=3",
+      "Setup documentation": "https://discovery.intern-ai.org.cn/token-plan/home?dockey=07-agent-tools.md"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "xkiro",
+    "name": "xKiro",
+    "group": "recurring",
+    "offer": "Free accounts start with 500,000 tokens per day. Completing the provider's verification raises the allowance to 1 million tokens per day. It resets at 00:00 UTC.",
+    "models": [
+      "qwen/qwen3.8-max:free",
+      "qwen/qwen3-coder-plus:free"
+    ],
+    "base_url": "https://api.xkiro.com/v1",
+    "access": "OpenAI-compatible. Sign up and create an API key, then filter for models eligible for the Free tier.",
+    "sources": {
+      "Plans": "https://docs.xkiro.com/guides/pricing/",
+      "Usage limits": "https://docs.xkiro.com/api/rate-limits/",
+      "Model eligibility": "https://docs.xkiro.com/models/tiers/"
+    },
+    "verified_on": "2026-12-04",
+    "use_live_examples": true
+  },
+  {
+    "id": "amd-radeon",
+    "name": "AMD Radeon Token Factory (China)",
+    "group": "recurring",
+    "offer": "Free for personal development or experimentation. The daily account limit is measured in points and resets at 00:00 Beijing time. AMD prohibits forwarding the API to third parties through a gateway or pooling keys from multiple users.",
+    "models": [
+      "DeepSeek-V4-Flash"
+    ],
+    "base_url": "https://developer.amd.com.cn/radeon/api/v1",
+    "access": "OpenAI-compatible. Sign up for an AMD developer account and get a Radeon API key.",
+    "sources": {
+      "Free usage rules and API": "https://amd-aim.github.io/radeon-cloud-docs/guides/token-factory/",
+      "Model API documentation (Chinese)": "https://amd-aim.github.io/radeon-cloud-docs/zh-cn/guides/model-apis/",
+      "Terms": "https://amd-aim.github.io/radeon-cloud-docs/api/terms/"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "moark",
+    "name": "Moark",
+    "group": "evaluation",
+    "offer": "The default free trial access token requires no resource purchase and is subject to daily limits. The account console shows which models are available for evaluation.",
+    "models": [],
+    "base_url": "https://moark.com/v1",
+    "access": "OpenAI-compatible. Sign up and select the free trial access token.",
+    "sources": {
+      "Access tokens and free eligibility": "https://www.moark.com/docs/account/access-token",
+      "Setup instructions": "https://www.moark.com/docs/integrations/Development-Tools/Codex"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "xfyun-maas",
+    "name": "iFLYTEK Astron MaaS",
+    "group": "promotion",
+    "offer": "The year-end promotion offers 1 billion tokens for Spark X2.6. It started on 2026-11-17. Check the promotion page for claim eligibility and deadlines.",
+    "models": [
+      "spark-x2.6"
+    ],
+    "base_url": "https://maas-api.cn-huabei-1.xf-yun.com/v2",
+    "access": "OpenAI Chat Completions. Sign up and claim the promotional allowance, then create an API key.",
+    "sources": {
+      "iFLYTEK year-end promotion": "https://www.xfyun.cn/activities/promotion",
+      "Official setup documentation": "https://maas.xfyun.cn/doc/"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "exosai",
+    "name": "ExosAI",
+    "group": "recurring",
+    "offer": "Eligible routes are marked free in the public catalog, have zero input and output prices, and are not under maintenance. Known free chat routes are currently limited to 15 requests per minute, with separate token limits by model.",
+    "models": [
+      "deepseek-4.1-flash-1017-fast:free",
+      "moonshotai/kimi-k3.1-pro:free",
+      "qwen/qwen3.8-27b:free",
+      "z-ai/glm-5.3:free"
+    ],
+    "base_url": "https://api.exosai.tech/v1",
+    "access": "OpenAI-compatible. Sign up and create an API key, then verify the actual prices and billing fields in the catalog.",
+    "sources": {
+      "Free policy": "https://exosai.tech/free-ai-api",
+      "Rate limits": "https://docs.exosai.tech/rate-limits",
+      "Machine-readable catalog": "https://api.exosai.tech/v1/catalog"
+    },
+    "verified_on": "2026-12-04",
+    "use_live_examples": true
+  },
+  {
+    "id": "tokenrouter",
+    "name": "TokenRouter",
+    "group": "recurring",
+    "offer": "The official model card currently lists $0 for input and output. Quotas and account eligibility are unpublished. Check your dashboard before calling the API.",
+    "models": [
+      "deepseek/deepseek-v4.1-flash-1017-free"
+    ],
+    "base_url": "https://api.tokenrouter.com/v1",
+    "access": "OpenAI-compatible. Sign up for a platform API key.",
+    "sources": {
+      "Free model card": "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/",
+      "Model catalog": "https://www.tokenrouter.com/models/"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "alibaba-cn",
+    "name": "Alibaba Cloud Model Studio (China)",
+    "group": "evaluation",
+    "offer": "Identity-verified users activating the service for the first time in the Beijing region can get 90-day allowances for select models. Check each model separately. To stop overage billing, enable the setting that stops requests when the free allowance runs out.",
+    "models": [
+      "qwen-mt-uni",
+      "qwen-vl-ocr-2024-10-28"
+    ],
+    "base_url": "https://dashscope.aliyuncs.com/compatible-mode/v1",
+    "access": "OpenAI-compatible. Activate Model Studio, create an API key for the Beijing region, and confirm that your model supports the compatible endpoint.",
+    "sources": {
+      "New-user allowance rules": "https://help.aliyun.com/zh/model-studio/new-free-quota",
+      "Example model allowance": "https://help.aliyun.com/zh/model-studio/qwen-mt-uni",
+      "Model pricing": "https://help.aliyun.com/zh/model-studio/model-pricing"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "baidu-qianfan",
+    "name": "Baidu AI Cloud Qianfan",
+    "group": "evaluation",
+    "offer": "New users get 1 million tokens per eligible model on activation, valid for three months and applicable to online inference.",
+    "models": [
+      "ernie-4.5-turbo-128k"
+    ],
+    "base_url": "https://qianfan.baidubce.com/v2",
+    "access": "OpenAI-compatible. Activate Qianfan, then request and use an API key as described in the model service documentation.",
+    "sources": {
+      "New-user free allowance": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
+      "Current models": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "volcengine-ark",
+    "name": "Volcengine Ark",
+    "group": "evaluation",
+    "offer": "The platform grants free inference credits per model. Check the primary account console for eligible models and remaining credits. Free Tokens Only Mode uses just the granted allowance.",
+    "models": [],
+    "base_url": "https://ark.cn-beijing.volces.com/api/v3",
+    "access": "OpenAI-compatible. Sign up for Volcengine, then follow the console instructions for configuring an API key and a model or endpoint ID.",
+    "sources": {
+      "Free inference allowance": "https://docs.volcengine.com/docs/ark/free-inference-quota?lang=zh",
+      "Free Tokens Only Mode": "https://docs.volcengine.com/docs/ark/free-tokens-only-mode?lang=zh"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "kimi-cn",
+    "name": "Moonshot AI Kimi API (China)",
+    "group": "evaluation",
+    "offer": "New users who sign up with a mainland China phone number and complete identity verification can claim a ¥15 trial voucher valid for three months. The voucher does not apply to Kimi K3.",
+    "models": [],
+    "base_url": "https://api.moonshot.cn/v1",
+    "access": "OpenAI-compatible. Sign up and complete identity verification, then create an API key. Check your voucher balance and eligible models first.",
+    "sources": {
+      "Free trial": "https://www.kimi.com/help/kimi-api/api-free-trial",
+      "Setup documentation": "https://platform.moonshot.cn/docs/guide/start-using-kimi-api"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "sensenova",
+    "name": "SenseTime SenseNova Token Plan (Public Beta)",
+    "group": "promotion",
+    "offer": "The SenseNova site currently lists a free public beta at $0 per month. Check your dashboard for the models and usage limits available to your account. The subscription on SenseTime's separate mainland China commercial site is a different service.",
+    "models": [
+      "sensenova-6.8-flash",
+      "sensenova-6.8-flash-lite"
+    ],
+    "base_url": "https://token.sensenova.ai/v1",
+    "access": "OpenAI-compatible. Sign up on the public beta site, then create an API key.",
+    "sources": {
+      "Public beta plan": "https://www.sensenova.ai/token-plan",
+      "Official signup": "https://platform.sensenova.ai/",
+      "Setup documentation": "https://github.com/OpenSenseNova/SenseNova-Skills/blob/main/INSTALL_CN.md"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "beatapi",
+    "name": "BeatAPI",
+    "group": "recurring",
+    "offer": "Three dedicated `-free` text model IDs have no token charges. After signing up, an API key with default access to the free group can make one successful call per minute with a zero account balance.",
+    "models": [
+      "deepseek-v4.1-flash-free",
+      "glm-5.3-flash-free",
+      "hy4-flash-free"
+    ],
+    "base_url": "https://direct.beatapi.io/v1",
+    "access": "OpenAI-compatible. Sign up and create an API key with the default `auto` group or access to the free group.",
+    "sources": {
+      "Current free models": "https://docs.beatapi.io/free-models",
+      "Text API": "https://docs.beatapi.io/text-api",
+      "Public catalog": "https://api.beatapi.io/v1/text/models"
+    },
+    "verified_on": "2026-12-04"
+  },
+  {
+    "id": "aihubmix",
+    "name": "AIHubMix",
+    "group": "evaluation",
+    "offer": "New accounts get 10 trial requests shared across select free models, with no payment card required. A $1 top-up unlocks a separate daily allowance.",
+    "models": [
+      "agents-a1-free",
+      "coding-glm-5.3-flash-free",
+      "coding-kimi-k3-free"
+    ],
+    "base_url": "https://aihubmix.com/v1",
+    "access": "OpenAI-compatible. Sign up for an API key and copy a model ID from the free catalog.",
+    "sources": {
+      "Free plan and current catalog": "https://aihubmix.com/models/free",
+      "Official documentation": "https://docs.aihubmix.com/"
+    },
+    "verified_on": "2026-12-04"
+  }
+]

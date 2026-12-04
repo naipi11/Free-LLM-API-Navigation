@@ -1,8 +1,8 @@
-name: 每日更新免费模型
+name: Refresh free model catalog
 
 on:
   schedule:
-    # 北京时间 09:17
+    # 01:17 UTC (09:17 UTC+08:00)
     - cron: '17 1 * * *'
   workflow_dispatch:
 
@@ -10,23 +10,23 @@ permissions:
   contents: write
 
 concurrency:
-  group: 每日模型目录
+  group: daily-model-catalog
   cancel-in-progress: false
 
 jobs:
   refresh:
-    name: 读取并更新官方目录
+    name: Sync and publish official catalogs
     if: github.ref_name == github.event.repository.default_branch
     runs-on: ubuntu-latest
     timeout-minutes: 8
     steps:
-      - name: 检出仓库
+      - name: Check out the repository
         uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
-      - name: 设置 Python
+      - name: Set up Python
         uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
         with:
           python-version: '3.12'
-      - name: 核对并发布模型目录
+      - name: Verify and publish the model catalog
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
@@ -40,15 +40,15 @@ jobs:
             result=0
             python scripts/refresh.py || result=$?
             python scripts/refresh.py --check
-            git add -- README.md 模型目录.md 数据/模型目录.json
+            git add -- README.md docs/model-catalog.md data/model-catalog.json
             if git diff --cached --quiet; then
               exit "$result"
             fi
             git diff --cached --check
-            git commit -m '更新免费模型目录'
+            git commit -m 'Refresh free model catalog'
             if git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"; then
               exit "$result"
             fi
-            echo "第 $attempt 次写回未成功，将重新读取默认分支。"
+            echo "Push attempt $attempt failed. Fetching the default branch before retrying."
           done
           exit 1
