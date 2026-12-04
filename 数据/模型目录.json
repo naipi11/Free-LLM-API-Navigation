@@ -1,0 +1,280 @@
+{
+  "bazaarlink": {
+    "checked_on": "2026-12-04",
+    "models": [
+      {
+        "id": "auto:free"
+      },
+      {
+        "id": "deepseek/deepseek-flash-free:free"
+      },
+      {
+        "id": "deepseek/deepseek-v4-flash-0731free:free"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning-free:free"
+      },
+      {
+        "id": "qwen/qwen3.7-flash:free"
+      },
+      {
+        "id": "reflection/beam-contributor:free"
+      },
+      {
+        "id": "stealth/glyph-cluster:free"
+      }
+    ]
+  },
+  "exosai": {
+    "checked_on": "2026-12-04",
+    "models": [
+      {
+        "id": "deepseek-4.1-flash-1017-fast:free"
+      },
+      {
+        "id": "moonshotai/kimi-k3.1-pro:free"
+      },
+      {
+        "id": "qwen/qwen3.8-27b:free"
+      },
+      {
+        "id": "z-ai/glm-5.3:free"
+      }
+    ]
+  },
+  "kilo": {
+    "checked_on": "2026-12-04",
+    "models": [
+      {
+        "id": "baidu/ernie-5.5-flash-preview:free"
+      },
+      {
+        "id": "kilo-auto/free"
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free"
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning:free"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free"
+      },
+      {
+        "id": "particle-ai/particle-1:free"
+      },
+      {
+        "id": "recursive/flint-v1.1:free"
+      },
+      {
+        "id": "scaledown/toolcall:free"
+      }
+    ]
+  },
+  "openrouter": {
+    "checked_on": "2026-12-04",
+    "models": [
+      {
+        "id": "baidu/ernie-5.5-flash-preview:free"
+      },
+      {
+        "id": "google/gemma-4-26b-a4b-it:free"
+      },
+      {
+        "id": "google/gemma-4-31b-it:free"
+      },
+      {
+        "id": "liquid/lfm-3-1.7b:free"
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b:free"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning:free"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-super-vl:free"
+      },
+      {
+        "id": "openrouter/free"
+      },
+      {
+        "id": "particle-ai/particle-1:free"
+      },
+      {
+        "id": "recursive/flint-v1.1:free"
+      },
+      {
+        "id": "scaledown/toolcall:free"
+      },
+      {
+        "id": "~recursive/flint-latest:free"
+      }
+    ]
+  },
+  "requesty": {
+    "checked_on": "2026-12-04",
+    "models": [
+      {
+        "id": "google/gemma-4-31b-it"
+      },
+      {
+        "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning"
+      },
+      {
+        "id": "nvidia/nemotron-3-ultra-550b-a55b"
+      },
+      {
+        "id": "nvidia/nemotron-3.5-lightning-30b-a3b"
+      }
+    ]
+  },
+  "vercel": {
+    "checked_on": "2026-12-04",
+    "models": [
+      {
+        "id": "nvidia/nemotron-3.5-lightning-free"
+      },
+      {
+        "id": "recursive/flint-v1.1"
+      },
+      {
+        "id": "reflection/beam-contributor"
+      },
+      {
+        "id": "scaledown/toolcall"
+      },
+      {
+        "id": "stealth/glyph-cluster"
+      }
+    ]
+  },
+  "xkiro": {
+    "checked_on": "2026-12-04",
+    "models": [
+      {
+        "id": "cohere/aya-expanse-32b"
+      },
+      {
+        "id": "cohere/aya-vision-32b"
+      },
+      {
+        "id": "cohere/command-a"
+      },
+      {
+        "id": "cohere/command-a-plus"
+      },
+      {
+        "id": "cohere/command-a-reasoning"
+      },
+      {
+        "id": "cohere/command-a-translate"
+      },
+      {
+        "id": "cohere/command-a-vision"
+      },
+      {
+        "id": "cohere/command-r-08-2024"
+      },
+      {
+        "id": "cohere/command-r-plus-08-2024"
+      },
+      {
+        "id": "cohere/command-r7b-12-2024"
+      },
+      {
+        "id": "cohere/north-mini-code"
+      },
+      {
+        "id": "cohere/north-small-translate"
+      },
+      {
+        "id": "cohere/tiny-aya-earth"
+      },
+      {
+        "id": "cohere/tiny-aya-fire"
+      },
+      {
+        "id": "cohere/tiny-aya-global"
+      },
+      {
+        "id": "cohere/tiny-aya-water"
+      },
+      {
+        "id": "qwen/qwen-plus-2025-07-28:free"
+      },
+      {
+        "id": "qwen/qwen3-coder-plus:free"
+      },
+      {
+        "id": "qwen/qwen3-max:free"
+      },
+      {
+        "id": "qwen/qwen3-omni-flash:free"
+      },
+      {
+        "id": "qwen/qwen3-vl-plus:free"
+      },
+      {
+        "id": "qwen/qwen3.5-397b-a17b:free"
+      },
+      {
+        "id": "qwen/qwen3.5-flash:free"
+      },
+      {
+        "id": "qwen/qwen3.5-omni-flash:free"
+      },
+      {
+        "id": "qwen/qwen3.5-omni-plus:free"
+      },
+      {
+        "id": "qwen/qwen3.5-plus:free"
+      },
+      {
+        "id": "qwen/qwen3.6-27b:free"
+      },
+      {
+        "id": "qwen/qwen3.6-35b-a3b:free"
+      },
+      {
+        "id": "qwen/qwen3.6-max-preview:free"
+      },
+      {
+        "id": "qwen/qwen3.6-plus:free"
+      },
+      {
+        "id": "qwen/qwen3.7-flash:free"
+      },
+      {
+        "id": "qwen/qwen3.7-max:free"
+      },
+      {
+        "id": "qwen/qwen3.7-plus:free"
+      },
+      {
+        "id": "qwen/qwen3.8-max-preview:free"
+      },
+      {
+        "id": "qwen/qwen3.8-max:free"
+      },
+      {
+        "id": "qwen/qwen3.8-omni-flash:free"
+      },
+      {
+        "id": "sensenova/sensenova-6.8-flash-lite"
+      },
+      {
+        "id": "stealth/big-pickle"
+      }
+    ]
+  }
+}

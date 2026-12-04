@@ -1,0 +1,54 @@
+name: 每日更新免费模型
+
+on:
+  schedule:
+    # 北京时间 09:17
+    - cron: '17 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: 每日模型目录
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    name: 读取并更新官方目录
+    if: github.ref_name == github.event.repository.default_branch
+    runs-on: ubuntu-latest
+    timeout-minutes: 8
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+      - name: 设置 Python
+        uses: actions/setup-python@ece7cb06caefa5fff74198d8649806c4678c61a1 # v6
+        with:
+          python-version: '3.12'
+      - name: 核对并发布模型目录
+        env:
+          DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+        run: |
+          set -euo pipefail
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          for attempt in 1 2 3; do
+            git fetch --no-tags origin "$DEFAULT_BRANCH"
+            git reset --hard FETCH_HEAD
+            python -m unittest discover -s tests -v
+            result=0
+            python scripts/refresh.py || result=$?
+            python scripts/refresh.py --check
+            git add -- README.md 模型目录.md 数据/模型目录.json
+            if git diff --cached --quiet; then
+              exit "$result"
+            fi
+            git diff --cached --check
+            git commit -m '更新免费模型目录'
+            if git push origin "HEAD:refs/heads/$DEFAULT_BRANCH"; then
+              exit "$result"
+            fi
+            echo "第 $attempt 次写回未成功，将重新读取默认分支。"
+          done
+          exit 1
