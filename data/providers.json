@@ -593,19 +593,21 @@
     "id": "exosai",
     "name": "ExosAI",
     "group": "recurring",
-    "offer": "Eligible routes are marked free in the public catalog, have zero input and output prices, and are not under maintenance. Known free chat routes are currently limited to 15 requests per minute, with separate token limits by model.",
+    "offer": "The public pricing feed lists eligible OpenAI-compatible chat routes with a :free suffix at zero cost per request for the default group. Availability and rate limits depend on the account and model.",
     "models": [
       "deepseek-4.1-flash-1017-fast:free",
+      "deepseek-v4.1-flash:free",
       "moonshotai/kimi-k3.1-pro:free",
       "qwen/qwen3.8-27b:free",
       "z-ai/glm-5.3:free"
     ],
     "base_url": "https://api.exosai.tech/v1",
-    "access": "OpenAI-compatible. Sign up and create an API key, then verify the actual prices and billing fields in the catalog.",
+    "access": "OpenAI-compatible. Sign up and create an API key. Check model access and rate limits for your account.",
     "sources": {
-      "Free policy": "https://exosai.tech/free-ai-api",
+      "Pricing": "https://exosai.tech/pricing",
+      "Free billing": "https://docs.exosai.tech/credits-and-billing",
       "Rate limits": "https://docs.exosai.tech/rate-limits",
-      "Machine-readable catalog": "https://api.exosai.tech/v1/catalog"
+      "Public pricing feed": "https://api.exosai.tech/api/pricing"
     },
     "verified_on": "2026-12-04",
     "use_live_examples": true

@@ -93,18 +93,40 @@ class RefreshTests(unittest.TestCase):
         ]
         self.assertEqual(collect_models("requesty", {"data": rows}, NOW), [{"id": "a/free"}])
 
-    def test_exosai_excludes_metered_free_suffix_and_maintenance(self):
+    def test_exosai_requires_free_suffix_public_chat_access_and_zero_request_price(self):
         row = {
-            "capabilities": {"chat": True}, "access": {"billing_mode": "free", "min_balance_usd": 0},
-            "deprecated": False, "maintenance": False,
-            "pricing": {"inputPer1M": 0, "outputPer1M": 0, "known": True, "basis": "explicit"},
+            "quota_type": 1, "model_price": 0, "enable_groups": ["default"],
+            "supported_endpoint_types": ["openai"],
         }
         rows = [
-            {**row, "id": "ready:free"},
-            {**row, "id": "down:free", "maintenance": True},
-            {**row, "id": "metered:free", "access": {"billing_mode": "metered", "min_balance_usd": 0}},
+            {**row, "model_name": "ready:free"},
+            {**row, "model_name": "untagged"},
+            {**row, "model_name": "paid:free", "model_price": 1},
+            {**row, "model_name": "metered:free", "quota_type": 0},
+            {**row, "model_name": "tiered:free", "billing_mode": "tiered_expr", "billing_expr": "p * 2"},
+            {**row, "model_name": "private:free", "enable_groups": ["premium"]},
+            {**row, "model_name": "image:free", "supported_endpoint_types": ["image-generation"]},
         ]
-        self.assertEqual(collect_models("exosai", {"data": rows}, NOW), [{"id": "ready:free"}])
+        self.assertEqual(collect_models("exosai", {"success": True, "data": rows}, NOW), [{"id": "ready:free"}])
+        with self.assertRaises(ValueError):
+            collect_models("exosai", {"success": False, "data": rows}, NOW)
+
+    def test_exosai_invalid_pricing_preserves_snapshot_but_valid_paid_catalog_clears_it(self):
+        previous = {"checked_on": "2026-12-03", "models": [{"id": "model:free"}]}
+        paid = {
+            "model_name": "model:free", "quota_type": 1, "model_price": 1,
+            "enable_groups": ["default"], "supported_endpoint_types": ["openai"],
+        }
+        for malformed in ({"model_price": None}, {"quota_type": "1"}):
+            with self.subTest(fields=malformed):
+                snapshot, error = refresh_one("exosai", previous, NOW, lambda _url: {
+                    "success": True, "data": [{**paid, **malformed}],
+                })
+                self.assertEqual(snapshot, previous)
+                self.assertTrue(error)
+        snapshot, error = refresh_one("exosai", previous, NOW, lambda _url: {"success": True, "data": [paid]})
+        self.assertEqual(snapshot, {"checked_on": "2026-12-04", "models": []})
+        self.assertIsNone(error)
 
     def test_expiration_boundary_is_inclusive(self):
         rows = [

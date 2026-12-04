@@ -26,7 +26,7 @@ FEEDS = {
     "vercel": ("Vercel AI Gateway", "https://ai-gateway.vercel.sh/v1/models", "[Zero-price promotions](https://vercel.com/ai-gateway/models?features=free)"),
     "requesty": ("Requesty", "https://router.requesty.ai/v1/models", "[Free routes](https://www.requesty.ai/models/free)"),
     "xkiro": ("xKiro", "https://api.xkiro.com/v1/models", "[Free-tier pricing](https://docs.xkiro.com/models/pricing/)"),
-    "exosai": ("ExosAI", "https://api.exosai.tech/v1/catalog", "[Free routes](https://exosai.tech/free-ai-api)"),
+    "exosai": ("ExosAI", "https://api.exosai.tech/api/pricing", "[Free billing](https://docs.exosai.tech/credits-and-billing)"),
 }
 GROUPS = {
     "recurring": "Ongoing free plans",
@@ -127,19 +127,6 @@ def free_route(feed, row):
         return row.get("modality") == "chat" and row.get("access_tier") == "free"
     if feed == "requesty":
         return row.get("api") == "chat" and row.get("supports_output_text") is True
-    if feed == "exosai":
-        access = row.get("access") or {}
-        pricing = row.get("pricing") or {}
-        return (
-            (row.get("capabilities") or {}).get("chat") is True
-            and row.get("deprecated") is False
-            and row.get("maintenance") is False
-            and access.get("billing_mode") == "free"
-            and zero(access.get("min_balance_usd"))
-            and pricing.get("known") is True
-            and pricing.get("basis") == "explicit"
-        )
-
     output = (row.get("architecture") or {}).get("output_modalities") or []
     free_alias = {"openrouter": "openrouter/free", "kilo": "kilo-auto/free", "bazaarlink": "auto:free"}[feed]
     model = row["id"]
@@ -148,14 +135,47 @@ def free_route(feed, row):
     return feed != "kilo" or row.get("isFree") is True
 
 
+def collect_exosai_models(rows):
+    required = {"model_name", "quota_type", "model_price", "enable_groups", "supported_endpoint_types"}
+    models = set()
+    for row in rows:
+        if (
+            not isinstance(row, dict)
+            or not required <= row.keys()
+            or not isinstance(row["model_name"], str)
+            or type(row["quota_type"]) is not int
+            or type(row["model_price"]) not in (int, float)
+            or not isinstance(row["enable_groups"], list)
+            or not isinstance(row["supported_endpoint_types"], list)
+        ):
+            raise ValueError("The ExosAI public pricing catalog is missing expected model fields")
+        model = row["model_name"]
+        # Fixed request prices use quota_type 1. Billing expressions can override model_price.
+        if (
+            MODEL_ID.fullmatch(model)
+            and model.endswith(":free")
+            and row["quota_type"] == 1
+            and zero(row["model_price"])
+            and row.get("billing_mode", "") in ("", "ratio")
+            and not row.get("billing_expr")
+            and "default" in row["enable_groups"]
+            and "openai" in row["supported_endpoint_types"]
+        ):
+            models.add(model)
+    return [{"id": model} for model in sorted(models, key=str.casefold)]
+
+
 def collect_models(feed, payload, now):
     rows = payload.get("data") if isinstance(payload, dict) else None
     if not isinstance(rows, list) or not rows:
         raise ValueError("The catalog data array is empty or missing")
+    if feed == "exosai":
+        if payload.get("success") is not True:
+            raise ValueError("The ExosAI pricing catalog reported an error")
+        return collect_exosai_models(rows)
 
     input_key, output_key = {
         "requesty": ("input_price", "output_price"),
-        "exosai": ("inputPer1M", "outputPer1M"),
         "vercel": ("input", "output"),
         "xkiro": ("input", "output"),
     }.get(feed, ("prompt", "completion"))
@@ -165,7 +185,7 @@ def collect_models(feed, payload, now):
         raise ValueError("The catalog is missing recognized input or output pricing fields")
     route_fields = {
         "openrouter": "architecture", "kilo": "isFree", "bazaarlink": "architecture",
-        "xkiro": "access_tier", "requesty": "api", "vercel": "type", "exosai": "access",
+        "xkiro": "access_tier", "requesty": "api", "vercel": "type",
     }
     if not any(route_fields[feed] in row for row in rows):
         raise ValueError("The catalog is missing the expected route type field")
@@ -285,7 +305,7 @@ def navigation(channels, snapshots, now, provider_icons, model_icons):
 def model_document(snapshots, active_feeds, provider_icons, model_icons):
     parts = [
         "# Zero-price model catalog", "",
-        "This catalog lists routes with text output, zero input and output prices, and documented free access in each provider's public API catalog.",
+        "This catalog lists public text routes with documented free access and zero usage prices. Depending on the provider, both token prices or the per-request price must be zero.",
         "The [provider directory](../README.md) covers quotas, access requirements, and tool fees. The same model can appear under multiple providers. The sync checks public catalog data and records no inference results.", "",
     ]
     for key in active_feeds:

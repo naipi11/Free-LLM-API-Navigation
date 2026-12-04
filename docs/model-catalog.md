@@ -1,6 +1,6 @@
 # Zero-price model catalog
 
-This catalog lists routes with text output, zero input and output prices, and documented free access in each provider's public API catalog.
+This catalog lists public text routes with documented free access and zero usage prices. Depending on the provider, both token prices or the per-request price must be zero.
 The [provider directory](../README.md) covers quotas, access requirements, and tool fees. The same model can appear under multiple providers. The sync checks public catalog data and records no inference results.
 
 ## <img src="../assets/provider-icons/openrouter.png" width="18" height="18" alt=""> OpenRouter
@@ -124,11 +124,12 @@ Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 38.
 
 ## <img src="../assets/provider-icons/exosai.png" width="18" height="18" alt=""> ExosAI
 
-[Official catalog API](https://api.exosai.tech/v1/catalog) · [Free routes](https://exosai.tech/free-ai-api)
+[Official catalog API](https://api.exosai.tech/api/pricing) · [Free billing](https://docs.exosai.tech/credits-and-billing)
 
-Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 4.
+Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 5.
 
 - <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `deepseek-4.1-flash-1017-fast:free`
+- <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `deepseek-v4.1-flash:free`
 - <img src="../assets/model-icons/kimi.png" width="18" height="18" alt=""> `moonshotai/kimi-k3.1-pro:free`
 - <img src="../assets/model-icons/qwen.png" width="18" height="18" alt=""> `qwen/qwen3.8-27b:free`
 - <img src="../assets/model-icons/glm.png" width="18" height="18" alt=""> `z-ai/glm-5.3:free`
