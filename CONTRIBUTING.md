@@ -17,3 +17,5 @@ python scripts/refresh.py --check
 ```
 
 Run `python scripts/refresh.py` without arguments to fetch the public official model catalogs. These requests require no API keys. The script generates the model catalog in JSON and Markdown and renders the provider tables from the provider data. Update `verified_on` after rechecking the official evidence. A timeout or unexpected response preserves that provider's last successful snapshot and original date. Successful sources can still update independently. The generated model catalog covers the providers with machine-readable sources configured in the script.
+
+To add a logo, use a recognizable mark from the provider or its model developer. Save a small square PNG in the corresponding `assets` directory and record the local filename and original download URL in the manifest. For a new model family, add its recognized ID pattern to `MODEL_FAMILIES` in the refresh script. Listings can appear with text alone while a mark is being sourced. [Brand asset sources](docs/brand-assets.md)

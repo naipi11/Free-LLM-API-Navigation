@@ -1,7 +1,7 @@
 import unittest
 from datetime import datetime, timezone
 
-from scripts.refresh import collect_models, keep_active, model_document, refresh_one
+from scripts.refresh import collect_models, keep_active, model_document, navigation, refresh_one
 
 
 NOW = datetime(2026, 12, 4, tzinfo=timezone.utc)
@@ -18,8 +18,36 @@ def openrouter_row(model, prompt="0", completion="0", **extra):
 
 class RefreshTests(unittest.TestCase):
     def test_generated_catalog_links_back_to_the_root_readme(self):
-        document = model_document({}, ["openrouter"])
+        document = model_document({}, ["openrouter"], {}, {})
         self.assertIn("](../README.md)", document)
+
+    def test_navigation_distinguishes_provider_icons_from_model_family_icons(self):
+        channel = {
+            "id": "groq", "name": "GroqCloud", "group": "recurring", "offer": "Free tier",
+            "models": ["@cf/google/gemma-4-31b-it", "openai/gpt-oss-20b", "stealth/glyph-cluster"],
+            "sources": {"Docs": "https://example.test/docs"}, "base_url": "https://example.test/v1",
+            "access": "API key", "verified_on": "2026-12-04",
+        }
+        providers = {"groq": {"file": "groq.png"}}
+        models = {"gemma": {"file": "gemma.png"}, "openai": {"file": "openai.png"}}
+        document = navigation([channel], {}, NOW, providers, models)
+        self.assertIn('assets/provider-icons/groq.png', document)
+        self.assertIn('assets/model-icons/gemma.png', document)
+        self.assertIn('assets/model-icons/openai.png', document)
+        self.assertIn('`stealth/glyph-cluster`', document)
+        self.assertEqual(document.count('assets/model-icons/'), 2)
+
+    def test_catalog_uses_relative_links_for_logos_and_preserves_model_ids(self):
+        snapshot = {"openrouter": {"checked_on": "2026-12-04", "models": [
+            {"id": "z-ai/glm-5.3:free"}, {"id": "unknown/experimental:free"},
+        ]}}
+        providers = {"openrouter": {"file": "openrouter.png"}}
+        models = {"glm": {"file": "glm.png"}}
+        document = model_document(snapshot, ["openrouter"], providers, models)
+        self.assertIn('../assets/provider-icons/openrouter.png', document)
+        self.assertIn('../assets/model-icons/glm.png', document)
+        self.assertIn('`z-ai/glm-5.3:free`', document)
+        self.assertIn('\n- `unknown/experimental:free`', document)
 
     def test_openrouter_requires_the_documented_free_route_and_both_zero_prices(self):
         rows = [

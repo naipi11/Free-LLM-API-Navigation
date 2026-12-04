@@ -1,0 +1,130 @@
+{
+  "aion": {
+    "file": "aion.png",
+    "source": "https://www.aionlabs.ai/static/images/favicons/apple-touch-icon.65c7e987d0e6.png"
+  },
+  "baidu": {
+    "file": "baidu.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/baidu-color.png"
+  },
+  "claude": {
+    "file": "claude.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/claude-color.png"
+  },
+  "cohere": {
+    "file": "cohere.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/cohere-color.png"
+  },
+  "deepseek": {
+    "file": "deepseek.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/deepseek-color.png"
+  },
+  "doubao": {
+    "file": "doubao.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/doubao-color.png"
+  },
+  "ernie": {
+    "file": "ernie.png",
+    "source": "https://ernie.baidu.com/img/favicon.svg"
+  },
+  "gemini": {
+    "file": "gemini.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/gemini-color.png"
+  },
+  "gemma": {
+    "file": "gemma.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/gemma-color.png"
+  },
+  "glm": {
+    "file": "glm.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/zhipu-color.png"
+  },
+  "grok": {
+    "file": "grok.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/grok.png"
+  },
+  "hunyuan": {
+    "file": "hunyuan.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/hunyuan-color.png"
+  },
+  "internai": {
+    "file": "internai.png",
+    "source": "https://static.intern-ai.org.cn/platform-config-upload/discoverypublic/tab_logo_1789096347416.svg"
+  },
+  "kilo": {
+    "file": "kilo.png",
+    "source": "https://kilo.ai/favicon/favicon.svg?v=3"
+  },
+  "kimi": {
+    "file": "kimi.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/kimi-color.png"
+  },
+  "liquid": {
+    "file": "liquid.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/liquid.png"
+  },
+  "llama": {
+    "file": "llama.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/meta-color.png"
+  },
+  "minimax": {
+    "file": "minimax.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/minimax-color.png"
+  },
+  "mistral": {
+    "file": "mistral.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/mistral-color.png"
+  },
+  "nvidia": {
+    "file": "nvidia.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/nvidia-color.png"
+  },
+  "openai": {
+    "file": "openai.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/openai.png"
+  },
+  "openrouter": {
+    "file": "openrouter.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/openrouter-color.png"
+  },
+  "particle": {
+    "file": "particle.png",
+    "source": "https://openrouter.ai/images/icons/brands/particle-ai.svg?v=1cfd1fcb"
+  },
+  "perplexity": {
+    "file": "perplexity.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/perplexity-color.png"
+  },
+  "qwen": {
+    "file": "qwen.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/qwen-color.png"
+  },
+  "recursive": {
+    "file": "recursive.png",
+    "source": "https://openrouter.ai/images/icons/brands/recursive.svg?v=df6cad57"
+  },
+  "reflection": {
+    "file": "reflection.png",
+    "source": "https://reflection.ai/icon.svg?icon.2l1p3ovm0zbbb.svg"
+  },
+  "scaledown": {
+    "file": "scaledown.png",
+    "source": "https://scaledown.ai/logo_actual.png"
+  },
+  "sensenova": {
+    "file": "sensenova.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/sensenova-color.png"
+  },
+  "spark": {
+    "file": "spark.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/spark-color.png"
+  },
+  "typhoon": {
+    "file": "typhoon.png",
+    "source": "https://opentyphoon.ai/images/logo.svg"
+  },
+  "xing": {
+    "file": "xing.png",
+    "source": "https://cdn-avatars.huggingface.co/v1/production/uploads/6aa34f2f5ec784ce957e676c/angTXuIMG8HXfXRSf6E2K.png"
+  }
+}

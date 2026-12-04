@@ -33,6 +33,41 @@ GROUPS = {
     "evaluation": "Developer access and trial credits",
     "promotion": "Limited-time offers and public betas",
 }
+MODEL_FAMILIES = {
+    "aion": r"aion-",
+    "claude": r"claude-",
+    "cohere": r"command(?:-|$)|(?:tiny-)?aya-|north-",
+    "deepseek": r"deepseek-",
+    "doubao": r"doubao-",
+    "ernie": r"ernie-",
+    "gemini": r"gemini-",
+    "gemma": r"gemma-",
+    "glm": r"glm-",
+    "grok": r"grok-",
+    "hunyuan": r"hunyuan(?:-|$)|hy\d+(?:[-.:]|$)",
+    "internai": r"intern(?:lm|-[a-z0-9])",
+    "kimi": r"kimi-|moonshot-",
+    "liquid": r"lfm-?\d",
+    "llama": r"llama-",
+    "minimax": r"minimax-",
+    "mistral": r"mistral-|ministral-|mixtral-|codestral-",
+    "nvidia": r"nemotron-",
+    "openai": r"gpt-|o[134](?:[-:.]|$)",
+    "particle": r"particle-",
+    "perplexity": r"sonar(?:[-:.]|$)",
+    "qwen": r"qwen(?:\d|-)",
+    "recursive": r"flint(?:[-:.]|$)",
+    "reflection": r"beam(?:[-:.]|$)",
+    "sensenova": r"sensenova-",
+    "spark": r"spark-",
+    "typhoon": r"typhoon-",
+    "xing": r"xing\d",
+}
+MODEL_ALIASES = {
+    "openrouter/free": "openrouter",
+    "kilo-auto/free": "kilo",
+    "scaledown/toolcall": "scaledown",
+}
 
 
 def read_json(path):
@@ -188,7 +223,35 @@ def cell(value):
     return str(value).replace("|", "\\|").replace("\n", " ")
 
 
-def navigation(channels, snapshots, now):
+def read_icons(kind):
+    icons = read_json(ROOT / "data" / f"{kind}-icons.json")
+    folder = ROOT / "assets" / f"{kind}-icons"
+    for key, icon in icons.items():
+        filename = icon["file"]
+        if not re.fullmatch(r"[a-z0-9-]+\.png", filename) or not (folder / filename).is_file():
+            raise ValueError(f"Missing or invalid {kind} icon for {key}")
+    return icons
+
+
+def icon_markup(icons, key, folder):
+    icon = icons.get(key)
+    if icon is None:
+        return ""
+    return f'<img src="{folder}/{icon["file"]}" width="18" height="18" alt=""> '
+
+
+def model_markup(model, icons, folder, provider=None):
+    normalized_id = model.casefold().split(":", 1)[0]
+    name = normalized_id.rsplit("/", 1)[-1].removeprefix("coding-")
+    family = MODEL_ALIASES.get(normalized_id)
+    if provider == "spark" and name == "lite":
+        family = "spark"
+    elif family is None and not normalized_id.startswith("stealth/"):
+        family = next((brand for brand, pattern in MODEL_FAMILIES.items() if re.match(pattern, name)), None)
+    return icon_markup(icons, family, folder) + f"`{model}`"
+
+
+def navigation(channels, snapshots, now, provider_icons, model_icons):
     active = keep_active(channels, now)
     parts = [
         f"The directory lists **{len(active)} providers**. Each row shows when the offer was last checked against official sources (UTC+08:00).",
@@ -201,22 +264,25 @@ def navigation(channels, snapshots, now):
             if item.get("use_live_examples"):
                 live = snapshots.get(item["id"], {}).get("models", [])
                 models = [entry["id"] for entry in live[:3]]
-            display = ", ".join(f"`{model}`" for model in models) or "See the official catalog"
+            display = ", ".join(model_markup(model, model_icons, "assets/model-icons", item["id"]) for model in models)
+            display = display or "See the official catalog"
             quota = item["offer"]
             if item.get("expires_at"):
                 deadline = parse_expiry(item["expires_at"]).astimezone(BEIJING)
                 quota = f"{quota.rstrip('.')}. Offer ends {deadline:%Y-%m-%d %H:%M} (UTC+08:00)."
             links = " · ".join(f"[{label}]({url})" for label, url in item["sources"].items())
-            columns = [f"[{item['name']}](#api-{item['id']})", quota, display, links, item["verified_on"]]
+            icon = icon_markup(provider_icons, item["id"], "assets/provider-icons")
+            columns = [f"{icon}[{item['name']}](#api-{item['id']})", quota, display, links, item["verified_on"]]
             parts.append("| " + " | ".join(map(cell, columns)) + " |")
         parts.append("")
     parts.extend(["## API endpoints", "", "| Provider | Base URL | Access requirements |", "| --- | --- | --- |"])
     for item in active:
-        parts.append(f"| <a id=\"api-{item['id']}\"></a>{cell(item['name'])} | `{item['base_url']}` | {cell(item['access'])} |")
+        icon = icon_markup(provider_icons, item["id"], "assets/provider-icons")
+        parts.append(f"| <a id=\"api-{item['id']}\"></a>{icon}{cell(item['name'])} | `{item['base_url']}` | {cell(item['access'])} |")
     return "\n".join(parts) + "\n"
 
 
-def model_document(snapshots, active_feeds):
+def model_document(snapshots, active_feeds, provider_icons, model_icons):
     parts = [
         "# Zero-price model catalog", "",
         "This catalog lists routes with text output, zero input and output prices, and documented free access in each provider's public API catalog.",
@@ -225,7 +291,8 @@ def model_document(snapshots, active_feeds):
     for key in active_feeds:
         name, url, rules = FEEDS[key]
         snapshot = snapshots.get(key)
-        parts.extend([f"## {name}", "", f"[Official catalog API]({url}) · {rules}", ""])
+        icon = icon_markup(provider_icons, key, "../assets/provider-icons")
+        parts.extend([f"## {icon}{name}", "", f"[Official catalog API]({url}) · {rules}", ""])
         if snapshot is None:
             parts.extend(["No catalog snapshot is available yet.", ""])
             continue
@@ -233,7 +300,8 @@ def model_document(snapshots, active_feeds):
         parts.extend([f"Last successful sync on {snapshot['checked_on']} (UTC+08:00). Matching routes: {len(models)}.", ""])
         for entry in models:
             expiry = f" · Expires {entry['expires_at']}" if entry.get("expires_at") else ""
-            parts.append(f"- `{entry['id']}`{expiry}")
+            display = model_markup(entry["id"], model_icons, "../assets/model-icons", key)
+            parts.append(f"- {display}{expiry}")
         if not models:
             parts.append("This snapshot has no qualifying routes.")
         parts.append("")
@@ -261,6 +329,8 @@ def main():
     now = datetime.now(timezone.utc)
     channels = read_json(CHANNELS)
     validate_channels(channels)
+    provider_icons = read_icons("provider")
+    model_icons = read_icons("model")
     active_channels = {entry["id"] for entry in keep_active(channels, now)}
     active_feeds = [key for key in FEEDS if key in active_channels]
     snapshots = read_json(SNAPSHOT) if SNAPSHOT.exists() else {}
@@ -285,8 +355,8 @@ def main():
     _, after = after_start.split(end)
     outputs = {
         SNAPSHOT: json.dumps(snapshots, ensure_ascii=False, indent=2, sort_keys=True) + "\n",
-        ROOT / "docs" / "model-catalog.md": model_document(snapshots, active_feeds),
-        readme: before + start + "\n\n" + navigation(channels, snapshots, now) + "\n" + end + after,
+        ROOT / "docs" / "model-catalog.md": model_document(snapshots, active_feeds, provider_icons, model_icons),
+        readme: before + start + "\n\n" + navigation(channels, snapshots, now, provider_icons, model_icons) + "\n" + end + after,
     }
     results = [update_file(path, text, args.check) for path, text in outputs.items()]
     for error in errors:

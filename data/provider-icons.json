@@ -1,0 +1,178 @@
+{
+  "groq": {
+    "file": "groq.png",
+    "source": "https://groq.com/favicon.svg"
+  },
+  "gemini": {
+    "file": "gemini.png",
+    "source": "https://www.gstatic.com/lamda/images/gemini_sparkle_4g_512_lt_f94943af3be039176192d.png"
+  },
+  "openrouter": {
+    "file": "openrouter.png",
+    "source": "https://openrouter.ai/favicon.ico"
+  },
+  "cloudflare": {
+    "file": "cloudflare.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/cloudflare-color.png"
+  },
+  "bigmodel": {
+    "file": "bigmodel.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/zhipu-color.png"
+  },
+  "zai": {
+    "file": "zai.png",
+    "source": "https://z-cdn.chatglm.cn/z-ai/static/logo.svg"
+  },
+  "siliconflow": {
+    "file": "siliconflow.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/siliconcloud-color.png"
+  },
+  "sambanova": {
+    "file": "sambanova.png",
+    "source": "https://cdn.poweredby.snova.ai/favicon.ico"
+  },
+  "kilo": {
+    "file": "kilo.png",
+    "source": "https://kilo.ai/docs/favicon/favicon.svg"
+  },
+  "requesty": {
+    "file": "requesty.png",
+    "source": "https://docs.requesty.ai/mintlify-assets/_mintlify/favicons/requesty/bWQG6e3TK2khNMP8/_generated/favicon/android-chrome-192x192.png"
+  },
+  "bazaarlink": {
+    "file": "bazaarlink.png",
+    "source": "https://bazaarlink.ai/logos/Bazzrlink_cube_final.svg"
+  },
+  "vercel": {
+    "file": "vercel.png",
+    "source": "https://assets.vercel.com/image/upload/front/favicon/vercel/57x57.png"
+  },
+  "spark": {
+    "file": "spark.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/spark-color.png"
+  },
+  "modelscope": {
+    "file": "modelscope.png",
+    "source": "https://g.alicdn.com/sail-web/maas/2.13.191/favicon/128.ico"
+  },
+  "tokenharbor": {
+    "file": "tokenharbor.png",
+    "source": "https://tokenharbor.ai/favicon.ico"
+  },
+  "onomeo": {
+    "file": "onomeo.png",
+    "source": "https://onomeo.com/icon.svg?icon.04ddwp9xc9yud.svg"
+  },
+  "cheapllm": {
+    "file": "cheapllm.png",
+    "source": "https://cheapllm.shop/img/favicon.svg"
+  },
+  "zro": {
+    "file": "zro.png",
+    "source": "https://zro.moonmath.ai/zro-zero-black.svg"
+  },
+  "aion": {
+    "file": "aion.png",
+    "source": "https://www.aionlabs.ai/static/images/favicons/apple-touch-icon.65c7e987d0e6.png"
+  },
+  "experiential": {
+    "file": "experiential.png",
+    "source": "https://platform.experientiallabs.ai/icon.svg?icon.09woz5-3x43ut.svg"
+  },
+  "orcarouter": {
+    "file": "orcarouter.png",
+    "source": "https://www.orcarouter.ai/orca-logo-classic.png"
+  },
+  "typhoon": {
+    "file": "typhoon.png",
+    "source": "https://opentyphoon.ai/images/favicon.ico"
+  },
+  "cohere": {
+    "file": "cohere.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/cohere-color.png"
+  },
+  "nvidia": {
+    "file": "nvidia.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/nvidia-color.png"
+  },
+  "cerebras": {
+    "file": "cerebras.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/cerebras-color.png"
+  },
+  "tencent-tokenhub": {
+    "file": "tencent-tokenhub.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/tencentcloud-color.png"
+  },
+  "baidu-aistudio": {
+    "file": "baidu-aistudio.png",
+    "source": "https://aistudio-fe-online.cdn.bcebos.com/aistudio/dist/1778662467484/favicon-32.ico"
+  },
+  "vertex-express": {
+    "file": "vertex-express.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/googlecloud-color.png"
+  },
+  "nebius-builder": {
+    "file": "nebius-builder.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/nebius.png"
+  },
+  "reflection": {
+    "file": "reflection.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/reflection-color.png"
+  },
+  "internai": {
+    "file": "internai.png",
+    "source": "https://static.intern-ai.org.cn/platform-config-upload/discoverypublic/tab_logo_1789096347416.svg"
+  },
+  "xkiro": {
+    "file": "xkiro.png",
+    "source": "https://xkiro.com/images/logo/v2/xkiro-icon-color-small.svg"
+  },
+  "amd-radeon": {
+    "file": "amd-radeon.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/amdradeoncloud-color.png"
+  },
+  "moark": {
+    "file": "moark.png",
+    "source": "https://www.moark.com/favicon.ico?favicon.3-l4lkty103z8.ico"
+  },
+  "xfyun-maas": {
+    "file": "xfyun-maas.png",
+    "source": "https://maas.xfyun.cn/spark-icon.ico"
+  },
+  "exosai": {
+    "file": "exosai.png",
+    "source": "https://exosai.tech/favicon.ico"
+  },
+  "tokenrouter": {
+    "file": "tokenrouter.png",
+    "source": "https://www.tokenrouter.com/logo-without-title.png"
+  },
+  "alibaba-cn": {
+    "file": "alibaba-cn.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/bailian-color.png"
+  },
+  "baidu-qianfan": {
+    "file": "baidu-qianfan.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/baiducloud-color.png"
+  },
+  "volcengine-ark": {
+    "file": "volcengine-ark.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/volcengine-color.png"
+  },
+  "kimi-cn": {
+    "file": "kimi-cn.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/kimi-color.png"
+  },
+  "sensenova": {
+    "file": "sensenova.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/sensenova-color.png"
+  },
+  "beatapi": {
+    "file": "beatapi.png",
+    "source": "https://beatapi.io/logo-light-64.webp"
+  },
+  "aihubmix": {
+    "file": "aihubmix.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/aihubmix-color.png"
+  }
+}
