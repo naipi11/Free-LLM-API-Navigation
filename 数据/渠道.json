@@ -198,7 +198,7 @@
     "id": "vercel",
     "name": "Vercel AI Gateway",
     "group": "recurring",
-    "offer": "每团队每月 $5 可用额度，只用于免费档资格模型。购买充值后转付费档。另有少量零价促销路由",
+    "offer": "每团队每月 $5 可用额度，只用于免费档资格模型。购买充值后转付费档。另有少量零价促销路由。团队需添加有效支付方式",
     "models": [],
     "base_url": "https://ai-gateway.vercel.sh/v1",
     "access": "OpenAI 兼容。使用免费点数前须为 Vercel 团队添加有效支付方式，再创建 API Key。",
@@ -327,7 +327,7 @@
     "id": "experiential",
     "name": "Experiential Labs",
     "group": "recurring",
-    "offer": "免费核心模型共享 10 次/分钟、25 万 tokens/分钟、每日 100 万输入和输出 tokens（UTC）",
+    "offer": "免费核心模型共享 10 次/分钟、25 万 tokens/分钟、每日 100 万输入和输出 tokens（UTC）。临时 $1 验卡，官方注明原路退回",
     "models": [],
     "base_url": "https://api.experientiallabs.ai/v1",
     "access": "OpenAI 兼容。免费和促销模型须临时 $1 验卡，官方注明退回。",
@@ -397,14 +397,16 @@
     "group": "evaluation",
     "offer": "NVIDIA Developer Program 成员可免费调用托管预览 API 作原型，具体额度和模型按账户面板",
     "models": [
-      "moonshotai/kimi-k3",
+      "minimaxai/minimax-m3.1-flash",
+      "moonshotai/kimi-k3.1-pro",
       "nvidia/nemotron-3.5-super-vl-120b-a12b"
     ],
     "base_url": "https://integrate.api.nvidia.com/v1",
     "access": "OpenAI 兼容。加入开发者计划，选择有 Hosted API 的模型并生成 Key。",
     "sources": {
       "免费原型说明": "https://docs.api.nvidia.com/nim/docs/run-anywhere",
-      "模型 API": "https://docs.api.nvidia.com/nim/reference/llm-apis"
+      "模型 API": "https://docs.api.nvidia.com/nim/reference/llm-apis",
+      "预览模型卡": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash"
     },
     "verified_on": "2026-12-04"
   },
