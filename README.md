@@ -1,11 +1,14 @@
 # Free LLM API Navigation
 
+![Illustration of API connections across the globe](assets/global-api-network.jpg)
+
+[![Catalog refresh status](https://github.com/naipi11/Free-LLM-API-Navigation/actions/workflows/daily-refresh.yml/badge.svg?branch=main)](https://github.com/naipi11/Free-LLM-API-Navigation/actions/workflows/daily-refresh.yml)
+[![Directory checks status](https://github.com/naipi11/Free-LLM-API-Navigation/actions/workflows/catalog-check.yml/badge.svg?branch=main)](https://github.com/naipi11/Free-LLM-API-Navigation/actions/workflows/catalog-check.yml)
+[![MIT license](https://img.shields.io/badge/license-MIT-3F8CFF)](LICENSE)
+
 A global directory of free large language model (LLM) APIs for developers. It covers multilingual models and providers with international or regional access. Each listing links to official sources and records free allowances, example model IDs, API endpoints, and registration, regional availability, or payment verification requirements.
 
-- [Zero-price model catalog](docs/model-catalog.md) lists model IDs synced daily from official public APIs. A [JSON snapshot](data/model-catalog.json) is also available.
-- [Legacy directory audit](docs/legacy-source-audit.md) records the review of each entry in the original directory.
-- [Source review](docs/source-audit.md) documents coverage of AIMap, LMSpeed, and public searches.
-- [Contributing](CONTRIBUTING.md) explains how to submit a provider or report a pricing change, service closure, or model removal.
+[Free plans](#ongoing-free-plans) · [Model catalog](docs/model-catalog.md) · [JSON data](data/model-catalog.json) · [Source review](docs/source-audit.md) · [Contribute](CONTRIBUTING.md)
 
 **Getting started.** OpenRouter and GroqCloud offer OpenAI-compatible endpoints. BigModel and SiliconFlow have China-specific endpoints. To let a provider choose a free model for each request, use its documented automatic route, such as `openrouter/free`.
 
