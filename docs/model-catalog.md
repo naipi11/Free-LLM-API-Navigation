@@ -27,7 +27,7 @@ Last successful sync on 2026-12-05 (UTC+08:00). Matching routes: 13.
 
 [Official catalog API](https://ai-gateway.kilo.ai/api/v1/models) · [Free routes](https://kilo.ai/docs/gateway/usage-and-billing)
 
-Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 10.
+Last successful sync on 2026-12-05 (UTC+08:00). Matching routes: 10.
 
 - <img src="../assets/model-icons/ernie.png" width="18" height="18" alt=""> `baidu/ernie-5.5-flash-preview:free`
 - <img src="../assets/model-icons/kilo.png" width="18" height="18" alt=""> `kilo-auto/free`
@@ -58,13 +58,14 @@ Last successful sync on 2026-12-05 (UTC+08:00). Matching routes: 7.
 
 [Official catalog API](https://ai-gateway.vercel.sh/v1/models) · [Zero-price promotions](https://vercel.com/ai-gateway/models?features=free)
 
-Last successful sync on 2026-12-04 (UTC+08:00). Matching routes: 5.
+Last successful sync on 2026-12-05 (UTC+08:00). Matching routes: 6.
 
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3.5-lightning-free`
 - <img src="../assets/model-icons/recursive.png" width="18" height="18" alt=""> `recursive/flint-v1.1`
 - <img src="../assets/model-icons/reflection.png" width="18" height="18" alt=""> `reflection/beam-contributor`
 - <img src="../assets/model-icons/scaledown.png" width="18" height="18" alt=""> `scaledown/toolcall`
 - `stealth/glyph-cluster`
+- `stealth/tinsel-alpha`
 
 ## <img src="../assets/provider-icons/requesty.png" width="18" height="18" alt=""> Requesty
 
