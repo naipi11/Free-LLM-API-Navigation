@@ -52,7 +52,7 @@ MODEL_FAMILIES = {
     "minimax": r"minimax-",
     "mistral": r"mistral-|ministral-|mixtral-|codestral-",
     "nvidia": r"nemotron-",
-    "openai": r"gpt-|o[134](?:[-:.]|$)",
+    "openai": r"(?:openai\.)?gpt-|o[134](?:[-:.]|$)",
     "particle": r"particle-",
     "perplexity": r"sonar(?:[-:.]|$)",
     "qwen": r"qwen(?:\d|-)",
@@ -153,7 +153,6 @@ def collect_exosai_models(rows):
         # Fixed request prices use quota_type 1. Billing expressions can override model_price.
         if (
             MODEL_ID.fullmatch(model)
-            and model.endswith(":free")
             and row["quota_type"] == 1
             and zero(row["model_price"])
             and row.get("billing_mode", "") in ("", "ratio")
@@ -172,6 +171,9 @@ def collect_models(feed, payload, now):
     if feed == "exosai":
         if payload.get("success") is not True:
             raise ValueError("The ExosAI pricing catalog reported an error")
+        groups = payload.get("usable_group")
+        if not isinstance(groups, dict) or not isinstance(groups.get("default"), str) or not groups["default"].strip():
+            raise ValueError("The ExosAI pricing catalog is missing the default group")
         return collect_exosai_models(rows)
 
     input_key, output_key = {

@@ -1,6 +1,6 @@
 {
   "bazaarlink": {
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "models": [
       {
         "id": "auto:free"
@@ -26,22 +26,16 @@
     ]
   },
   "exosai": {
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "models": [
       {
-        "id": "deepseek-4.1-flash-1017-fast:free"
+        "id": "deepseek-4.1-flash-1017-fast"
       },
       {
-        "id": "deepseek-v4.1-flash:free"
+        "id": "deepseek-v4.1-flash"
       },
       {
-        "id": "moonshotai/kimi-k3.1-pro:free"
-      },
-      {
-        "id": "qwen/qwen3.8-27b:free"
-      },
-      {
-        "id": "z-ai/glm-5.3:free"
+        "id": "ergo-1.0"
       }
     ]
   },
@@ -81,7 +75,7 @@
     ]
   },
   "openrouter": {
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "models": [
       {
         "id": "baidu/ernie-5.5-flash-preview:free"
@@ -125,7 +119,7 @@
     ]
   },
   "requesty": {
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "models": [
       {
         "id": "google/gemma-4-31b-it"
@@ -162,7 +156,7 @@
     ]
   },
   "xkiro": {
-    "checked_on": "2026-12-04",
+    "checked_on": "2026-12-05",
     "models": [
       {
         "id": "cohere/aya-expanse-32b"

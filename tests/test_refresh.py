@@ -93,23 +93,25 @@ class RefreshTests(unittest.TestCase):
         ]
         self.assertEqual(collect_models("requesty", {"data": rows}, NOW), [{"id": "a/free"}])
 
-    def test_exosai_requires_free_suffix_public_chat_access_and_zero_request_price(self):
+    def test_exosai_requires_default_group_chat_and_zero_request_price(self):
         row = {
             "quota_type": 1, "model_price": 0, "enable_groups": ["default"],
             "supported_endpoint_types": ["openai"],
         }
         rows = [
             {**row, "model_name": "ready:free"},
-            {**row, "model_name": "untagged"},
+            {**row, "model_name": "ready-unsuffixed", "enable_groups": ["default", "premium"]},
             {**row, "model_name": "paid:free", "model_price": 1},
             {**row, "model_name": "metered:free", "quota_type": 0},
             {**row, "model_name": "tiered:free", "billing_mode": "tiered_expr", "billing_expr": "p * 2"},
             {**row, "model_name": "private:free", "enable_groups": ["premium"]},
             {**row, "model_name": "image:free", "supported_endpoint_types": ["image-generation"]},
         ]
-        self.assertEqual(collect_models("exosai", {"success": True, "data": rows}, NOW), [{"id": "ready:free"}])
-        with self.assertRaises(ValueError):
-            collect_models("exosai", {"success": False, "data": rows}, NOW)
+        payload = {"success": True, "usable_group": {"default": "Free Models (Default)"}, "data": rows}
+        self.assertEqual(collect_models("exosai", payload, NOW), [{"id": "ready-unsuffixed"}, {"id": "ready:free"}])
+        for malformed in ({"success": False}, {"usable_group": {"premium": "Paid Plan"}}):
+            with self.subTest(fields=malformed), self.assertRaises(ValueError):
+                collect_models("exosai", {**payload, **malformed}, NOW)
 
     def test_exosai_invalid_pricing_preserves_snapshot_but_valid_paid_catalog_clears_it(self):
         previous = {"checked_on": "2026-12-03", "models": [{"id": "model:free"}]}
@@ -117,14 +119,15 @@ class RefreshTests(unittest.TestCase):
             "model_name": "model:free", "quota_type": 1, "model_price": 1,
             "enable_groups": ["default"], "supported_endpoint_types": ["openai"],
         }
+        payload = {"success": True, "usable_group": {"default": "Free Models (Default)"}}
         for malformed in ({"model_price": None}, {"quota_type": "1"}):
             with self.subTest(fields=malformed):
                 snapshot, error = refresh_one("exosai", previous, NOW, lambda _url: {
-                    "success": True, "data": [{**paid, **malformed}],
+                    **payload, "data": [{**paid, **malformed}],
                 })
                 self.assertEqual(snapshot, previous)
                 self.assertTrue(error)
-        snapshot, error = refresh_one("exosai", previous, NOW, lambda _url: {"success": True, "data": [paid]})
+        snapshot, error = refresh_one("exosai", previous, NOW, lambda _url: {**payload, "data": [paid]})
         self.assertEqual(snapshot, {"checked_on": "2026-12-04", "models": []})
         self.assertIsNone(error)
 

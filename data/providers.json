@@ -417,7 +417,8 @@
     "group": "evaluation",
     "offer": "New users get a $5 trial valid for 30 days. Access ends when the credits run out or expire. A verified payment method is required.",
     "models": [
-      "gpt-oss-120b"
+      "gpt-oss-120b",
+      "qwen-3.8-27b"
     ],
     "base_url": "https://api.cerebras.ai/v1",
     "access": "OpenAI-compatible. Sign up and confirm the terms of the trial.",
@@ -425,7 +426,7 @@
       "Trial limits": "https://inference-docs.cerebras.ai/support/rate-limits",
       "Quickstart": "https://inference-docs.cerebras.ai/quickstart"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-05"
   },
   {
     "id": "tencent-tokenhub",
@@ -593,13 +594,11 @@
     "id": "exosai",
     "name": "ExosAI",
     "group": "recurring",
-    "offer": "The public pricing feed lists eligible OpenAI-compatible chat routes with a :free suffix at zero cost per request for the default group. Availability and rate limits depend on the account and model.",
+    "offer": "OpenAI-compatible chat routes listed at zero cost per request in the Free Models (Default) group qualify for free billing. Availability and rate limits depend on the account and model.",
     "models": [
-      "deepseek-4.1-flash-1017-fast:free",
-      "deepseek-v4.1-flash:free",
-      "moonshotai/kimi-k3.1-pro:free",
-      "qwen/qwen3.8-27b:free",
-      "z-ai/glm-5.3:free"
+      "deepseek-4.1-flash-1017-fast",
+      "deepseek-v4.1-flash",
+      "ergo-1.0"
     ],
     "base_url": "https://api.exosai.tech/v1",
     "access": "OpenAI-compatible. Sign up and create an API key. Check model access and rate limits for your account.",
@@ -609,7 +608,7 @@
       "Rate limits": "https://docs.exosai.tech/rate-limits",
       "Public pricing feed": "https://api.exosai.tech/api/pricing"
     },
-    "verified_on": "2026-12-04",
+    "verified_on": "2026-12-05",
     "use_live_examples": true
   },
   {
@@ -744,5 +743,171 @@
       "Official documentation": "https://docs.aihubmix.com/"
     },
     "verified_on": "2026-12-04"
+  },
+  {
+    "id": "sakura-ai-engine",
+    "name": "SAKURA AI Engine (Japan)",
+    "group": "recurring",
+    "offer": "The free foundation model plan includes 3,000 chat completion requests per month. Requests beyond the free limit are rate-limited. Phone verification and a registered credit card are required.",
+    "models": [
+      "gpt-oss-120b"
+    ],
+    "base_url": "https://api.ai.sakura.ad.jp/v1",
+    "access": "OpenAI-compatible. SAKURA expects use in Japan and asks for a reachable Japanese address and phone number. Applicants with a foreign phone number should contact support. Verify your phone, register a card, and select the free plan before creating a token.",
+    "sources": {
+      "Free plan, signup, and API": "https://manual.sakura.ad.jp/cloud/ai-engine/02-howto.html",
+      "Account location requirements": "https://help.sakura.ad.jp/purpose_beginner/2545/"
+    },
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "plamo",
+    "name": "Preferred Networks PLaMo (Japan)",
+    "group": "recurring",
+    "offer": "The Free plan currently allows 20 requests per minute on PLaMo 3.1 Prime. Additional limits start on February 1, 2027. PLaMo 3.0 Fin Beta is free for up to 50 requests per user per 24 hours. The Free plan uses inputs and outputs for training and prohibits personal information.",
+    "models": [
+      "plamo-3.1-prime",
+      "plamo-3.0-fin-beta"
+    ],
+    "base_url": "https://api.platform.preferredai.jp/v1",
+    "access": "OpenAI-compatible. Sign up for the Free plan with an email address and create an API key. The terms require adult residents of Japan or Japanese companies and restrict use to Japan and other authorized regions.",
+    "sources": {
+      "Current and upcoming limits": "https://docs.plamo.preferredai.jp/en/limit",
+      "Pricing and data handling": "https://docs.plamo.preferredai.jp/en/pricing",
+      "Free plan and signup": "https://plamo.preferredai.jp/api",
+      "Regional and account terms": "https://plamo.preferredai.jp/info/terms",
+      "API quickstart": "https://docs.plamo.preferredai.jp/en/getting-started"
+    },
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "sarvam",
+    "name": "Sarvam Token Factory (India)",
+    "group": "evaluation",
+    "offer": "Verified new users receive a one-time INR 100 credit shared across Sarvam APIs. Credits have no expiry. Calls return HTTP 402 after the balance runs out unless the account is topped up.",
+    "models": [
+      "sarvam-105b",
+      "sarvam-105b-conversations",
+      "deepseekv4.1-flash-1017"
+    ],
+    "base_url": "https://api.sarvam.ai/v2",
+    "access": "OpenAI-compatible. Complete account verification and create a Sarvam API key. Check the dashboard for your balance and plan limits.",
+    "sources": {
+      "Signup credits and limits": "https://docs.sarvam.ai/api/getting-started/pricing",
+      "Chat models and API": "https://docs.sarvam.ai/api/token-factory/models"
+    },
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "liquid-ai",
+    "name": "Liquid AI",
+    "group": "evaluation",
+    "offer": "Each new organization receives a one-time $2 API credit. The signup page describes the offer as limited-time. Check signup for the current availability and eligibility requirements.",
+    "models": [
+      "lfm3-1.7b"
+    ],
+    "base_url": "https://api.liquid.ai/openai/v1",
+    "access": "OpenAI-compatible. Create an organization in Liquid Console and generate an API key.",
+    "sources": {
+      "Trial credit FAQ": "https://www.liquid.ai/faq",
+      "Signup offer": "https://console.liquid.ai/sign-up",
+      "API and model example": "https://docs.liquid.ai/api/overview"
+    },
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "ovhcloud",
+    "name": "OVHcloud AI Endpoints",
+    "group": "evaluation",
+    "offer": "Eligible first Public Cloud projects can use a one-month trial voucher on AI Endpoints. Voucher amounts and eligibility vary by storefront. The Singapore storefront lists S$300 and requires a valid payment method on file.",
+    "models": [
+      "gpt-oss-120b",
+      "Mistral-Small-3.2-24B-Instruct-2506"
+    ],
+    "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
+    "access": "OpenAI-compatible. Claim an eligible voucher while creating your first Public Cloud project, then create an AI Endpoints API key. Check your regional storefront and project billing before calling.",
+    "sources": {
+      "AI API trial and conditions": "https://www.ovhcloud.com/en-sg/public-cloud/free-ai-api/",
+      "API key setup": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started",
+      "Public model list": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models"
+    },
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "infomaniak",
+    "name": "Infomaniak AI Services (Switzerland)",
+    "group": "evaluation",
+    "offer": "The trial includes one million AI credits for one month. A credit card is required to start using the API. The dashboard supports a spending limit. The example models are in beta.",
+    "models": [
+      "swiss-ai/Apertus-v1.5-70B",
+      "moonshotai/Kimi-K2.6"
+    ],
+    "base_url": "https://api.infomaniak.com/2/ai/{product_id}/openai/v1",
+    "access": "OpenAI-compatible. Activate AI Services, create an API token with the AI scope, and replace {product_id} with your product ID.",
+    "sources": {
+      "Trial, payment, and setup": "https://www.infomaniak.com/en/support/faq/2845/getting-started-guide-ai-services-sovereign-ai-services",
+      "Text models and IDs": "https://www.infomaniak.com/en/hosting/ai-services/open-source-models",
+      "Chat API": "https://developer.infomaniak.com/docs/api/post/2/ai/%7Bproduct_id%7D/openai/v1/chat/completions"
+    },
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "scaleway",
+    "name": "Scaleway Generative APIs (France)",
+    "group": "evaluation",
+    "offer": "New customers receive 1 million free serverless inference tokens shared across models. Usage beyond the allowance is billed at the published rates. The official signup offer gives no reset schedule.",
+    "models": [
+      "qwen3.6-35b-a3b",
+      "gpt-oss-120b"
+    ],
+    "base_url": "https://api.scaleway.ai/v1",
+    "access": "OpenAI-compatible. Register a valid payment method and create an API key. Completing customer verification raises the rate limits. The documented serverless model region is Paris.",
+    "sources": {
+      "New-customer allowance and pricing": "https://www.scaleway.com/en/generative-apis/",
+      "Serverless billing FAQ": "https://www.scaleway.com/en/docs/generative-apis/faq/",
+      "Rate limits and verification": "https://www.scaleway.com/en/docs/generative-apis/costs-and-limits/rate-limits/",
+      "API quickstart": "https://www.scaleway.com/en/docs/generative-apis/quickstart/"
+    },
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "aws-bedrock",
+    "name": "Amazon Bedrock",
+    "group": "evaluation",
+    "offer": "Eligible new AWS Free Plan accounts receive $100 in shared cloud credits and can earn up to $100 more by completing activities. The plan includes Bedrock and ends after six months or when credits run out, whichever comes first.",
+    "models": [
+      "openai.gpt-oss-120b-1:0",
+      "openai.gpt-oss-20b-1:0"
+    ],
+    "base_url": "https://bedrock-runtime.us-east-2.amazonaws.com/openai/v1",
+    "access": "OpenAI-compatible. Select the AWS Free Plan. AWS may request a payment method for identity verification. Choose an enabled commercial region that supports the model. The US project example uses Ohio. The Free Plan excludes cross-region inference, AWS China, and GovCloud.",
+    "sources": {
+      "Bedrock Free Plan eligibility": "https://docs.aws.amazon.com/accounts/latest/reference/supported-services-sign-up-new.html",
+      "Free Plan credit and duration": "https://docs.aws.amazon.com/awsaccountbilling/latest/aboutv2/free-tier.html",
+      "Account and payment verification": "https://aws.amazon.com/free/free-tier-faqs/",
+      "Free Plan project regions": "https://docs.aws.amazon.com/accounts/latest/reference/project-regions.html",
+      "Regional Chat Completions API": "https://docs.aws.amazon.com/bedrock/latest/userguide/inference-chat-completions.html"
+    },
+    "verified_on": "2026-12-05"
+  },
+  {
+    "id": "oracle-oci",
+    "name": "Oracle Cloud Infrastructure Generative AI",
+    "group": "evaluation",
+    "offer": "Eligible new OCI customers receive $300 in shared cloud trial credits for up to 30 days. Oracle documents Generative AI as a use for the trial. Verify the trial tenancy's quota, available models, and regional access before calling.",
+    "models": [
+      "openai.gpt-oss-120b",
+      "openai.gpt-oss-20b"
+    ],
+    "base_url": "https://inference.generativeai.us-chicago-1.oci.oraclecloud.com/openai/v1",
+    "access": "OpenAI-compatible. Most applicants must verify a phone number and a payment card. Create a Generative AI API key or obtain an OCI IAM session. The example URL and model IDs are available in US Midwest (Chicago).",
+    "sources": {
+      "Cloud trial eligibility": "https://docs.oracle.com/en-us/iaas/Content/FreeTier/freetier.htm",
+      "Signing up and payment verification": "https://docs.oracle.com/en/learn/cloud_free_tier/index.html",
+      "Generative AI trial use": "https://docs.oracle.com/en/solutions/analytics-ai-architecture-healthcare/index.html",
+      "Chat Completions API": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/chat-completions-api.htm",
+      "Regional model availability": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/model-endpoint-regions.htm#north-america"
+    },
+    "verified_on": "2026-12-05"
   }
 ]

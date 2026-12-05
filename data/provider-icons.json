@@ -174,5 +174,41 @@
   "aihubmix": {
     "file": "aihubmix.png",
     "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/aihubmix-color.png"
+  },
+  "sakura-ai-engine": {
+    "file": "sakura-ai-engine.png",
+    "source": "https://www.sakura.ad.jp/resource/favicon/sakura_logo.png"
+  },
+  "plamo": {
+    "file": "plamo.png",
+    "source": "https://plamo.preferredai.jp/plm_b_full_rgb.png"
+  },
+  "sarvam": {
+    "file": "sarvam.png",
+    "source": "https://www.sarvam.ai/favicon.svg"
+  },
+  "liquid-ai": {
+    "file": "liquid-ai.png",
+    "source": "https://docs.liquid.ai/mintlify-assets/_mintlify/favicons/liquidai/phtMVWJKuJHaYPbP/_generated/favicon/android-chrome-192x192.png"
+  },
+  "ovhcloud": {
+    "file": "ovhcloud.png",
+    "source": "https://www.ovhcloud.com/icon.svg"
+  },
+  "infomaniak": {
+    "file": "infomaniak.png",
+    "source": "https://www.infomaniak.com/favicon.ico"
+  },
+  "aws-bedrock": {
+    "file": "aws-bedrock.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/bedrock-color.png"
+  },
+  "oracle-oci": {
+    "file": "oracle-oci.png",
+    "source": "https://www.oracle.com/favicon.ico"
+  },
+  "scaleway": {
+    "file": "scaleway.png",
+    "source": "https://avatars.githubusercontent.com/u/5185491?v=4"
   }
 }
