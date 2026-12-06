@@ -8,7 +8,7 @@
 
 A global directory of free large language model (LLM) APIs for developers. It covers multilingual models and providers with international or regional access. Each listing links to official sources and records free allowances, example model IDs, API endpoints, and registration, regional availability, or payment verification requirements.
 
-[Free plans](#ongoing-free-plans) · [Model catalog](docs/model-catalog.md) · [JSON data](data/model-catalog.json) · [Source review](docs/source-audit.md) · [Contribute](CONTRIBUTING.md)
+[Browse the free LLM API directory](https://naipi11.github.io/Free-LLM-API-Navigation/) · [Try an API without a key](https://naipi11.github.io/Free-LLM-API-Navigation/no-api-key/) · [Model catalog](docs/model-catalog.md) · [JSON data](data/model-catalog.json) · [Source review](docs/source-audit.md) · [Contribute](CONTRIBUTING.md)
 
 **Getting started.** OpenRouter and GroqCloud offer OpenAI-compatible endpoints. BigModel and SiliconFlow have China-specific endpoints. To let a provider choose a free model for each request, use its documented automatic route, such as `openrouter/free`.
 

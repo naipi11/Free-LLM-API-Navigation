@@ -5,3 +5,6 @@ __pycache__/
 # Temporary files and local environment settings
 *.tmp
 .env
+
+# Generated GitHub Pages preview
+/_site/
