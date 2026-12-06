@@ -152,11 +152,18 @@ main.shell {
 }
 
 .hero {
-  position: relative;
-  padding: clamp(1.4rem, 5vw, 3.75rem);
+  --hero-padding: clamp(1.4rem, 5vw, 3.75rem);
+  --hero-art-height: clamp(12rem, 52vw, 18rem);
+  --hero-shade: linear-gradient(to bottom, var(--navy), transparent 32%);
+  padding: var(--hero-padding);
+  padding-block-end: var(--hero-art-height);
   border: 1px solid var(--nav-line);
   border-radius: 18px;
-  background: var(--navy);
+  background-color: var(--navy);
+  background-image: var(--hero-shade), url("assets/global-api-network-brands.jpg");
+  background-position: center bottom;
+  background-size: 100% var(--hero-art-height), auto var(--hero-art-height);
+  background-repeat: no-repeat;
   color: #fff;
 }
 
@@ -221,38 +228,19 @@ main.shell {
   color: var(--navy);
 }
 
-.hero-art {
-  display: block;
-  width: 100%;
-  aspect-ratio: 2.4;
-  margin-top: 1.35rem;
-  overflow: hidden;
-  border: 1px solid var(--nav-line);
-  border-radius: 11px;
-  background: #03142d;
-  object-fit: cover;
-}
-
-.hero-art img {
-  display: block;
-  width: 100%;
-  height: 100%;
-  object-fit: cover;
-}
-
 @media (min-width: 53rem) {
-  .hero:has(.hero-art) {
+  .hero {
+    --hero-shade: linear-gradient(
+      90deg, var(--navy), rgb(7 24 44 / 96%) 28%, rgb(7 24 44 / 84%) 42%,
+      rgb(7 24 44 / 30%) 58%, transparent 75%
+    );
+    display: grid;
+    align-items: center;
     min-height: 23rem;
-    padding-inline-end: 45%;
-  }
-
-  .hero:has(.hero-art) .hero-art {
-    position: absolute;
-    inset: 0.8rem 0.8rem 0.8rem auto;
-    width: 41%;
-    height: calc(100% - 1.6rem);
-    margin: 0;
-    aspect-ratio: auto;
+    padding-block-end: var(--hero-padding);
+    padding-inline-end: 49%;
+    background-position: center, calc(50% + clamp(8rem, 18vw, 11.5rem)) center;
+    background-size: 100% 100%, auto 100%;
   }
 }
 
@@ -539,13 +527,14 @@ pre {
   .hero h1 {
     font-size: clamp(1.8rem, 8vw, 2.5rem);
   }
-
-  .hero-art {
-    aspect-ratio: 2;
-  }
 }
 
 @media (forced-colors: active) {
+  .hero {
+    padding-block-end: var(--hero-padding);
+    background-image: none;
+  }
+
   :focus-visible {
     outline-color: Highlight;
   }

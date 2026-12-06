@@ -113,7 +113,6 @@ def home(providers, snapshots, icons):
         <p class="lede">Compare hosted large language model APIs by free allowance, model ID, API base URL, and account requirements.</p>
         <div class="actions"><a href="#providers">Compare APIs</a><a href="no-api-key/">Try an API without a key</a></div>
       </div>
-      <img class="hero-art" src="assets/{HERO_IMAGE}" width="2172" height="724" alt="">
     </section>
     <p class="summary"><strong>{len(providers)} providers</strong> · <a href="free-models/">{count} zero-price routes in public catalogs</a> · <a href="data/providers.json">Provider data (JSON)</a></p>
     <section class="guide" id="providers" aria-labelledby="compare-heading">
