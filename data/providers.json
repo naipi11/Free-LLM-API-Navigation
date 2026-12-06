@@ -115,7 +115,6 @@
     "group": "recurring",
     "offer": "The pricing table identifies the free models. Other models are billed by usage. Xing Preview models may move to a different pricing tier.",
     "models": [
-      "XingChenAGI/Xing4.0-29B",
       "XingChenAGI/Xing4.1-Preview",
       "THUDM/GLM-Z1-9B-0414",
       "tencent/Hunyuan-MT-7B"
@@ -123,10 +122,10 @@
     "base_url": "https://api.siliconflow.cn/v1",
     "access": "OpenAI-compatible. Sign up and create an API key.",
     "sources": {
-      "Model pricing": "https://siliconflow.cn/pricing",
+      "Model pricing": "https://www.siliconflow.cn/pricing",
       "Quickstart": "https://docs.siliconflow.com/cn/userguide/quickstart"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-06"
   },
   {
     "id": "sambanova",
@@ -594,11 +593,13 @@
     "id": "exosai",
     "name": "ExosAI",
     "group": "recurring",
-    "offer": "OpenAI-compatible chat routes listed at zero cost per request in the Free Models (Default) group qualify for free billing. Availability and rate limits depend on the account and model.",
+    "offer": "OpenAI-compatible chat routes listed at zero cost per request in the default group qualify for free billing. Availability and rate limits depend on the account and model.",
     "models": [
       "deepseek-4.1-flash-1017-fast",
       "deepseek-v4.1-flash",
-      "ergo-1.0"
+      "ergo-1.0",
+      "gpt-6-luna",
+      "mimo-v2.6-flash"
     ],
     "base_url": "https://api.exosai.tech/v1",
     "access": "OpenAI-compatible. Sign up and create an API key. Check model access and rate limits for your account.",
@@ -608,7 +609,7 @@
       "Rate limits": "https://docs.exosai.tech/rate-limits",
       "Public pricing feed": "https://api.exosai.tech/api/pricing"
     },
-    "verified_on": "2026-12-05",
+    "verified_on": "2026-12-06",
     "use_live_examples": true
   },
   {
@@ -818,20 +819,21 @@
   {
     "id": "ovhcloud",
     "name": "OVHcloud AI Endpoints",
-    "group": "evaluation",
-    "offer": "Eligible first Public Cloud projects can use a one-month trial voucher on AI Endpoints. Voucher amounts and eligibility vary by storefront. The Singapore storefront lists S$300 and requires a valid payment method on file.",
+    "group": "recurring",
+    "offer": "The price list and public model API list zero input and output prices for Olala Mini. Other models may incur charges. Eligible first Public Cloud projects can also claim a one-month voucher. Amounts vary by storefront. The Singapore storefront lists S$300 and requires a payment method.",
     "models": [
-      "gpt-oss-120b",
-      "Mistral-Small-3.2-24B-Instruct-2506"
+      "Olala-v1.0-mini-7A1B"
     ],
     "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
-    "access": "OpenAI-compatible. Claim an eligible voucher while creating your first Public Cloud project, then create an AI Endpoints API key. Check your regional storefront and project billing before calling.",
+    "access": "OpenAI-compatible. Create a Public Cloud project with a valid payment method and generate an AI Endpoints API key. Check the model price and project billing before calling. Claim any trial voucher when creating the first project.",
     "sources": {
+      "Model and chat API": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/olala-v1-0-mini-7a1b/",
+      "Public Cloud pricing": "https://www.ovhcloud.com/en/public-cloud/prices/?currency=USD",
       "AI API trial and conditions": "https://www.ovhcloud.com/en-sg/public-cloud/free-ai-api/",
       "API key setup": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started",
       "Public model list": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models"
     },
-    "verified_on": "2026-12-05"
+    "verified_on": "2026-12-06"
   },
   {
     "id": "infomaniak",
@@ -909,5 +911,78 @@
       "Regional model availability": "https://docs.oracle.com/en-us/iaas/Content/generative-ai/model-endpoint-regions.htm#north-america"
     },
     "verified_on": "2026-12-05"
+  },
+  {
+    "id": "pollinations",
+    "name": "Pollinations Classic",
+    "group": "recurring",
+    "offer": "Anonymous text generation allows up to 100 replies per IP per day, resetting at 00:00 UTC. Use one request at a time and wait at least 45 seconds between requests. Prompts are limited to 16,000 characters and replies to 1,500 tokens.",
+    "models": [
+      "openai-fast"
+    ],
+    "base_url": "https://text.pollinations.ai/v1",
+    "access": "OpenAI-compatible Chat Completions. The Classic endpoint accepts anonymous requests and requires no account, API key, or payment for requests within its free limits.",
+    "sources": {
+      "Classic API and limits": "https://github.com/pollinations/pollinations/blob/master/APIDOCS.md#text",
+      "Anonymous model list": "https://text.pollinations.ai/models"
+    },
+    "verified_on": "2026-12-06"
+  },
+  {
+    "id": "sovinfra",
+    "name": "SovInfra (France)",
+    "group": "evaluation",
+    "offer": "Eligible new accounts receive 1 billion trial tokens for 14 days, capped at 100 million tokens per day and two concurrent requests per account. The trial requires no payment card and ends without an automatic charge.",
+    "models": [
+      "gemma-4-31b",
+      "qwen3.8-27b"
+    ],
+    "base_url": "https://api.sovinfra.ai/v1",
+    "access": "OpenAI-compatible. Register with your name, email, and a professional or personal profile or website. Activate the trial and generate an API key. Resale of API access requires provider authorization.",
+    "sources": {
+      "Trial quota and conditions": "https://sovinfra.ai/terms",
+      "Pricing and models": "https://sovinfra.ai/pricing",
+      "Account registration": "https://app.sovinfra.ai/register",
+      "OpenAPI specification": "https://api.sovinfra.ai/openapi.json"
+    },
+    "verified_on": "2026-12-06"
+  },
+  {
+    "id": "ibm-watsonx",
+    "name": "IBM watsonx.ai Runtime Lite",
+    "group": "recurring",
+    "offer": "The Lite plan includes up to 300,000 foundation model tokens per month and two inference requests per second for evaluation. Check your region and project for the models available to your Lite account.",
+    "models": [
+      "ibm/granite-4-h-small",
+      "meta-llama/llama-3-3-70b-instruct",
+      "openai/gpt-oss-120b"
+    ],
+    "base_url": "https://us-south.ml.cloud.ibm.com",
+    "access": "IBM native Chat API at /ml/v1/text/chat. New IBM Cloud accounts generally require a payment card for identity verification, with exceptions for qualifying signup codes. Select a Lite Runtime instance in a supported region. Authenticate with an IAM bearer token and pass your project or space ID. The example URL uses Dallas.",
+    "sources": {
+      "Current Lite plan and limits": "https://www.ibm.com/docs/en/watsonx/saas?topic=cloud-watsonxai-runtime-plans",
+      "Published pricing": "https://www.ibm.com/products/watsonx-ai/pricing",
+      "Account and identity verification": "https://cloud.ibm.com/docs/account?topic=account-accountfaqs",
+      "Developer quickstart": "https://www.ibm.com/watsonx/developer/get-started/quick-start",
+      "Dallas chat model list": "https://us-south.ml.cloud.ibm.com/ml/v1/foundation_model_specs?version=2024-05-31&filters=function_text_chat&limit=100"
+    },
+    "verified_on": "2026-12-06"
+  },
+  {
+    "id": "lg-exaone",
+    "name": "LG AI Research EXAONE (South Korea)",
+    "group": "promotion",
+    "offer": "The platform currently offers 100 free API requests per day. Its FAQ publishes no end date. Opting in to analysis for model training can raise the quota. Terms limit use to noncommercial purposes and forbid providing access or accepting inputs from third parties.",
+    "models": [
+      "k-exaone_v2.5"
+    ],
+    "base_url": "https://api.exaone.ai/v1",
+    "access": "OpenAI-compatible Chat Completions. Register with accurate country information. Users must be at least 19 years old. Create an API key in your profile. Each account can hold one key, valid for 30 days.",
+    "sources": {
+      "Current free quota and key rules": "https://docs.exaone.ai/en/terms/faq",
+      "Model and chat API": "https://docs.exaone.ai/en/docs/k-exaone-2.5",
+      "Eligibility and use restrictions": "https://docs.exaone.ai/en/terms/terms-of-service"
+    },
+    "verified_on": "2026-12-06"
   }
 ]

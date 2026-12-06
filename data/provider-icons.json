@@ -210,5 +210,21 @@
   "scaleway": {
     "file": "scaleway.png",
     "source": "https://avatars.githubusercontent.com/u/5185491?v=4"
+  },
+  "pollinations": {
+    "file": "pollinations.png",
+    "source": "https://pollinations.ai/apple-touch-icon.png"
+  },
+  "sovinfra": {
+    "file": "sovinfra.png",
+    "source": "https://sovinfra.ai/icons/icon-192x192.png"
+  },
+  "ibm-watsonx": {
+    "file": "ibm-watsonx.png",
+    "source": "https://www.ibm.com/content/dam/adobe-cms/default-images/icon-192x192.png"
+  },
+  "lg-exaone": {
+    "file": "lg-exaone.png",
+    "source": "https://docs.exaone.ai/assets/images/favicon-96x96.png"
   }
 }
