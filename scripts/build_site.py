@@ -208,7 +208,11 @@ def build(output, now):
     for name, data in {"providers": providers, "model-catalog": snapshots}.items():
         (output / "data" / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     (output / "assets" / "provider-icons").mkdir(parents=True, exist_ok=True)
-    for filename in ("catalog.css", "60ed19b7dc6443cf93b25e1fa1611490.txt"):
+    for filename in (
+        "catalog.css",
+        "60ed19b7dc6443cf93b25e1fa1611490.txt",
+        "google8a818d879b347e83.html",
+    ):
         copyfile(ROOT / "site" / filename, output / filename)
     copyfile(ROOT / "assets" / HERO_IMAGE, output / "assets" / HERO_IMAGE)
     for key in active & icons.keys():

@@ -28,6 +28,11 @@ class SiteBuildTests(unittest.TestCase):
                 self.assertIn(f'<link rel="canonical" href="{SITE_URL}{path}">', page)
                 self.assertIn(visible_text, page)
             self.assertTrue((output / "data" / "model-catalog.json").is_file())
+            verification = "google8a818d879b347e83.html"
+            self.assertEqual(
+                (output / verification).read_text(encoding="utf-8").strip(),
+                f"google-site-verification: {verification}",
+            )
 
     def test_expired_promotion_is_hidden_from_the_public_directory(self):
         with tempfile.TemporaryDirectory() as directory:
