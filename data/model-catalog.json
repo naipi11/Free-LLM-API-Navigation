@@ -1,6 +1,6 @@
 {
   "bazaarlink": {
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
     "models": [
       {
         "id": "auto:free"
@@ -26,11 +26,8 @@
     ]
   },
   "exosai": {
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
     "models": [
-      {
-        "id": "deepseek-4.1-flash-1017-fast"
-      },
       {
         "id": "deepseek-v4.1-flash"
       },
@@ -41,16 +38,22 @@
         "id": "gpt-6-luna"
       },
       {
+        "id": "grok-4.5:free"
+      },
+      {
+        "id": "grok-4.6:free"
+      },
+      {
+        "id": "grok-4.7:free"
+      },
+      {
         "id": "mimo-v2.6-flash"
       }
     ]
   },
   "kilo": {
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
     "models": [
-      {
-        "id": "baidu/ernie-5.5-flash-preview:free"
-      },
       {
         "id": "kilo-auto/free"
       },
@@ -81,11 +84,8 @@
     ]
   },
   "openrouter": {
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
     "models": [
-      {
-        "id": "baidu/ernie-5.5-flash-preview:free"
-      },
       {
         "id": "google/gemma-4-26b-a4b-it:free"
       },
@@ -125,7 +125,7 @@
     ]
   },
   "requesty": {
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
     "models": [
       {
         "id": "google/gemma-4-31b-it"
@@ -142,7 +142,7 @@
     ]
   },
   "vercel": {
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
     "models": [
       {
         "id": "nvidia/nemotron-3.5-lightning-free"
@@ -161,11 +161,14 @@
       },
       {
         "id": "stealth/tinsel-alpha"
+      },
+      {
+        "id": "subquadratic/subq-savant-1.4"
       }
     ]
   },
   "xkiro": {
-    "checked_on": "2026-12-06",
+    "checked_on": "2026-12-07",
     "models": [
       {
         "id": "cohere/aya-expanse-32b"
@@ -276,10 +279,28 @@
         "id": "qwen/qwen3.8-omni-flash:free"
       },
       {
+        "id": "recursive/flint-v1.1:free"
+      },
+      {
+        "id": "reflection/beam-contributor:free"
+      },
+      {
         "id": "sensenova/sensenova-6.8-flash-lite"
       },
       {
         "id": "stealth/big-pickle"
+      },
+      {
+        "id": "stealth/glyph-cluster:free"
+      },
+      {
+        "id": "stealth/iceman:free"
+      },
+      {
+        "id": "stealth/tinsel-alpha:free"
+      },
+      {
+        "id": "subquadratic/subq-savant-1.4:free"
       }
     ]
   }
