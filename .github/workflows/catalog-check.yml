@@ -25,4 +25,5 @@ jobs:
         run: |
           python -m unittest discover -s tests -v
           python scripts/refresh.py --check
+          python -c 'from datetime import datetime, timezone; import json; from pathlib import Path; from scripts.verify_starnav import APPROVAL_FILE, approval_routes; approval_routes(json.loads(Path(APPROVAL_FILE).read_bytes()), datetime.now(timezone.utc))'
           git diff --check

@@ -200,7 +200,7 @@ The directory lists **79 providers**. Each row shows when the offer was last che
 
 ## Updates and sources
 
-GitHub Actions checks public model catalogs daily at 01:17 UTC. It adds or removes routes as free eligibility and pricing change and hides time-limited offers after their listed deadlines. If a source is temporarily unavailable, the directory retains the last successful snapshot and its date. Daily maintenance also reviews official notices and documentation for offer changes and newly available providers.
+GitHub Actions checks public model catalogs daily at 01:17 UTC (09:17 UTC+08:00), with a backup at 06:43 UTC (14:43 UTC+08:00). It adds or removes routes as free eligibility and pricing change and hides time-limited offers after their listed deadlines. If a source is temporarily unavailable, the directory retains the last successful snapshot and its date. Daily maintenance also reviews official notices and documentation for offer changes and newly available providers. See [StarNav sync and chat route review](docs/starnav-sync.md) for integration checks and the separate requirements for public chat.
 
 The original directory, AIMap, and LMSpeed provided the starting leads. Other public directories and searches broadened the coverage. Provider names, model names, and identifiers belong to their respective owners. The original repository content and update scripts are released under the MIT License.
 

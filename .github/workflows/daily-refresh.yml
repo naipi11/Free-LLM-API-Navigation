@@ -4,6 +4,8 @@ on:
   schedule:
     # 01:17 UTC (09:17 UTC+08:00)
     - cron: '17 1 * * *'
+    # Backup: 06:43 UTC (14:43 UTC+08:00)
+    - cron: '43 6 * * *'
   workflow_dispatch:
 
 permissions:
@@ -29,6 +31,7 @@ jobs:
       - name: Verify and publish the model catalog
         env:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
+          RUN_EVENT: ${{ github.event_name }}
         run: |
           set -euo pipefail
           git config user.name 'github-actions[bot]'
@@ -36,6 +39,10 @@ jobs:
           for attempt in 1 2 3; do
             git fetch --no-tags origin "$DEFAULT_BRANCH"
             git reset --hard FETCH_HEAD
+            if [[ "$RUN_EVENT" == 'schedule' ]] && [[ "$(python -m scripts.daily_refresh_due)" == 'current' ]] && python scripts/refresh.py --check; then
+              echo 'All active feeds already refreshed successfully for the current UTC+08:00 date.'
+              exit 0
+            fi
             python -m unittest discover -s tests -v
             result=0
             python scripts/refresh.py || result=$?
