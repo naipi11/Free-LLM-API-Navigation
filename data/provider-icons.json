@@ -226,5 +226,81 @@
   "lg-exaone": {
     "file": "lg-exaone.png",
     "source": "https://docs.exaone.ai/assets/images/favicon-96x96.png"
+  },
+  "sarashina": {
+    "file": "sarashina.png",
+    "source": "https://sarashina.ai/favicon.ico"
+  },
+  "hasa-open": {
+    "file": "hasa-open.png",
+    "source": "https://open.hasa.re.kr/assets/gitc-logo.png?v=20260726d"
+  },
+  "kenari": {
+    "file": "kenari.png",
+    "source": "https://kenari.id/favicon.svg"
+  },
+  "bharatrouter": {
+    "file": "bharatrouter.png",
+    "source": "https://www.bharatrouter.com/apple-touch-icon.png"
+  },
+  "nabh": {
+    "file": "nabh.png",
+    "source": "https://nabh.cloud/apple-touch-icon.png"
+  },
+  "wisa": {
+    "file": "wisa.png",
+    "source": "https://askwisa.com/assets/icon-192x192.png"
+  },
+  "felo": {
+    "file": "felo.png",
+    "source": "https://openapi.felo.ai/apple-icon.png"
+  },
+  "axforge": {
+    "file": "axforge.png",
+    "source": "https://axforge.ai/assets/favicon-96.png"
+  },
+  "sail-research": {
+    "file": "sail-research.png",
+    "source": "https://www.sailresearch.com/favicon.ico?favicon.3hei879b_calg.ico"
+  },
+  "telekom-llm-serving": {
+    "file": "telekom-llm-serving.png",
+    "source": "https://ai-data.telekom.com/favicon.ico?favicon.04jjtj22v3_-p.ico"
+  },
+  "entrim": {
+    "file": "entrim.png",
+    "source": "https://entrim.ai/favicon-96x96.png"
+  },
+  "sovereigneg-student": {
+    "file": "sovereigneg-student.png",
+    "source": "https://sovereigneg.com/icons/apple-icon.png"
+  },
+  "xinference-cloud": {
+    "file": "xinference-cloud.png",
+    "source": "https://xinference.co/wp-content/themes/xinference/assets/xinference-favicon.png"
+  },
+  "bunyan": {
+    "file": "bunyan.png",
+    "source": "https://bunyan.ai/favicon-96x96.png"
+  },
+  "sea-lion": {
+    "file": "sea-lion.png",
+    "source": "https://sea-lion.ai/wp-content/uploads/2024/08/purple_sealion-64x64-1.png"
+  },
+  "alapi-deep": {
+    "file": "alapi-deep.png",
+    "source": "https://alapi.deep.sa/favicon.ico"
+  },
+  "wekoya-bridge": {
+    "file": "wekoya-bridge.png",
+    "source": "https://bridge.wekoya.tech/apple-touch-icon.png"
+  },
+  "openference": {
+    "file": "openference.png",
+    "source": "https://openference.com/brand/pwa/apple-touch-icon.png"
+  },
+  "alibaba-intl": {
+    "file": "alibaba-cn.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/bailian-color.png"
   }
 }

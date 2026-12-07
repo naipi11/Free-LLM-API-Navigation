@@ -131,7 +131,7 @@
     "id": "sambanova",
     "name": "SambaNova Cloud",
     "group": "recurring",
-    "offer": "The official free-tier rate-limit table lists two preview models, each with 20 requests per minute, 20 requests per day, and 200,000 tokens per day. The official rate limits and signup plans pages describe payment requirements differently.",
+    "offer": "The official free-tier rate-limit table lists two preview models, each with 20 requests per minute, 20 requests per day, and 200,000 tokens per day. Preview models are intended for evaluation and developer experimentation. The rate-limit and signup pages describe payment requirements differently.",
     "models": [
       "gpt-oss-120b",
       "gemma-4-31B-it"
@@ -143,7 +143,7 @@
       "Setup documentation": "https://docs.sambanova.ai/docs/en/get-started/overview",
       "Plans": "https://cloud.sambanova.ai/plans"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-07"
   },
   {
     "id": "kilo",
@@ -377,19 +377,20 @@
     "id": "cohere",
     "name": "Cohere",
     "group": "evaluation",
-    "offer": "Evaluation keys allow 1,000 total API calls per month, with separate per-minute model limits. Production use requires a production key.",
+    "offer": "Standard Trial keys allow 1,000 total API calls per month, with separate per-minute model limits. Cohere restricts Trial keys to evaluation and prototyping, excluding commercial and production use.",
     "models": [
       "command-a-plus-05-2026",
       "command-a-03-2025"
     ],
     "base_url": "https://api.cohere.ai/compatibility/v1",
-    "access": "Use the OpenAI-compatible endpoint or Cohere's native API. Sign up for an evaluation key and follow Cohere's evaluation terms.",
+    "access": "Use the OpenAI-compatible endpoint or Cohere's native API. New accounts receive a Trial key. Cohere offers separate Evaluation keys with production-like limits through its sales team.",
     "sources": {
       "Limits and models": "https://docs.cohere.com/v1/docs/rate-limits",
-      "Evaluation and production": "https://docs.cohere.com/docs/going-live",
+      "Trial pricing and restrictions": "https://cohere.com/pricing",
+      "Key types and production": "https://docs.cohere.com/docs/going-live",
       "OpenAI compatibility": "https://docs.cohere.com/docs/compatibility-api"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-07"
   },
   {
     "id": "nvidia",
@@ -984,5 +985,413 @@
       "Eligibility and use restrictions": "https://docs.exaone.ai/en/terms/terms-of-service"
     },
     "verified_on": "2026-12-06"
+  },
+  {
+    "id": "sarashina",
+    "name": "SB Intuitions Sarashina (Japan)",
+    "group": "promotion",
+    "offer": "The public beta is free and has no published end date. The two thinking models listed here have a 30 RPM limit each, and Sarashina3 Nano has a 60 RPM limit. The terms permit use of inputs and outputs for model training.",
+    "models": [
+      "sarashina3.2-mini-thinking",
+      "sarashina3.2v-nano-thinking",
+      "sarashina3-nano"
+    ],
+    "base_url": "https://api.sarashina.ai/v1",
+    "access": "OpenAI-compatible. Register and create an API key. The terms limit eligibility to residents of Japan and organizations headquartered in Japan.",
+    "sources": {
+      "Free beta": "https://sarashina.ai/",
+      "Chat API": "https://docs.sarashina.ai/api-reference/chat-completions",
+      "Rate limits": "https://docs.sarashina.ai/rate-limits",
+      "Eligibility and data handling": "https://sarashina.ai/terms"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "hasa-open",
+    "name": "HASA Open (South Korea)",
+    "group": "evaluation",
+    "offer": "The free Development tier allows 500 successful general calls per key per day, 10 requests per minute, and one in-flight request. The account-wide ceiling is 20 million tokens per day. Daily quotas reset at midnight Korea Standard Time.",
+    "models": [
+      "midm-2.0-base",
+      "solar-open-100b",
+      "exaone-4.0-32b"
+    ],
+    "base_url": "https://open.hasa.re.kr/v1",
+    "access": "OpenAI-compatible. Register as an individual and generate a Development key for integration and testing. The public catalog lists the example IDs. Check availability for your key.",
+    "sources": {
+      "Account tiers and quotas": "https://open.hasa.re.kr/docs/accounts",
+      "OpenAI-compatible API guide": "https://open.hasa.re.kr/docs/api",
+      "Public model catalog": "https://open.hasa.re.kr/v1/models",
+      "Model card": "https://open.hasa.re.kr/models/midm-2.0-base"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "kenari",
+    "name": "Kenari (Indonesia)",
+    "group": "recurring",
+    "offer": "Free accounts get 50 requests per day and 5 requests per minute across free routes. Explicit `:free` routes cost Rp0. The `kenari-free` fallback uses free routes.",
+    "models": [
+      "glm-4-7-flash:free",
+      "lfm-3-1-7b:free",
+      "nemotron-3-5-lightning:free"
+    ],
+    "base_url": "https://kenari.id/v1",
+    "access": "OpenAI-compatible. Register and use an API key for inference. The free tier requires no top-up or payment card. The public models endpoint is available without a key.",
+    "sources": {
+      "Free-tier rules": "https://kenari.id/docs/free-models",
+      "Signup and payment requirements": "https://kenari.id/",
+      "Authentication": "https://kenari.id/docs/authentication",
+      "Public model catalog": "https://kenari.id/v1/models"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "bharatrouter",
+    "name": "BharatRouter (India)",
+    "group": "evaluation",
+    "offer": "Each new organization receives INR 100 in one-time trial credits. The terms say promotional credits can expire 30 to 90 days after grant, depending on the offer. Check the expiry shown for your grant.",
+    "models": [
+      "qwen2.5-7b-instruct"
+    ],
+    "base_url": "https://api.bharatrouter.com/v1",
+    "access": "OpenAI-compatible. Sign up with GitHub or Google and issue an API key. The trial requires no card. Signup credits can be used outside India. Paid top-ups are limited to India.",
+    "sources": {
+      "Trial credits": "https://www.bharatrouter.com/docs/billing",
+      "API quickstart": "https://www.bharatrouter.com/docs",
+      "Signup eligibility": "https://www.bharatrouter.com/",
+      "Credit expiry": "https://www.bharatrouter.com/legal/terms"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "nabh",
+    "name": "nabh.cloud (India)",
+    "group": "recurring",
+    "offer": "The Free plan provides 50 credits at signup and 50 credits each month, replenished on the first. It supports one key, up to 5 requests per minute, and 500 requests per day. Inference on the listed model draws from the credit balance.",
+    "models": [
+      "gpt-oss-20b"
+    ],
+    "base_url": "https://api.nabh.cloud/v1",
+    "access": "OpenAI-compatible. Create a Free account and an API key. A payment card is not required for the Free plan.",
+    "sources": {
+      "Free plan and limits": "https://nabh.cloud/pricing/",
+      "Model and rates": "https://app.nabh.cloud/models/gpt-oss-20b",
+      "API quickstart": "https://nabh.cloud/docs/quickstart/",
+      "Terms": "https://nabh.cloud/terms/"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "wisa",
+    "name": "WISA AI API (Vietnam)",
+    "group": "evaluation",
+    "offer": "Email signup includes VND 10,000 in one-time trial credits. Eligible models draw from that balance at their published rates. Requests stop when the balance is insufficient.",
+    "models": [
+      "glm-5.3-flash"
+    ],
+    "base_url": "https://api.askwisa.com/v1",
+    "access": "OpenAI-compatible. Register by email and create an API key. The signup offer requires no payment card.",
+    "sources": {
+      "Trial credit and eligible models": "https://askwisa.com/api-ai-mien-phi",
+      "API documentation": "https://askwisa.com/api-docs",
+      "Signup and setup": "https://askwisa.com/huong-dan"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "alibaba-intl",
+    "name": "Alibaba Cloud Model Studio (Singapore)",
+    "group": "evaluation",
+    "offer": "First activation in the Singapore region grants model-specific free quotas for 90 days. The current pricing page lists 1 million free tokens for the example model. Enable Free Quota Only to stop billable requests after the allowance runs out.",
+    "models": [
+      "qwen3.7-plus"
+    ],
+    "base_url": "https://{WorkspaceId}.ap-southeast-1.maas.aliyuncs.com/compatible-mode/v1",
+    "access": "OpenAI-compatible. Activate the international service, select Singapore, and use a key issued for that region. Replace `{WorkspaceId}` with your workspace ID. The documented older Singapore base URL uses `dashscope-intl.aliyuncs.com`.",
+    "sources": {
+      "First-activation quota and free-only setting": "https://www.alibabacloud.com/help/en/model-studio/new-free-quota",
+      "Model pricing": "https://www.alibabacloud.com/help/en/model-studio/model-pricing",
+      "Region and workspace requirements": "https://www.alibabacloud.com/help/en/model-studio/regions",
+      "OpenAI compatibility": "https://www.alibabacloud.com/help/en/model-studio/compatibility-of-openai-with-dashscope"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "felo",
+    "name": "Felo API Platform",
+    "group": "promotion",
+    "offer": "Selected models have zero input and output prices during a limited-time API trial. The provider does not publish an end date or a fixed quota for the example route.",
+    "models": [
+      "gemma-4-26b-a4b-it:free"
+    ],
+    "base_url": "https://openapi.felo.ai/api/v1",
+    "access": "Sign up and use an API key. The platform documents OpenAI-compatible Chat Completions. The model card recommends Messages for the example route. Free access requires no payment card or positive balance. A negative balance blocks requests.",
+    "sources": {
+      "Free access and eligibility": "https://openapi.felo.ai/en/free-llm-api",
+      "Example model and prices": "https://openapi.felo.ai/models/google/gemma-4-26b-a4b-it:free",
+      "API quickstart": "https://openapi.felo.ai/docs/getting-started"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "axforge",
+    "name": "AxForge (Sweden)",
+    "group": "recurring",
+    "offer": "The current Free tier includes 3 million serverless inference tokens every 30 days. Paid usage beyond the included balance requires prepaid credits.",
+    "models": [
+      "qwen3.8-27b-nvfp4"
+    ],
+    "base_url": "https://api.axforge.ai/v1",
+    "access": "OpenAI-compatible. Sign up, complete the card check, and create an API key. The provider says the check does not charge the card. The documented serverless region is Stockholm.",
+    "sources": {
+      "Current free allowance": "https://axforge.ai/pricing/",
+      "Chat quickstart": "https://dev.axforge.ai/docs/quickstart/",
+      "Regional details": "https://dev.axforge.ai/docs/regions-data/",
+      "Service terms": "https://axforge.ai/terms.html"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "regolo",
+    "name": "Regolo.ai (Italy)",
+    "group": "evaluation",
+    "offer": "The 30-day trial includes up to 1 million tokens per day across Core models, with lower rate limits than paid plans. After the trial, inference requires purchasing credits.",
+    "models": [
+      "mistral-small-4-119b",
+      "gpt-oss-120b",
+      "qwen3.8-27b"
+    ],
+    "base_url": "https://api.regolo.ai/v1",
+    "access": "OpenAI-compatible. Register and generate an API key. The trial requires no payment card. Inference is hosted in the EU.",
+    "sources": {
+      "Free trial and model classes": "https://regolo.ai/pricing/",
+      "Billing and transition after trial": "https://regolo.ai/faq/",
+      "Chat examples": "https://regolo.ai/",
+      "Core model catalog": "https://regolo.ai/pricing-update/"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "sail-research",
+    "name": "Sail Research",
+    "group": "recurring",
+    "offer": "The Free plan includes USD 5 in monthly credits. Inference uses credits at the published per-token prices. Check the dashboard before enabling paid usage.",
+    "models": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "moonshotai/Kimi-K3.1-Pro",
+      "zai-org/GLM-5.3"
+    ],
+    "base_url": "https://api.sailresearch.com/v1",
+    "access": "OpenAI-compatible. Register, add a payment method to unlock the free credits, and create an API key.",
+    "sources": {
+      "Models and published rates": "https://www.sailresearch.com/",
+      "Free-plan credit and billing": "https://www.sailresearch.com/support",
+      "Payment method requirements": "https://www.sailresearch.com/sailboxes",
+      "Chat API specification": "https://skmtc.dev/sailresearch/apis/sail-api/docs/chat/completions/post"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "telekom-llm-serving",
+    "name": "T-Systems LLM Serving (Germany)",
+    "group": "evaluation",
+    "offer": "The trial includes 5 million tokens for up to three months. The authentication guide says trial keys can access all models, including Premium models.",
+    "models": [
+      "gpt-oss-120b"
+    ],
+    "base_url": "https://llm-server.llmhub.t-systems.net/v2",
+    "access": "OpenAI-compatible. Register for the trial and issue a key in the API Key Portal. No payment card is required. Check the provider's hosting terms for your chosen model.",
+    "sources": {
+      "Trial quota and signup": "https://ai-data.telekom.com/en/solutions/platform/llm-serving-hub",
+      "Trial key and chat example": "https://docs.llmhub.t-systems.net/getting-started/authentication/",
+      "Hosting and model FAQ": "https://docs.llmhub.t-systems.net/faq/"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "entrim",
+    "name": "Entrim Model API (Slovenia)",
+    "group": "evaluation",
+    "offer": "New accounts can claim USD 10 in one-time credits within seven days of verifying their email. The terms give unused promotional credits a 14-day life after grant unless the account makes a paid top-up.",
+    "models": [
+      "deepseek-ai/DeepSeek-V4.1-Flash-1017",
+      "zai-org/GLM-5.3-Flash",
+      "Qwen/Qwen3.8-27B"
+    ],
+    "base_url": "https://api.entrim.ai/v1",
+    "access": "OpenAI-compatible. Verify your email, add a valid card, and create an API key. Card verification uses a temporary USD 1 authorization hold. The public catalog lists the example models in Slovenia.",
+    "sources": {
+      "Trial credit": "https://entrim.ai/pricing/",
+      "Claim window and card verification": "https://entrim.ai/terms-of-service/",
+      "API documentation": "https://docs.entrim.ai/",
+      "Public model catalog": "https://api.entrim.ai/v1/models"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "packet-ai",
+    "name": "packet.ai Token Factory",
+    "group": "promotion",
+    "offer": "Token Factory input and output are free during the published promotion. Metered pricing starts when the promotion ends. The provider says the wallet can go negative and that Token Factory usage is outside its budget controls.",
+    "models": [
+      "minimaxai-minimax-m3-1-flash"
+    ],
+    "base_url": "https://api.packet.ai/v1",
+    "access": "OpenAI-compatible. Sign up, verify your phone number, and create a Token Factory API key where the feature is available in your dashboard. The promotion requires no payment card.",
+    "sources": {
+      "Promotion deadline and billing": "https://dash.packet.ai/docs/token-factory-billing",
+      "Card-free promotion": "https://packet.ai/token-factory-free",
+      "Signup and API setup": "https://dash.packet.ai/docs/token-factory-quickstart",
+      "Current model IDs": "https://dash.packet.ai/docs/token-factory-models",
+      "OpenAI-compatible launch notes": "https://packet.ai/blog/openai-compatible-api-quickstart-token-factory"
+    },
+    "verified_on": "2026-12-07",
+    "expires_at": "2026-12-16T00:00:00Z"
+  },
+  {
+    "id": "bigiverse",
+    "name": "Bigiverse (Nigeria)",
+    "group": "recurring",
+    "offer": "The provider lists dedicated zero-priced routes prefixed `free/`. Access requires at least NGN 100 of account funding. Other routes use their published prices.",
+    "models": [
+      "free/qwen3.8:27b",
+      "free/ibm/granite4.1:8b",
+      "free/qwen3.6:35b"
+    ],
+    "base_url": "https://api.bigiverse.com/core/v1",
+    "access": "OpenAI-compatible. Register, meet the funding minimum, then create an API key. Use the full `free/` route ID.",
+    "sources": {
+      "Free model list and funding requirement": "https://bigiverse.com/free-models",
+      "Example model card": "https://bigiverse.com/models/free/qwen3.8:27b",
+      "API documentation": "https://docs.bigiverse.com/",
+      "Public model catalog": "https://api.bigiverse.com/core/v1/models"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "sovereigneg-student",
+    "name": "SovereignEG Student Plan (Egypt)",
+    "group": "recurring",
+    "offer": "Verified students receive a daily free quota on eligible Egypt-hosted models, reset at midnight Cairo time. The dashboard shows the quota and eligible models. Student verification lasts 365 days and can be renewed.",
+    "models": [
+      "gpt-oss-20b"
+    ],
+    "base_url": "https://backend.sovereigneg.com/v1",
+    "access": "OpenAI-compatible. Verify a personal account email, a unique mobile number, and a supported university email. Create an API key. Disable automatic balance use if you want requests to stop at the free limit.",
+    "sources": {
+      "Student verification and daily quota": "https://dev.sovereigneg.com/docs/student-plan",
+      "Example model and API setup": "https://dev.sovereigneg.com/docs/opencode",
+      "Terms": "https://dev.sovereigneg.com/legal/terms"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "xinference-cloud",
+    "name": "Xinference Model API Startup Program (Australia)",
+    "group": "evaluation",
+    "offer": "The program offers USD 1,000 in first-month Model API credits to the first 100 approved new AI-native companies. Qualifying startups in partner accelerator or investor portfolios can receive USD 2,000. Usage beyond the credits follows published pricing.",
+    "models": [
+      "deepseek-v4.1-flash",
+      "glm-5.3"
+    ],
+    "base_url": "https://cloud.xinference.co/v1",
+    "access": "OpenAI-compatible. Apply with a company name and work email. The provider provisions credits after approval. Check your account and enable an API key before calling a model.",
+    "sources": {
+      "Startup eligibility and credit terms": "https://xinference.co/startups/program.html",
+      "API base URL, example models, and pricing": "https://xinference.co/"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "bunyan",
+    "name": "Bunyan (Saudi Arabia)",
+    "group": "evaluation",
+    "offer": "The provider advertises a 14-day free trial with USD 30 in credits for tokens and APIs. Riyadh is the currently advertised live region. Check the onboarding form for current eligibility and payment verification requirements.",
+    "models": [
+      "global/glm-5.3-flash"
+    ],
+    "base_url": "https://inference-v2.bunyan.ai/v1/",
+    "access": "OpenAI-compatible. Request an API key through the provider's onboarding form. Use the production inference base URL and check your assigned model access.",
+    "sources": {
+      "Trial and live region": "https://bunyan.ai/",
+      "Production API and model ID": "https://wiki.bunyan.ai/deploying-ai-models/llm-endpoints/"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "sea-lion",
+    "name": "AI Singapore SEA-LION",
+    "group": "evaluation",
+    "offer": "The free evaluation API allows 10 requests per minute per user. The trial key is intended for evaluation and development.",
+    "models": [
+      "aisingapore/Qwen-SEA-LION-v4.5-27B-IT"
+    ],
+    "base_url": "https://api.sea-lion.ai/v1",
+    "access": "OpenAI-compatible. Sign in to the SEA-LION Playground with a Google account and request a trial API key from the Key Manager.",
+    "sources": {
+      "Free API and rate limit": "https://sea-lion.ai/try-sea-lion/",
+      "Key setup and chat model example": "https://docs.sea-lion.ai/guides/inferencing/api",
+      "Trial key purpose": "https://sea-lion.ai/blog/announcing-sea-lion-v5-our-largest-model-frontier-level-performance-and-open/"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "alapi-deep",
+    "name": "DEEP.SA alAPI (Saudi Arabia)",
+    "group": "evaluation",
+    "offer": "The live Starter offer includes seven free days, 60 requests per minute, and one concurrent request. It covers Saudi-hosted and global model catalogs. The plan does not publish a trial-specific token allowance.",
+    "models": [
+      "qwen/qwen3.8-27b",
+      "gpt-oss-120b",
+      "llama-3.3-70b"
+    ],
+    "base_url": "https://alapi.deep.sa/v1",
+    "access": "OpenAI-compatible. Registration is limited to Saudi Arabia and requires a Saudi mobile number with SMS verification and an email address. Create an API key. The Starter trial requires no payment card.",
+    "sources": {
+      "Current Starter trial and example models": "https://alapi.deep.sa/pricing",
+      "Saudi signup requirements": "https://alapi.deep.sa/signup",
+      "API setup": "https://alapi.deep.sa/"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "wekoya-bridge",
+    "name": "Bridge by Wekoya (Nigeria)",
+    "group": "evaluation",
+    "offer": "A personal wallet can claim a one-time NGN 2,000 welcome credit. Company wallets do not receive the automatic welcome credit. Inference draws from the wallet at the published model rates.",
+    "models": [
+      "gpt-6-luna",
+      "deepseek-v4.1-flash",
+      "gemini-3.5-flash-lite"
+    ],
+    "base_url": "https://wekoya-api.wekoya.tech/v1",
+    "access": "OpenAI-compatible. Users must be at least 18. Sign up, add a phone number, set up a Nigerian account number in the personal wallet, and create an API key. A payment card is optional.",
+    "sources": {
+      "Signup offer and wallet setup": "https://bridge.wekoya.tech/blog/openai-claude-gemini-api-in-nigeria",
+      "Company wallet and credit FAQ": "https://bridge.wekoya.tech/docs/faq",
+      "API setup": "https://bridge.wekoya.tech/docs",
+      "Public rates and model IDs": "https://wekoya-api.wekoya.tech/v1/pricing",
+      "Eligibility terms": "https://bridge.wekoya.tech/terms"
+    },
+    "verified_on": "2026-12-07"
+  },
+  {
+    "id": "openference",
+    "name": "Openference",
+    "group": "promotion",
+    "offer": "Selected campaign routes have zero token prices through their respective end dates. The DeepSeek example is available through January 31, 2027 UTC. Free calls have their own concurrency, daily, and per-minute limits.",
+    "models": [
+      "DeepSeek-V4.1-Flash-1017-Free"
+    ],
+    "base_url": "https://api.openference.com/v1",
+    "access": "OpenAI-compatible. Register and create an API key. The campaign requires an existing plan or at least USD 1 in credits. Send Chat Completions with `stream: true`. Qualifying free calls do not consume plan allowance or wallet credits. Age and sanctions restrictions apply.",
+    "sources": {
+      "Campaign eligibility and model deadlines": "https://openference.com/free-ai-api",
+      "Public model catalog": "https://api.openference.com/v1/models",
+      "Eligibility terms": "https://openference.com/terms-of-service"
+    },
+    "verified_on": "2026-12-07",
+    "expires_at": "2027-02-01T00:00:00Z"
   }
 ]
