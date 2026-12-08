@@ -16,9 +16,20 @@ from urllib.request import Request, urlopen
 ROOT = Path(__file__).resolve().parents[1]
 CHANNELS = ROOT / "data" / "providers.json"
 SNAPSHOT = ROOT / "data" / "model-catalog.json"
+RESOURCES = ROOT / "data" / "free-ai-resources.json"
 BEIJING = timezone(timedelta(hours=8))
 MAX_BYTES = 8 * 1024 * 1024
 MODEL_ID = re.compile(r"[A-Za-z0-9_~@][A-Za-z0-9/_.:+@~-]{0,159}\Z")
+RESOURCE_ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
+RESOURCE_CATEGORIES = {
+    "coding": "AI coding tools",
+    "chat": "AI chat and research",
+    "creative": "Creative AI tools",
+    "compute": "Cloud and compute",
+    "grants": "Startup and student grants",
+}
+DISCOVERY_HOSTS = {"vibefather.ai", "www.vibefather.ai"}
+PLACEHOLDER_HOSTS = {"example.com", "www.example.com", "example.org", "www.example.org"}
 FEEDS = {
     "openrouter": ("OpenRouter", "https://openrouter.ai/api/v1/models", "[Free routes](https://openrouter.ai/collections/free-models/)"),
     "kilo": ("Kilo Gateway", "https://ai-gateway.kilo.ai/api/v1/models", "[Free routes](https://kilo.ai/docs/gateway/usage-and-billing)"),
@@ -26,7 +37,7 @@ FEEDS = {
     "vercel": ("Vercel AI Gateway", "https://ai-gateway.vercel.sh/v1/models", "[Zero-price promotions](https://vercel.com/ai-gateway/models?features=free)"),
     "requesty": ("Requesty", "https://router.requesty.ai/v1/models", "[Free routes](https://www.requesty.ai/models/free)"),
     "xkiro": ("xKiro", "https://api.xkiro.com/v1/models", "[Free-tier pricing](https://docs.xkiro.com/models/pricing/)"),
-    "exosai": ("ExosAI", "https://api.exosai.tech/api/pricing", "[Free billing](https://docs.exosai.tech/credits-and-billing)"),
+    "exosai": ("ExosAI", "https://api.exosai.tech/v1/catalog", "[Free billing](https://docs.exosai.tech/credits-and-billing)"),
 }
 GROUPS = {
     "recurring": "Ongoing free plans",
@@ -136,29 +147,47 @@ def free_route(feed, row):
 
 
 def collect_exosai_models(rows):
-    required = {"model_name", "quota_type", "model_price", "enable_groups", "supported_endpoint_types"}
+    required = {
+        "id", "deprecated", "maintenance", "coding_only", "access",
+        "rate_group", "capabilities", "pricing",
+    }
     models = set()
     for row in rows:
         if (
             not isinstance(row, dict)
             or not required <= row.keys()
-            or not isinstance(row["model_name"], str)
-            or type(row["quota_type"]) is not int
-            or type(row["model_price"]) not in (int, float)
-            or not isinstance(row["enable_groups"], list)
-            or not isinstance(row["supported_endpoint_types"], list)
+            or not isinstance(row["id"], str)
+            or type(row["deprecated"]) is not bool
+            or type(row["maintenance"]) is not bool
+            or type(row["coding_only"]) is not bool
+            or row["access"] is not None and not isinstance(row["access"], dict)
+            or not isinstance(row["rate_group"], str)
+            or not isinstance(row["capabilities"], dict)
+            or not isinstance(row["pricing"], dict)
+            or "inputPer1M" not in row["pricing"]
+            or "outputPer1M" not in row["pricing"]
+            or type(row["pricing"].get("known")) is not bool
+            or not isinstance(row["pricing"].get("basis"), str)
         ):
-            raise ValueError("The ExosAI public pricing catalog is missing expected model fields")
-        model = row["model_name"]
-        # Fixed request prices use quota_type 1. Billing expressions can override model_price.
+            raise ValueError("The ExosAI public catalog is missing expected model fields")
+        model = row["id"]
+        pricing = row["pricing"]
+        # Community routes send prompts to independent contributors, so they are
+        # not treated as official provider-hosted free routes.
         if (
             MODEL_ID.fullmatch(model)
-            and row["quota_type"] == 1
-            and zero(row["model_price"])
-            and row.get("billing_mode", "") in ("", "ratio")
-            and not row.get("billing_expr")
-            and "default" in row["enable_groups"]
-            and "openai" in row["supported_endpoint_types"]
+            and row["deprecated"] is False
+            and row["maintenance"] is False
+            and row["coding_only"] is False
+            and isinstance(row["access"], dict)
+            and row["access"].get("billing_mode") == "free"
+            and row["rate_group"] == "free"
+            and row["capabilities"].get("chat") is True
+            and not row.get("community")
+            and pricing.get("known") is True
+            and pricing.get("basis") == "explicit"
+            and zero(pricing.get("inputPer1M"))
+            and zero(pricing.get("outputPer1M"))
         ):
             models.add(model)
     return [{"id": model} for model in sorted(models, key=str.casefold)]
@@ -169,11 +198,8 @@ def collect_models(feed, payload, now):
     if not isinstance(rows, list) or not rows:
         raise ValueError("The catalog data array is empty or missing")
     if feed == "exosai":
-        if payload.get("success") is not True:
-            raise ValueError("The ExosAI pricing catalog reported an error")
-        groups = payload.get("usable_group")
-        if not isinstance(groups, dict) or not isinstance(groups.get("default"), str) or not groups["default"].strip():
-            raise ValueError("The ExosAI pricing catalog is missing the default group")
+        if payload.get("object") != "list" or payload.get("pricingEnabled") is not True:
+            raise ValueError("The ExosAI public catalog is not advertising enabled pricing")
         return collect_exosai_models(rows)
 
     input_key, output_key = {
@@ -239,6 +265,64 @@ def validate_channels(channels):
                 raise ValueError(f"Links for provider {item['id']} must use HTTPS")
         if item.get("expires_at"):
             parse_expiry(item["expires_at"])
+
+
+def https_url(value):
+    if not isinstance(value, str):
+        return False
+    parsed = urlsplit(value)
+    return parsed.scheme == "https" and bool(parsed.hostname)
+
+
+def validate_resources(resources):
+    if not isinstance(resources, list):
+        raise ValueError("Free AI resources must be a list")
+    known = set()
+    for item in resources:
+        if not isinstance(item, dict):
+            raise ValueError("Every free AI resource must be an object")
+        resource_id = item.get("id")
+        if not isinstance(resource_id, str) or not RESOURCE_ID.fullmatch(resource_id):
+            raise ValueError(f"Invalid resource ID {resource_id!r}")
+        if resource_id in known:
+            raise ValueError(f"Invalid or duplicate resource ID {resource_id}")
+        known.add(resource_id)
+        if item.get("category") not in RESOURCE_CATEGORIES:
+            raise ValueError(f"Resource {resource_id} has an invalid category")
+        for field in (
+            "name",
+            "offer",
+            "eligibility",
+            "requirements",
+            "verification_status",
+            "verified_on",
+        ):
+            value = item.get(field)
+            if not isinstance(value, str) or not value.strip():
+                raise ValueError(f"Resource {resource_id} is missing {field}")
+        if item["verification_status"] != "verified":
+            raise ValueError(f"Resource {resource_id} has an unpublished verification status")
+        try:
+            datetime.fromisoformat(item["verified_on"])
+        except ValueError as error:
+            raise ValueError(f"Resource {resource_id} has an invalid verified_on date") from error
+        sources = item.get("official_sources")
+        if not isinstance(sources, dict) or not sources:
+            raise ValueError(f"Resource {resource_id} is missing an official source")
+        for label, url in sources.items():
+            if not isinstance(label, str) or not label.strip() or not https_url(url):
+                raise ValueError(f"Links for resource {resource_id} must use HTTPS")
+            if urlsplit(url).hostname in DISCOVERY_HOSTS:
+                raise ValueError(f"Resource {resource_id} uses a discovery page as an official source")
+            if urlsplit(url).hostname in PLACEHOLDER_HOSTS:
+                raise ValueError(f"Resource {resource_id} uses a placeholder host as an official source")
+        if not https_url(item.get("discovery_source")):
+            raise ValueError(f"Links for resource {resource_id} must use HTTPS")
+        if urlsplit(item["discovery_source"]).hostname in PLACEHOLDER_HOSTS:
+            raise ValueError(f"Resource {resource_id} uses a placeholder host as a discovery source")
+        if item.get("expires_at"):
+            parse_expiry(item["expires_at"])
+    return resources
 
 
 def cell(value):
@@ -351,6 +435,7 @@ def main():
     now = datetime.now(timezone.utc)
     channels = read_json(CHANNELS)
     validate_channels(channels)
+    validate_resources(read_json(RESOURCES))
     provider_icons = read_icons("provider")
     model_icons = read_icons("model")
     active_channels = {entry["id"] for entry in keep_active(channels, now)}

@@ -1,0 +1,398 @@
+[
+  {
+    "id": "github-copilot-free",
+    "name": "GitHub Copilot Free",
+    "category": "coding",
+    "offer": "Copilot Free includes inline suggestions limited to 2,000 completions per month, plus a monthly allowance of GitHub AI credits for chat and agent use. Model access on the Free and Student plans uses automatic model selection.",
+    "eligibility": "Anyone with a GitHub account can use the Free plan.",
+    "requirements": "A GitHub account is required. No payment card is required.",
+    "official_sources": {
+      "Plans for GitHub Copilot": "https://docs.github.com/en/copilot/get-started/plans-for-github-copilot"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "github-copilot-student",
+    "name": "GitHub Copilot Student",
+    "category": "coding",
+    "offer": "Verified students get Copilot's features for free, including a monthly allowance of GitHub AI credits, unlimited inline suggestions, and limited chat and agent use with automatic model selection. The plan is not unlimited.",
+    "eligibility": "Verified students through the GitHub Student Developer Pack.",
+    "requirements": "A verified student account is required. No payment card is required.",
+    "official_sources": {
+      "Plans for GitHub Copilot": "https://docs.github.com/en/copilot/get-started/plans-for-github-copilot",
+      "Student Developer Pack": "https://education.github.com/pack"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "google-antigravity",
+    "name": "Google Antigravity",
+    "category": "coding",
+    "offer": "The individual plan costs $0 per month and includes access across the Antigravity app, CLI, IDE extensions, and Python SDK, with a baseline agent quota refreshed weekly. The included model is Gemini 4 Hydrogen. Google does not publish the quota amount.",
+    "eligibility": "Anyone with an eligible Google account can start on the individual plan.",
+    "requirements": "A Google account is required. No payment card is required to start.",
+    "official_sources": {
+      "Pricing and plans": "https://antigravity.google/pricing/"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "devin-desktop-free",
+    "name": "Devin Desktop (formerly Windsurf)",
+    "category": "coding",
+    "offer": "The Free plan costs $0 per month and includes a light quota for coding with agents, limited model availability, unlimited inline edits, and unlimited Tab completions. Free mode allows 2 concurrent sessions per user. The quota amount is not published.",
+    "eligibility": "Anyone with an eligible account can use the Free plan.",
+    "requirements": "An account is required. Check the current signup page for payment requirements.",
+    "official_sources": {
+      "Pricing": "https://devin.ai/pricing",
+      "Usage documentation": "https://docs.devin.ai/desktop/accounts/usage"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "trae-free",
+    "name": "Trae",
+    "category": "coding",
+    "offer": "The Free plan costs $0 and includes Auto mode only, limited usage, and limited Autocomplete. The official pricing page does not publish the exact Free usage amounts.",
+    "eligibility": "Anyone with an eligible account can use the Free plan.",
+    "requirements": "An account is required. Check the current signup page for payment requirements.",
+    "official_sources": {
+      "Pricing": "https://www.trae.ai/pricing"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "workbuddy-code-free",
+    "name": "WorkBuddy Code",
+    "category": "coding",
+    "offer": "The Free plan includes 100 base credits per month, 5,000 real-time code completions per month, 3 automated tasks, and automatic model routing. A limited-time promotion currently adds 30 credits per day, unlimited completions, all-model routing, and up to 99 automated tasks. Standard quotas resume when the promotion ends, and no end date is published.",
+    "eligibility": "Anyone with an eligible account can use the Free plan.",
+    "requirements": "An account is required. Check the current signup page for payment requirements.",
+    "official_sources": {
+      "Pricing": "https://www.codebuddy.ai/docs/ide/Account/pricing"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "aws-kiro-free",
+    "name": "AWS Kiro",
+    "category": "coding",
+    "offer": "Kiro Free costs $0 per month and includes 50 credits with open-weight models and limited Claude Sonnet 4.5. The separate 500-credit trial requires an upgrade to Pro, so it is not a free signup reward.",
+    "eligibility": "Anyone with an eligible account can use the Free plan.",
+    "requirements": "An account is required. The 500-credit trial requires a paid Pro upgrade and a valid payment card.",
+    "official_sources": {
+      "Pricing": "https://kiro.dev/pricing/"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "lovable-free",
+    "name": "Lovable",
+    "category": "coding",
+    "offer": "The Free plan costs $0 and includes a daily grant of 5 build credits (up to 30 per month), a monthly grant of 20 Cloud credits, monthly credits for AI features, and 1 credit per month for connectors billed by Lovable. Daily build credits expire at the end of each day and do not roll over.",
+    "eligibility": "Anyone with an eligible account can use the Free plan.",
+    "requirements": "An account is required. No credit card is required.",
+    "official_sources": {
+      "Pricing": "https://lovable.dev/pricing"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "bolt-free",
+    "name": "Bolt",
+    "category": "coding",
+    "offer": "The Free plan costs $0 per month and includes 1 million tokens per month with a 300,000 daily token limit, public and private projects, up to 3 collaborators, unlimited databases, and website hosting. Free tokens do not accumulate.",
+    "eligibility": "Anyone with an eligible account can use the Free plan.",
+    "requirements": "An account is required. Check the current signup page for payment requirements.",
+    "official_sources": {
+      "Pricing": "https://bolt.new/pricing"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "v0-free",
+    "name": "v0 by Vercel",
+    "category": "coding",
+    "offer": "The Free plan costs $0 per month and includes free access to v0, deployment to Vercel, Design Mode, GitHub sync, and a limit of 7 messages per day.",
+    "eligibility": "Anyone with an eligible Vercel account can use the Free plan.",
+    "requirements": "An account is required. Check the current signup page for payment requirements.",
+    "official_sources": {
+      "Pricing": "https://v0.app/pricing"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "zed-personal",
+    "name": "Zed",
+    "category": "coding",
+    "offer": "The Personal editor plan is $0 forever and supports unlimited use with your own API keys or external agents. It includes no recurring free hosted AI allowance. The separate Pro trial provides $5 of tokens and unlimited accepted edit predictions for 14 days, ending when the balance is used or the 14 days pass.",
+    "eligibility": "Anyone can use the Personal plan.",
+    "requirements": "No account is required for the editor. Hosted AI requires your own API key, an external agent, or a Pro trial with no credit card.",
+    "official_sources": {
+      "Pricing": "https://zed.dev/pricing"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "warp-free",
+    "name": "Warp",
+    "category": "coding",
+    "offer": "The Free plan costs $0 per month and includes the core terminal, Warp Agent CLI access, and up to 30 cloud-stored conversations. Additional agent usage is billed pay as you go, and the plan includes no bundled free AI requests. You can power the agent with your own API keys, SuperGrok, a custom OpenAI-compatible endpoint, or a ChatGPT sign-in.",
+    "eligibility": "Anyone with an eligible account can use the Free plan.",
+    "requirements": "An account is required. Bundled AI usage beyond the free terminal requires your own keys or pay-as-you-go usage.",
+    "official_sources": {
+      "Pricing": "https://www.warp.dev/pricing"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "kilo-code-auto-free",
+    "name": "Kilo Code Auto Free",
+    "category": "coding",
+    "offer": "Auto Free is a Kilo-provided tier that routes requests to the best available free models with no configuration. Providers may log prompts and outputs and use them to improve their services, and Auto Free may route to NVIDIA free endpoints that are for trial use only. Do not submit personal or confidential data.",
+    "eligibility": "Anyone with a Kilo Code account can use Auto Free.",
+    "requirements": "An account is required. Anonymous gateway access is limited to 200 requests per hour per IP address.",
+    "official_sources": {
+      "Using Kilo for free": "https://kilo.ai/docs/getting-started/using-kilo-for-free",
+      "Gateway authentication": "https://kilo.ai/docs/gateway/authentication"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "elevenlabs-free",
+    "name": "ElevenLabs",
+    "category": "creative",
+    "offer": "The Free plan costs $0 per month and includes 10,000 credits per month and 3 Studio projects. It includes Text to Speech, Speech to Text, Sound Effects, Voice Design, Music, Productions, and Image. The free plan has no commercial license.",
+    "eligibility": "Anyone with an eligible account can use the Free plan.",
+    "requirements": "An account is required. Check the current pricing page for credit resets and API usage rules.",
+    "official_sources": {
+      "Pricing": "https://elevenlabs.io/pricing"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "suno-free",
+    "name": "Suno",
+    "category": "creative",
+    "offer": "The Free plan costs $0 per month and includes access to the free models, 50 song credits per day, standard features, uploads of up to 8 minutes of audio, and a shared creation queue. It excludes monthly song downloads, commercial rights, and add-on credit purchases.",
+    "eligibility": "Anyone with an eligible account can use the Free plan.",
+    "requirements": "An account is required. No credit card is required.",
+    "official_sources": {
+      "Pricing": "https://suno.com/pricing"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "dify-cloud-sandbox",
+    "name": "Dify Cloud Sandbox",
+    "category": "creative",
+    "offer": "The Sandbox plan is free and includes 1 team workspace, 1 member, and a limited number of apps, knowledge documents, and message credits. The pricing page does not state the period for the message credits. From December 14, 2026, Sandbox workspaces have a shared limit of 50 requests per minute and 500 App Runs per workspace per calendar month, and new workspaces have 1,000 total Trigger Events.",
+    "eligibility": "Anyone with an eligible account can use the Sandbox plan.",
+    "requirements": "An account is required. Check the current pricing page for plan limits.",
+    "official_sources": {
+      "Pricing": "https://dify.ai/pricing",
+      "December 2026 plan updates": "https://dify.ai/blog/dify-cloud-plan-updates-december-2026"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "google-colab",
+    "name": "Google Colab",
+    "category": "compute",
+    "offer": "Colab provides free access to computing resources, including GPUs and TPUs. Resources are not guaranteed and not unlimited, and usage limits fluctuate. The free GPU type and availability are not guaranteed.",
+    "eligibility": "Anyone with an eligible Google account can use Colab.",
+    "requirements": "A Google account is required. No payment card is required for the free service.",
+    "official_sources": {
+      "FAQ and limitations": "https://research.google.com/colaboratory/faq.html"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "oracle-cloud-free-tier",
+    "name": "Oracle Cloud Free Tier",
+    "category": "compute",
+    "offer": "New accounts start with a US$300 cloud credit for up to 30 days, in addition to Always Free services. The trial credit is separate from the Always Free services.",
+    "eligibility": "New Oracle Cloud customers, one account per person.",
+    "requirements": "A credit card or a debit card that functions like a credit card is required. Oracle does not accept debit cards with a PIN, virtual, single-use, or prepaid cards. A temporary authorization hold may apply.",
+    "official_sources": {
+      "Free Tier overview": "https://www.oracle.com/cloud/free/"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "github-student-developer-pack",
+    "name": "GitHub Student Developer Pack",
+    "category": "grants",
+    "offer": "Verified students receive GitHub Copilot Student, GitHub Pro, JetBrains student subscriptions, free access to 25+ Microsoft Azure cloud services plus $100 in Azure credit, and other partner offers. The pack page does not publish a combined dollar value.",
+    "eligibility": "Verified students aged 18 or older where required by the offer.",
+    "requirements": "Student verification is required. No credit card is required for the Azure offer.",
+    "official_sources": {
+      "Student Developer Pack": "https://education.github.com/pack"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "google-for-startups-ai",
+    "name": "Google for Startups AI program",
+    "category": "grants",
+    "offer": "The AI program is built for Scale tier AI startups and offers up to $200,000 in Google Cloud credits, or up to $350,000 for AI startups, over two years. Year 1 provides 100% up to $100,000 for most startups and up to $250,000 for AI-first startups. Admission is at Google Cloud's discretion.",
+    "eligibility": "Eligible AI startups that meet the published funding, stage, and prior-credit criteria.",
+    "requirements": "An application is required. Third-party model costs are not covered.",
+    "official_sources": {
+      "AI startup program": "https://cloud.google.com/startup/ai"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "azure-for-students",
+    "name": "Azure for Students",
+    "category": "grants",
+    "offer": "Full-time university students receive $100 in Azure credit, free monthly amounts of 20+ popular services for 12 months for new Azure customers, and free monthly amounts of 65+ always-free services. The subscription can be renewed annually while the student is enrolled.",
+    "eligibility": "Full-time university students, one account per person.",
+    "requirements": "Student verification is required. No credit card is required.",
+    "official_sources": {
+      "Azure for Students": "https://azure.microsoft.com/en-us/free/students/"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "alibaba-cloud-student-grant",
+    "name": "Alibaba Cloud student grant",
+    "category": "grants",
+    "offer": "Students at Chinese universities who pass Alibaba Cloud student verification can claim one 300 yuan voucher every 12 months while their student verification is active. The voucher is valid for one year from the date of collection.",
+    "eligibility": "Students enrolled at Chinese universities who pass Alibaba Cloud student verification.",
+    "requirements": "Student verification is required. The voucher applies to designated public cloud products and cannot be sold, lent, or transferred.",
+    "official_sources": {
+      "University program rules": "https://university.aliyun.com/"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "aws-activate",
+    "name": "AWS Activate",
+    "category": "grants",
+    "offer": "Activate Founders provides up to $5,000 in Activate credits, starting with $1,000 for bootstrapped or self-funded startups. Activate Portfolio provides up to $200,000 in Activate credits for Pre-Series B startups, with additional credits available for AI startups.",
+    "eligibility": "Startups that meet the published stage, age, and account requirements, and that are new to Activate credits or are requesting more than previously received.",
+    "requirements": "An application is required. Portfolio applications need an Activate Provider Organization ID. The AWS account must be on a Paid Tier plan.",
+    "official_sources": {
+      "Activate credits": "https://aws.amazon.com/startups/credits/"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "cloudflare-for-startups",
+    "name": "Cloudflare for Startups",
+    "category": "grants",
+    "offer": "The program offers up to $350,000 in credits for a year across three tiers, starting with $10,000 for startups with no minimum funding. Workers AI is not covered by credits for incoming startups effective December 1, and AI Gateway is not covered.",
+    "eligibility": "Startups that meet the published age, funding, product, and website requirements, and that are applying for the first time.",
+    "requirements": "An application and a valid payment method are required. Usage is billed automatically after the credits are exhausted.",
+    "official_sources": {
+      "Program tiers and criteria": "https://www.cloudflare.com/startups/"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "nvidia-inception",
+    "name": "NVIDIA Inception",
+    "category": "grants",
+    "offer": "Inception is a free program with no application fee, deadline, or cohort. It provides training, preferred pricing on select NVIDIA hardware and software, partner offers, and access to free cloud credits from NVIDIA and partners. The credit amounts are not published.",
+    "eligibility": "Startups at any funding stage.",
+    "requirements": "An application is required.",
+    "official_sources": {
+      "Program overview": "https://www.nvidia.com/en-us/startups/"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "posthog-for-startups",
+    "name": "PostHog for Startups",
+    "category": "grants",
+    "offer": "The program provides $50,000 in PostHog credits for 12 months and about $12,000 in partner benefits. Check the current program page for which products the credits cover.",
+    "eligibility": "Startups that meet the published age and funding requirements.",
+    "requirements": "A PostHog account and an application are required. Check the current program page for the email and plan requirements.",
+    "official_sources": {
+      "Program overview": "https://posthog.com/startups"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "mongodb-for-startups",
+    "name": "MongoDB for Startups",
+    "category": "grants",
+    "offer": "Accepted startups receive up to $15,000 in MongoDB Atlas credits. The amount depends on the startup's stage and investment partner. Promotional codes must be activated within 30 days.",
+    "eligibility": "Both new and existing MongoDB users can apply.",
+    "requirements": "An application is required. Check the current program page for credit validity periods.",
+    "official_sources": {
+      "Program overview": "https://www.mongodb.com/solutions/startups"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  },
+  {
+    "id": "vercel-for-startups",
+    "name": "Vercel for Startups",
+    "category": "grants",
+    "offer": "Eligible teams receive up to $30,000 in Flexible Commitment Amount, Enterprise-tier access, and startup-focused support.",
+    "eligibility": "Eligible teams. The page does not publish the detailed eligibility criteria.",
+    "requirements": "An interest form with a name, work email, company size, company website, and country is required.",
+    "official_sources": {
+      "Program overview": "https://vercel.com/startups"
+    },
+    "discovery_source": "https://vibefather.ai/free-ai.md",
+    "verification_status": "verified",
+    "verified_on": "2026-12-08"
+  }
+]

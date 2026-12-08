@@ -130,14 +130,13 @@ Last successful sync on 2026-12-08 (UTC+08:00). Matching routes: 43.
 
 ## <img src="../assets/provider-icons/exosai.png" width="18" height="18" alt=""> ExosAI
 
-[Official catalog API](https://api.exosai.tech/api/pricing) · [Free billing](https://docs.exosai.tech/credits-and-billing)
+[Official catalog API](https://api.exosai.tech/v1/catalog) · [Free billing](https://docs.exosai.tech/credits-and-billing)
 
-Last successful sync on 2026-12-07 (UTC+08:00). Matching routes: 7.
+Last successful sync on 2026-12-08 (UTC+08:00). Matching routes: 6.
 
-- <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `deepseek-v4.1-flash`
+- <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `deepseek-v4.1-flash:free`
 - `ergo-1.0`
-- <img src="../assets/model-icons/openai.png" width="18" height="18" alt=""> `gpt-6-luna`
 - <img src="../assets/model-icons/grok.png" width="18" height="18" alt=""> `grok-4.5:free`
 - <img src="../assets/model-icons/grok.png" width="18" height="18" alt=""> `grok-4.6:free`
 - <img src="../assets/model-icons/grok.png" width="18" height="18" alt=""> `grok-4.7:free`
-- `mimo-v2.6-flash`
+- <img src="../assets/model-icons/qwen.png" width="18" height="18" alt=""> `qwen/qwen3.8-27b:free`

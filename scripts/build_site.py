@@ -9,7 +9,22 @@ from pathlib import Path
 from shutil import copyfile
 from xml.etree import ElementTree
 
-from .refresh import BEIJING, CHANNELS, FEEDS, GROUPS, ROOT, SNAPSHOT, keep_active, parse_expiry, read_icons, read_json, validate_channels
+from .refresh import (
+    BEIJING,
+    CHANNELS,
+    FEEDS,
+    GROUPS,
+    RESOURCE_CATEGORIES,
+    RESOURCES,
+    ROOT,
+    SNAPSHOT,
+    keep_active,
+    parse_expiry,
+    read_icons,
+    read_json,
+    validate_channels,
+    validate_resources,
+)
 
 
 SITE_URL = "https://naipi11.github.io/Free-LLM-API-Navigation/"
@@ -51,6 +66,7 @@ def html_page(path, title, description, content):
         <a href="{prefix}#providers">Providers</a>
         <a href="{prefix}free-models/">Zero-price models</a>
         <a href="{prefix}no-api-key/">No API key</a>
+        <a href="{prefix}free-ai-resources/">Free AI resources</a>
         <a href="{REPO_URL}">GitHub</a>
       </nav>
     </div>
@@ -179,10 +195,60 @@ def anonymous_guide(providers):
     {''.join(examples)}"""
 
 
+def resource_card(resource):
+    sources = " ".join(
+        f'<a href="{escape(url)}">{escape(label)}</a>'
+        for label, url in resource["official_sources"].items()
+    )
+    deadline = ""
+    if resource.get("expires_at"):
+        end = parse_expiry(resource["expires_at"]).astimezone(BEIJING)
+        deadline = f'<p class="verified">Offer ends <time datetime="{end.isoformat()}">{end:%Y-%m-%d %H:%M}</time> (UTC+08:00).</p>'
+    return f"""<article class="provider-card resource-card" id="{resource['id']}">
+  <h3>{escape(resource['name'])}</h3>
+  <p class="offer">{prose(resource['offer'])}</p>
+  <dl>
+    <dt>Eligibility</dt><dd>{prose(resource['eligibility'])}</dd>
+    <dt>Account, card, and region requirements</dt><dd>{prose(resource['requirements'])}</dd>
+  </dl>
+  <h4>Official sources</h4>
+  <div class="source-links">{sources}</div>
+  <p class="verified">Discovery source: <a href="{escape(resource['discovery_source'])}">VibeFather free AI list</a></p>
+  <p class="verified">Offer checked <time datetime="{resource['verified_on']}">{resource['verified_on']}</time> (UTC+08:00).</p>
+  {deadline}
+</article>"""
+
+
+def resources_page(resources):
+    sections = []
+    for category, title in RESOURCE_CATEGORIES.items():
+        cards = "\n".join(resource_card(item) for item in resources if item["category"] == category)
+        if cards:
+            sections.append(
+                f'<section class="directory-section" id="{category}"><h2>{title}</h2>'
+                f'<div class="directory-grid">\n{cards}\n</div></section>'
+            )
+    links = " ".join(
+        f'<a href="#{category}">{title}</a>'
+        for category, title in RESOURCE_CATEGORIES.items()
+        if any(item["category"] == category for item in resources)
+    )
+    return f"""
+    <section class="guide">
+      <h1>Free AI Resources</h1>
+      <p class="lede">Find free AI coding tools, chat products, creative tools, cloud compute, and startup or student grants. These offers are separate from the hosted LLM API directory.</p>
+      <p>Every entry links to current official sources. Quotas can change by account, region, or promotion. This page records public offers and does not establish account entitlement.</p>
+      <p><a href="../data/free-ai-resources.json">Download the resource directory (JSON)</a> · <a href="../">Browse hosted LLM APIs</a></p>
+      <nav class="jump-links" aria-label="Resource categories">{links}</nav>
+    </section>
+    {''.join(sections)}"""
+
+
 def build(output, now):
     providers = read_json(CHANNELS)
     validate_channels(providers)
     providers = keep_active(providers, now)
+    resources = keep_active(validate_resources(read_json(RESOURCES)), now)
     active = {item["id"] for item in providers}
     snapshots = {
         key: {**snapshot, "models": keep_active(snapshot["models"], now)}
@@ -193,6 +259,7 @@ def build(output, now):
         "": ("Free LLM API Directory | Quotas, Models and Access", "Compare free LLM APIs, OpenAI-compatible endpoints, model IDs, rate limits, trial credits, and account requirements. Each offer links to official sources.", home(providers, snapshots, icons)),
         "free-models/": ("Zero-Price LLM API Models | Free LLM API Navigation", "Browse zero-price LLM API routes with exact model IDs, official catalogs, access requirements, and downloadable JSON.", model_catalog(snapshots)),
         "no-api-key/": ("Free LLM APIs Without an API Key | Free LLM API Navigation", "Try an anonymous free LLM API without signing up or adding a payment card. Compare limits and run an OpenAI-compatible Chat Completions example.", anonymous_guide(providers)),
+        "free-ai-resources/": ("Free AI Resources | Free LLM API Navigation", "Browse verified free AI coding tools, chat products, creative tools, cloud compute, and startup or student grants.", resources_page(resources)),
     }
     sitemap = ElementTree.Element("urlset", xmlns="http://www.sitemaps.org/schemas/sitemap/0.9")
     for path, page in pages.items():
@@ -204,7 +271,11 @@ def build(output, now):
     ElementTree.ElementTree(sitemap).write(output / "sitemap.xml", encoding="utf-8", xml_declaration=True)
 
     (output / "data").mkdir(exist_ok=True)
-    for name, data in {"providers": providers, "model-catalog": snapshots}.items():
+    for name, data in {
+        "providers": providers,
+        "model-catalog": snapshots,
+        "free-ai-resources": resources,
+    }.items():
         (output / "data" / f"{name}.json").write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n", encoding="utf-8", newline="\n")
     (output / "assets" / "provider-icons").mkdir(parents=True, exist_ok=True)
     for filename in (

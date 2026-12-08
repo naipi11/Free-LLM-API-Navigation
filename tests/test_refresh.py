@@ -93,34 +93,72 @@ class RefreshTests(unittest.TestCase):
         ]
         self.assertEqual(collect_models("requesty", {"data": rows}, NOW), [{"id": "a/free"}])
 
-    def test_exosai_requires_default_group_chat_and_zero_request_price(self):
+    def test_exosai_requires_explicit_free_chat_routes_and_excludes_community_hosts(self):
         row = {
-            "quota_type": 1, "model_price": 0, "enable_groups": ["default"],
-            "supported_endpoint_types": ["openai"],
+            "deprecated": False,
+            "maintenance": False,
+            "coding_only": False,
+            "access": {"billing_mode": "free"},
+            "rate_group": "free",
+            "capabilities": {"chat": True},
+            "pricing": {
+                "inputPer1M": 0,
+                "outputPer1M": 0,
+                "basis": "explicit",
+                "known": True,
+            },
         }
         rows = [
-            {**row, "model_name": "ready:free"},
-            {**row, "model_name": "ready-unsuffixed", "enable_groups": ["default", "premium"]},
-            {**row, "model_name": "paid:free", "model_price": 1},
-            {**row, "model_name": "metered:free", "quota_type": 0},
-            {**row, "model_name": "tiered:free", "billing_mode": "tiered_expr", "billing_expr": "p * 2"},
-            {**row, "model_name": "private:free", "enable_groups": ["premium"]},
-            {**row, "model_name": "image:free", "supported_endpoint_types": ["image-generation"]},
+            {**row, "id": "ready-unsuffixed"},
+            {**row, "id": "ready:free"},
+            {**row, "id": "paid", "access": {"billing_mode": "metered"}},
+            {**row, "id": "no-access", "access": None},
+            {**row, "id": "paid-group", "rate_group": "paid"},
+            {**row, "id": "paid-input", "pricing": {**row["pricing"], "inputPer1M": 0.1}},
+            {**row, "id": "unknown-price", "pricing": {**row["pricing"], "known": False}},
+            {**row, "id": "derived-price", "pricing": {**row["pricing"], "basis": "derived"}},
+            {**row, "id": "deprecated", "deprecated": True},
+            {**row, "id": "maintenance", "maintenance": True},
+            {**row, "id": "coding-only", "coding_only": True},
+            {**row, "id": "not-chat", "capabilities": {"chat": False}},
+            {
+                **row,
+                "id": "community/private-host",
+                "community": {"warning": "Prompts are sent to the contributor endpoint."},
+            },
         ]
-        payload = {"success": True, "usable_group": {"default": "Free Models (Default)"}, "data": rows}
-        self.assertEqual(collect_models("exosai", payload, NOW), [{"id": "ready-unsuffixed"}, {"id": "ready:free"}])
-        for malformed in ({"success": False}, {"usable_group": {"premium": "Paid Plan"}}):
+        payload = {"object": "list", "pricingEnabled": True, "data": rows}
+        self.assertEqual(collect_models("exosai", payload, NOW), [
+            {"id": "ready-unsuffixed"},
+            {"id": "ready:free"},
+        ])
+        for malformed in (
+            {"pricingEnabled": False},
+            {"pricingEnabled": "true"},
+            {"object": "catalog"},
+        ):
             with self.subTest(fields=malformed), self.assertRaises(ValueError):
                 collect_models("exosai", {**payload, **malformed}, NOW)
 
-    def test_exosai_invalid_pricing_preserves_snapshot_but_valid_paid_catalog_clears_it(self):
+    def test_exosai_invalid_catalog_preserves_snapshot_but_valid_paid_catalog_clears_it(self):
         previous = {"checked_on": "2026-12-03", "models": [{"id": "model:free"}]}
         paid = {
-            "model_name": "model:free", "quota_type": 1, "model_price": 1,
-            "enable_groups": ["default"], "supported_endpoint_types": ["openai"],
+            "id": "model:free",
+            "deprecated": False,
+            "maintenance": False,
+            "coding_only": False,
+            "access": {"billing_mode": "metered"},
+            "rate_group": "paid",
+            "capabilities": {"chat": True},
+            "pricing": {
+                "inputPer1M": 1,
+                "outputPer1M": 1,
+                "basis": "explicit",
+                "known": True,
+            },
         }
-        payload = {"success": True, "usable_group": {"default": "Free Models (Default)"}}
-        for malformed in ({"model_price": None}, {"quota_type": "1"}):
+        payload = {"object": "list", "pricingEnabled": True}
+        for malformed in ({"pricing": None}, {"pricing": {"inputPer1M": 0}}):
             with self.subTest(fields=malformed):
                 snapshot, error = refresh_one("exosai", previous, NOW, lambda _url: {
                     **payload, "data": [{**paid, **malformed}],

@@ -443,6 +443,30 @@ pre {
   font-variant-numeric: tabular-nums;
 }
 
+.resource-card h4 {
+  margin: 0;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--line);
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.resource-card .source-links {
+  margin-top: 0;
+  padding-top: 0.25rem;
+}
+
+.resource-card .verified {
+  margin: 0;
+}
+
+.resource-card .verified + .verified {
+  margin-top: 0.15rem;
+}
+
 .route-list {
   display: grid;
   gap: 0.6rem;

@@ -26,16 +26,13 @@
     ]
   },
   "exosai": {
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-08",
     "models": [
       {
-        "id": "deepseek-v4.1-flash"
+        "id": "deepseek-v4.1-flash:free"
       },
       {
         "id": "ergo-1.0"
-      },
-      {
-        "id": "gpt-6-luna"
       },
       {
         "id": "grok-4.5:free"
@@ -47,7 +44,7 @@
         "id": "grok-4.7:free"
       },
       {
-        "id": "mimo-v2.6-flash"
+        "id": "qwen/qwen3.8-27b:free"
       }
     ]
   },
