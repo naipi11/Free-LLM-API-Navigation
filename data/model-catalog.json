@@ -1,6 +1,6 @@
 {
   "bazaarlink": {
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-08",
     "models": [
       {
         "id": "auto:free"
@@ -52,8 +52,11 @@
     ]
   },
   "kilo": {
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-08",
     "models": [
+      {
+        "id": "google/gemma-4-31b-it:free"
+      },
       {
         "id": "kilo-auto/free"
       },
@@ -84,7 +87,7 @@
     ]
   },
   "openrouter": {
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-08",
     "models": [
       {
         "id": "google/gemma-4-26b-a4b-it:free"
@@ -125,7 +128,7 @@
     ]
   },
   "requesty": {
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-08",
     "models": [
       {
         "id": "google/gemma-4-31b-it"
@@ -142,7 +145,7 @@
     ]
   },
   "vercel": {
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-08",
     "models": [
       {
         "id": "nvidia/nemotron-3.5-lightning-free"
@@ -168,7 +171,7 @@
     ]
   },
   "xkiro": {
-    "checked_on": "2026-12-07",
+    "checked_on": "2026-12-08",
     "models": [
       {
         "id": "cohere/aya-expanse-32b"
@@ -286,9 +289,6 @@
       },
       {
         "id": "sensenova/sensenova-6.8-flash-lite"
-      },
-      {
-        "id": "stealth/big-pickle"
       },
       {
         "id": "stealth/glyph-cluster:free"
