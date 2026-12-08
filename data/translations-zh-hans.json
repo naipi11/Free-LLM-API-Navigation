@@ -1,0 +1,1054 @@
+{
+  "providers": {
+    "groq": {
+      "name": "GroqCloud",
+      "offer": "列出的三款聊天模型均限制为每分钟 30 次请求、每天 1,000 次请求、每分钟 8,000 tokens，以及组织级每天 200,000 tokens。",
+      "access": "OpenAI-compatible。注册获取 API key 并使用 Free Plan。",
+      "sources": {
+        "Rate limits": "速率限制",
+        "Quickstart": "快速入门"
+      }
+    },
+    "gemini": {
+      "name": "Google Gemini API",
+      "offer": "Free Tier 为所列模型提供免费的输入和输出 tokens。速率限制按项目而非按 API key 应用，并在 AI Studio 中显示，未按模型公布。Free Tier 不提供 Google Search 和 Google Maps grounding、Batch、Flex 及 Priority。Free Tier 内容会被用于改进 Google 产品。",
+      "access": "使用 OpenAI-compatible 端点或 native Google API。在受支持的地区使用 free-tier project key。",
+      "sources": {
+        "Pricing": "定价",
+        "Rate limits": "速率限制",
+        "Supported regions": "支持的地区",
+        "OpenAI compatibility": "OpenAI 兼容性"
+      }
+    },
+    "openrouter": {
+      "name": "OpenRouter",
+      "offer": "免费模型变体，即 ID 以 `:free` 结尾的模型，限制为每分钟 20 次请求。已购买积分少于 10 的账户每天可请求 50 次，已购买积分至少为 10 的账户每天可请求 1,000 次。每日计数按 UTC 日计算。即使使用免费模型，账户余额为负时也可能返回 HTTP 402。",
+      "access": "OpenAI-compatible。注册获取 API key。",
+      "sources": {
+        "Free usage limits": "免费用量限制",
+        "Free models": "免费模型",
+        "Models API": "模型 API"
+      }
+    },
+    "cloudflare": {
+      "name": "Cloudflare Workers AI",
+      "offer": "Workers Free 包含每天 10,000 neurons 的共享额度，于 00:00 UTC 重置。部分资源密集型模型需要 Workers Paid。",
+      "access": "OpenAI-compatible。需要 Cloudflare account ID，以及具备 Workers AI 权限的 API token。",
+      "sources": {
+        "Pricing": "定价",
+        "Free plan restrictions": "Free plan 限制",
+        "OpenAI compatibility": "OpenAI 兼容性"
+      }
+    },
+    "bigmodel": {
+      "name": "Zhipu BigModel（中国）",
+      "offer": "指定 Flash 模型的输入和输出 tokens 免费。请单独查看较新 Flash 模型的定价。",
+      "access": "OpenAI-compatible。使用中国站账户和 API key，并按平台要求完成验证。",
+      "sources": {
+        "Model pricing": "模型定价",
+        "Developer documentation": "开发者文档"
+      }
+    },
+    "zai": {
+      "name": "Z.ai（国际）",
+      "offer": "三款示例模型的输入和输出均免费。对于 GLM-5.3-Flash，免费项目是缓存存储。",
+      "access": "OpenAI-compatible。使用独立的国际站账户和 API key。",
+      "sources": {
+        "Model pricing": "模型定价",
+        "Developer documentation": "开发者文档"
+      }
+    },
+    "siliconflow": {
+      "name": "SiliconFlow（中国）",
+      "offer": "定价表列出 11 款输入和输出价格均为零的聊天模型。`THUDM/GLM-Z1-9B-0414` 没有时间限制，而 `XingChenAGI/Xing4.1-Preview`、`tencent/Hunyuan-MT-7B` 和 `deepseek-ai/DeepSeek-OCR` 标为限时免费。其他模型，包括 `deepseek-ai/DeepSeek-V4.1-Flash`，按用量计费。",
+      "access": "OpenAI-compatible。注册并创建 API key。",
+      "sources": {
+        "Model pricing": "模型定价",
+        "Quickstart": "快速入门"
+      }
+    },
+    "sambanova": {
+      "name": "SambaNova Cloud",
+      "offer": "账户未绑定支付方式时可使用 Free Tier。该层级列出两款 Preview 模型，每款限制为每分钟 20 次请求、每天 20 次请求和每天 200,000 tokens。所有 SambaCloud 模型均为用于评估和开发者试验的 Preview 模型，可能会在短时间通知后被移除。",
+      "access": "OpenAI-compatible。速率限制文档将未绑定支付方式的账户归为 Free Tier，将已绑定支付方式的账户归为 Developer Tier。请在控制台确认注册资格。",
+      "sources": {
+        "Free-tier rate-limit table": "Free-tier 速率限制表",
+        "Setup documentation": "设置文档",
+        "Plans": "计划"
+      }
+    },
+    "kilo": {
+      "name": "Kilo Gateway",
+      "offer": "官方网关允许匿名访问免费模型，每个 IP 地址每小时可请求 200 次。选择指定的免费模型或 `kilo-auto/free`。",
+      "access": "OpenAI-compatible。按照官方说明匿名访问免费模型，或使用账户 API key。验证时，公开匿名路由返回了完整的文本响应。",
+      "sources": {
+        "Authentication and anonymous limits": "身份验证和匿名限制",
+        "Billing": "计费"
+      }
+    },
+    "requesty": {
+      "name": "Requesty",
+      "offer": "free plan 无需支付卡，包含每天 200 次请求和每分钟 20 次请求。免费模型的可用性会随目录变化。",
+      "access": "OpenAI-compatible。注册获取 API key，并从免费模型目录复制当前的 route ID。",
+      "sources": {
+        "Live free model catalog": "实时免费模型目录",
+        "Free plan terms": "Free plan 条款",
+        "Rate limits": "速率限制"
+      }
+    },
+    "bazaarlink": {
+      "name": "BazaarLink",
+      "offer": "未充值的账户每天共享 60 个 weighted units，默认限制为每分钟 10 次请求。长上下文会消耗更多 units，网页访问另行计费。",
+      "access": "OpenAI-compatible。注册获取 API key，并使用 `:free` 变体或 `auto:free`。如果账户有余额，请检查 paid fallback 设置。对于文本请求，可以设置 `X-Free-Fallback: false`。",
+      "sources": {
+        "Free usage rules and setup": "免费用量规则和设置",
+        "Free model catalog": "免费模型目录"
+      }
+    },
+    "vercel": {
+      "name": "Vercel AI Gateway",
+      "offer": "每个团队每月可获得 $5 credits，用于符合条件的模型。购买 credits 后，团队会转为 paid tier。少数促销路由的价格也为零。团队必须添加有效的支付方式。",
+      "access": "OpenAI-compatible。使用免费 credits 前，请先向 Vercel 团队添加有效的支付方式，然后创建 API key。",
+      "sources": {
+        "Pricing": "定价",
+        "Free-tier eligible models": "符合 Free-tier 条件的模型",
+        "Zero-priced models": "零价模型",
+        "Setup requirements": "设置要求"
+      }
+    },
+    "spark": {
+      "name": "iFLYTEK Spark Lite",
+      "offer": "HTTP API 文档说明，需先在产品页面领取免费额度，然后从控制台获取 APIPassword。文档未公布 Spark Lite 存在无限额度，也未公布数值型并发限制。",
+      "access": "OpenAI-compatible。在 iFLYTEK Open Platform 中创建应用，并按文档配置 `APIPassword`。",
+      "sources": {
+        "HTTP API": "HTTP API",
+        "Spark API service": "Spark API 服务"
+      }
+    },
+    "modelscope": {
+      "name": "ModelScope API-Inference",
+      "offer": "API-Inference 免费且仅限非商业用途。账户必须绑定已通过实名验证的阿里云账号。并发量会动态限流，目标是支持 single-concurrency 使用。调用根据模型消耗 0.5、1 或 2 Magicube points，points 余额充足时可不限次数调用。",
+      "access": "OpenAI-compatible。绑定已通过实名验证的阿里云账号，然后使用 ModelScope access token。该服务不适用于需要高并发或 SLA 的在线任务。",
+      "sources": {
+        "Usage limits": "用量限制",
+        "Magicube points rules": "Magicube points 规则",
+        "Setup documentation": "设置文档"
+      }
+    },
+    "tokenharbor": {
+      "name": "Token Harbor",
+      "offer": "免费额度按滚动 seven-day 周期计算，从首次调用开始。该额度适用于 `:free` 路由。请查看当前目录以确认符合条件的模型。",
+      "access": "OpenAI-compatible。注册获取 API key，并复制当前的 free model ID。官方地区限制包括中国大陆、香港和澳门。",
+      "sources": {
+        "Pricing": "定价",
+        "Free allowance rules": "免费额度规则",
+        "Quickstart": "快速入门",
+        "Regional restrictions": "地区限制"
+      }
+    },
+    "onomeo": {
+      "name": "Onomeo",
+      "offer": "免费模型限制为每个账户每天 10 次请求、每个网络每天 20 次请求。这些额度与网页活动奖励分开。",
+      "access": "OpenAI-compatible。注册获取 API key，并从模型页面复制 free model ID。",
+      "sources": {
+        "Help and allowances": "帮助和额度",
+        "Model catalog": "模型目录"
+      }
+    },
+    "cheapllm": {
+      "name": "CheapLLM",
+      "offer": "免费账户有每小时额度。当前集成页面列出输入 25,000 tokens、输出 5,000 tokens。条款保证最低提供输入 5,000 tokens、输出 1,000 tokens。",
+      "access": "OpenAI-compatible。创建账户和 API key，然后查看额度和模型列表。",
+      "sources": {
+        "Homepage announcement": "首页公告",
+        "Terms": "条款",
+        "Setup and current allowance": "设置和当前额度"
+      }
+    },
+    "zro": {
+      "name": "Zro（MoonMath）",
+      "offer": "DeepSeek V4.1 Flash 每天有免费额度。free tier 可能会保留请求内容和日志。",
+      "access": "OpenAI-compatible。注册并创建 API key。请在账户中查看实际额度。",
+      "sources": {
+        "Pricing": "定价",
+        "Quickstart": "快速入门"
+      }
+    },
+    "aion": {
+      "name": "Aion Labs",
+      "offer": "完成银行卡验证后，账户级免费额度包含每分钟 15 次请求、每分钟 20,000 tokens，以及每天 20,000 tokens。超出免费额度后，示例模型按标准使用价格计费。",
+      "access": "OpenAI-compatible。在 Billing 中验证支付卡以启用免费额度。提供商称验证不会从该卡扣款。",
+      "sources": {
+        "Free-tier rate limits": "Free-tier 速率限制",
+        "Plans and pricing": "计划和定价",
+        "Model list": "模型列表"
+      }
+    },
+    "experiential": {
+      "name": "Experiential Labs",
+      "offer": "免费核心模型共享以下限制：每分钟 10 次请求、每分钟 250,000 tokens，以及每天 1 million 个输入和输出 tokens（UTC）。提供商称临时的 $1 银行卡验证扣款会退回原支付方式。",
+      "access": "OpenAI-compatible。免费模型和促销模型需要临时支付 $1 的银行卡验证扣款，提供商称该款项会退回。",
+      "sources": {
+        "Current setup and limits": "当前设置和限制",
+        "Model catalog": "模型目录"
+      }
+    },
+    "orcarouter": {
+      "name": "OrcaRouter",
+      "offer": "符合条件的账户可使用免费自动路由器和轮换的免费模型。新用户应查看当前 GitHub 账户要求，以确认 free tier 资格。",
+      "access": "OpenAI-compatible。使用 OrcaRouter 账户中的 API key。",
+      "sources": {
+        "Free models and eligibility": "免费模型和资格",
+        "Service homepage": "服务主页",
+        "Example model": "示例模型"
+      }
+    },
+    "typhoon": {
+      "name": "SCB 10X Typhoon",
+      "offer": "为研究提供免费 API 访问。官方限制为每秒 5 次请求和每分钟 200 次请求。",
+      "access": "OpenAI-compatible。注册获取 API key，并遵守研究用途条款。",
+      "sources": {
+        "Eligibility": "资格",
+        "Usage limits": "用量限制",
+        "Quickstart": "快速入门"
+      }
+    },
+    "cohere": {
+      "name": "Cohere",
+      "offer": "Standard Trial 密钥每月允许总共 1,000 次 API 调用，并另有按分钟计算的模型限制。Cohere 将 Trial 密钥限制用于评估和原型开发，不允许商业和生产用途。",
+      "access": "使用 OpenAI-compatible 端点或 Cohere 的 native API。新账户会获得 Trial key。Cohere 通过销售团队提供具有类似生产环境限制的独立 Evaluation keys。",
+      "sources": {
+        "Limits and models": "限制和模型",
+        "Trial pricing and restrictions": "Trial 定价和限制",
+        "Key types and production": "密钥类型和生产用途",
+        "OpenAI compatibility": "OpenAI 兼容性"
+      }
+    },
+    "nvidia": {
+      "name": "NVIDIA API Catalog / NIM",
+      "offer": "NVIDIA Developer Program 成员可以免费访问托管的 preview APIs，用于原型开发。请在账户仪表板中查看可用模型和限制。",
+      "access": "OpenAI-compatible。加入开发者计划，选择带有 hosted API 的模型，并生成 API key。",
+      "sources": {
+        "Free prototyping": "免费原型开发",
+        "Model APIs": "模型 API",
+        "Preview model card": "预览模型卡"
+      }
+    },
+    "cerebras": {
+      "name": "Cerebras Inference",
+      "offer": "新账户添加已验证的支付方式后可免费获得 $5 credits。credits 在发放 30 天后过期；credits 过期或用尽后，除非购买 pay-as-you-go credits，否则访问会暂停。限制在组织层级应用。在 Free Trial 中，`gpt-oss-120b` 允许每分钟 5 次请求和每天 1 million tokens，而 `qwen-3.8-27b` 允许每分钟 300 次请求，没有每小时或每天的 tokens 上限。",
+      "access": "OpenAI-compatible。注册并添加已验证的支付方式以启用试用。自动充值默认关闭。",
+      "sources": {
+        "Trial limits": "试用限制",
+        "Trial credits and billing": "Trial credits 和计费",
+        "Quickstart": "快速入门"
+      }
+    },
+    "tencent-tokenhub": {
+      "name": "Tencent Cloud TokenHub",
+      "offer": "官方文档列出语言模型和多模态模型可获得 1 million 个免费 tokens，有效期一年。请在主账户中确认实际模型额度。如果后付费保持关闭，额度用尽后服务会停止。新用户可在 2026-12-31 前领取当前优惠。已发放的 credits 有各自的到期日期。",
+      "access": "OpenAI-compatible。激活 TokenHub，创建 API key，并查看当前模型和剩余 credits。",
+      "sources": {
+        "New-user offer": "新用户优惠",
+        "API and models": "API 和模型"
+      }
+    },
+    "baidu-aistudio": {
+      "name": "Baidu PaddlePaddle AI Studio",
+      "offer": "每位开发者可获得 1 million 个免费 tokens。不同模型按不同速率从额度中扣减。额度用尽后，可按平台条款购买更多 tokens。",
+      "access": "OpenAI-compatible。使用 personal access token，并查询 `/models` 获取账户可用的 model IDs。",
+      "sources": {
+        "Official allowance and API documentation": "官方额度和 API 文档"
+      }
+    },
+    "vertex-express": {
+      "name": "Google Cloud Gemini Enterprise Agent Platform Express Mode",
+      "offer": "符合条件的新 Google Cloud 用户可免费使用 express mode 90 天，适用于有可用配额的受支持 API。",
+      "access": "使用原生 Google Cloud REST API。按照官方设置指南申请 express mode API 密钥。所示 URL 是发布商模型路径。",
+      "sources": {
+        "Express mode and free-tier eligibility": "Express mode 与免费层资格"
+      }
+    },
+    "nebius-builder": {
+      "name": "Nebius Token Factory Builders",
+      "offer": "获批的 Builders 申请者可获得 $25 的 Token Factory 额度，自发放后 90 天内有效。",
+      "access": "兼容 OpenAI。申请并完成资格验证，然后在控制台查看模型和额度。",
+      "sources": {
+        "Application terms": "申请条款",
+        "Developer documentation": "开发者文档"
+      }
+    },
+    "reflection": {
+      "name": "Reflection API",
+      "offer": "公开 beta 免费。额度每天在太平洋时间午夜重置。当天的配额请在账户中查看。",
+      "access": "兼容 OpenAI。注册 Reflection 并生成 API 密钥。",
+      "sources": {
+        "Public beta pricing": "公开 beta 定价",
+        "Developer documentation": "开发者文档"
+      }
+    },
+    "internai": {
+      "name": "Intern InkStone",
+      "offer": "官方定价文档列出三个模型目前限时免费。变动请查看平台公告和控制台。",
+      "access": "在平台账户中创建 API 密钥，并按照 Intern InkStone 文档选择合适的模型。",
+      "sources": {
+        "Model limits and pricing": "模型限制与定价",
+        "Setup documentation": "设置文档"
+      }
+    },
+    "xkiro": {
+      "name": "xKiro",
+      "offer": "免费账户起始额度为每天 500,000 tokens。完成提供方的验证后，额度提高到每天 1 million tokens。额度在 00:00 UTC 重置。",
+      "access": "兼容 OpenAI。注册并创建 API 密钥，然后筛选符合 Free tier 条件的模型。",
+      "sources": {
+        "Plans": "套餐",
+        "Usage limits": "使用限制",
+        "Model eligibility": "模型资格"
+      }
+    },
+    "amd-radeon": {
+      "name": "AMD Radeon Token Factory（中国）",
+      "offer": "可用于个人开发或实验，免费。账户每日限额以点数计，并在北京时间 00:00 重置。AMD 禁止通过网关将 API 转发给第三方，或汇集多个用户的密钥。",
+      "access": "兼容 OpenAI。注册 AMD 开发者账户并获取 Radeon API 密钥。",
+      "sources": {
+        "Free usage rules and API": "免费使用规则与 API",
+        "Model API documentation (Chinese)": "模型 API 文档（中文）",
+        "Terms": "条款"
+      }
+    },
+    "moark": {
+      "name": "Moark",
+      "offer": "默认的免费试用 access token 无需购买资源，并受每日限额约束。账户控制台会显示可用于评估的模型。",
+      "access": "兼容 OpenAI。注册并选择免费试用 access token。",
+      "sources": {
+        "Access tokens and free eligibility": "Access token 与免费资格",
+        "Setup instructions": "设置说明"
+      }
+    },
+    "xfyun-maas": {
+      "name": "iFLYTEK Astron MaaS",
+      "offer": "年终促销为 Spark X2.6 提供 1 billion tokens。活动自 2026-11-17 开始。领取资格和截止日期请查看促销页面。",
+      "access": "OpenAI Chat Completions。注册并领取促销额度，然后创建 API 密钥。",
+      "sources": {
+        "iFLYTEK year-end promotion": "iFLYTEK 年终促销",
+        "Official setup documentation": "官方设置文档"
+      }
+    },
+    "exosai": {
+      "name": "ExosAI",
+      "offer": "公开目录标明了采用免费计费、免费速率组的 chat 路由，以及明确的零输入和输出价格。账户和模型速率限制仍然适用。",
+      "access": "兼容 OpenAI。注册并创建 API 密钥。免费路由无需充值，但账户、密钥和模型速率限制仍然适用。",
+      "sources": {
+        "Pricing": "定价",
+        "Free billing": "免费计费",
+        "Rate limits": "速率限制",
+        "Public catalog": "公开目录"
+      }
+    },
+    "tokenrouter": {
+      "name": "TokenRouter",
+      "offer": "官方模型卡片目前列出输入和输出价格为 $0。配额和账户资格未公布。调用 API 前请查看你的控制面板。",
+      "access": "兼容 OpenAI。注册获取平台 API 密钥。",
+      "sources": {
+        "Free model card": "免费模型卡片",
+        "Model catalog": "模型目录"
+      }
+    },
+    "alibaba-cn": {
+      "name": "Alibaba Cloud Model Studio（中国）",
+      "offer": "首次开通会为每个模型发放新用户免费额度，有效期 90 天。仅中国（北京）地域的模型有免费额度。获得任何额度前需完成身份验证。每个模型各有自己的额度，通常为 1 million tokens，不可合并或转移。带日期后缀的快照计为独立模型。额度用尽后计费将转为按量付费，除非启用 Free Quota Only。",
+      "access": "兼容 OpenAI。开通 Model Studio，为北京地域创建 API 密钥，并确认你的模型支持兼容端点。",
+      "sources": {
+        "New-user allowance rules": "新用户额度规则",
+        "Example model allowance": "模型额度示例",
+        "Model pricing": "模型定价"
+      }
+    },
+    "baidu-qianfan": {
+      "name": "Baidu AI Cloud Qianfan",
+      "offer": "新用户开通后每个符合条件的模型可获得 1 million tokens，有效期三个月，适用于在线推理。",
+      "access": "兼容 OpenAI。开通 Qianfan，然后按模型服务文档的说明申请并使用 API 密钥。",
+      "sources": {
+        "New-user free allowance": "新用户免费额度",
+        "Current models": "当前模型"
+      }
+    },
+    "volcengine-ark": {
+      "name": "Volcengine Ark",
+      "offer": "新用户每个模型可获得免费推理额度，由主账户及其子账户共享。该额度仅抵扣按量付费的在线推理，不覆盖批量推理、插件、知识库或上下文缓存存储费用。基础模型及其微调版本共享同一额度。额度用尽后，调用会失败，直到完成身份验证和按模型开通。各模型的确切额度仅在控制台显示。",
+      "access": "兼容 OpenAI。注册 Volcengine，然后按控制台说明配置 API 密钥以及模型 ID 或端点 ID。",
+      "sources": {
+        "Free inference allowance": "免费推理额度",
+        "Free Tokens Only Mode": "Free Tokens Only Mode"
+      }
+    },
+    "kimi-cn": {
+      "name": "Moonshot AI Kimi API（中国）",
+      "offer": "使用中国大陆手机号注册并完成身份验证的新用户可获得 ¥15 代金券，自发放之日起三个月内有效。该代金券会自动应用，并优先于任何充值余额扣除。它不能用于 Kimi K3。当代金券用完且余额为零时，API 请求返回 HTTP 403。",
+      "access": "兼容 OpenAI。注册并完成身份验证，然后创建 API 密钥。请先查看代金券余额和可用模型。",
+      "sources": {
+        "Free trial": "免费试用",
+        "Setup documentation": "设置文档"
+      }
+    },
+    "sensenova": {
+      "name": "SenseTime SenseNova Token Plan（公开 Beta）",
+      "offer": "SenseNova 站点目前列出每月 $0 的免费公开 Beta。账户可用的模型和使用限制请查看你的控制面板。SenseTime 另设的中国大陆商业站点上的订阅属于不同服务。",
+      "access": "兼容 OpenAI。在公开 Beta 站点注册，然后创建 API 密钥。",
+      "sources": {
+        "Public beta plan": "公开 Beta 套餐",
+        "Official signup": "官方注册",
+        "Setup documentation": "设置文档"
+      }
+    },
+    "beatapi": {
+      "name": "BeatAPI",
+      "offer": "三个专用的 `-free` 文本模型 ID 不收取 token 费用。注册后，默认有权访问免费组的 API 密钥在账户余额为零时每分钟可成功调用一次。",
+      "access": "兼容 OpenAI。注册并创建使用默认 `auto` 组或可访问免费组的 API 密钥。",
+      "sources": {
+        "Current free models": "当前免费模型",
+        "Text API": "文本 API",
+        "Public catalog": "公开目录"
+      }
+    },
+    "aihubmix": {
+      "name": "AIHubMix",
+      "offer": "新账户可获得 10 次试用请求，在选定的免费模型间共享，无需支付卡。充值 $1 可解锁单独的每日额度。",
+      "access": "兼容 OpenAI。注册获取 API 密钥，并从免费目录中复制模型 ID。",
+      "sources": {
+        "Free plan and current catalog": "免费套餐与当前目录",
+        "Official documentation": "官方文档"
+      }
+    },
+    "sakura-ai-engine": {
+      "name": "SAKURA AI Engine（日本）",
+      "offer": "免费基础模型套餐包含每月 3,000 次 chat completion 请求。超出免费限额的请求会被限速。需要手机号验证和已登记的信用卡。",
+      "access": "兼容 OpenAI。SAKURA 预期在日本使用，并要求提供可联系的日本地址和电话号码。使用外国电话号码的申请者应联系客服。创建 token 前，请完成手机号验证、登记卡片并选择免费套餐。",
+      "sources": {
+        "Free plan, signup, and API": "免费套餐、注册与 API",
+        "Account location requirements": "账户所在地要求"
+      }
+    },
+    "plamo": {
+      "name": "Preferred Networks PLaMo（日本）",
+      "offer": "Free plan 目前允许在 PLaMo 3.1 Prime 上每分钟 20 次请求。更多限制自 February 1, 2027 起生效。PLaMo 3.0 Fin Beta 免费，每位用户每 24 小时最多 50 次请求。Free plan 会将输入和输出用于训练，并禁止提交个人信息。",
+      "access": "兼容 OpenAI。使用电子邮件地址注册 Free plan 并创建 API 密钥。条款要求用户为日本成年居民或日本公司，并限制在日本及其他授权地区使用。",
+      "sources": {
+        "Current and upcoming limits": "当前与即将生效的限制",
+        "Pricing and data handling": "定价与数据处理",
+        "Free plan and signup": "免费套餐与注册",
+        "Regional and account terms": "地区与账户条款",
+        "API quickstart": "API 快速开始"
+      }
+    },
+    "sarvam": {
+      "name": "Sarvam Token Factory（印度）",
+      "offer": "通过验证的新用户可获得一次性 INR 100 额度，在 Sarvam 各 API 间共享。额度没有有效期。余额用尽后，调用返回 HTTP 402，除非账户已充值。",
+      "access": "兼容 OpenAI。完成账户验证并创建 Sarvam API 密钥。在控制面板查看余额和套餐限制。",
+      "sources": {
+        "Signup credits and limits": "注册额度与限制",
+        "Chat models and API": "Chat 模型与 API"
+      }
+    },
+    "liquid-ai": {
+      "name": "Liquid AI",
+      "offer": "每个新组织可获得一次性 $2 API 额度。注册页面将该优惠描述为限时。请在注册时查看当前可用性和资格要求。",
+      "access": "兼容 OpenAI。在 Liquid Console 中创建组织并生成 API 密钥。",
+      "sources": {
+        "Trial credit FAQ": "试用额度常见问题",
+        "Signup offer": "注册优惠",
+        "API and model example": "API 与模型示例"
+      }
+    },
+    "ovhcloud": {
+      "name": "OVHcloud AI Endpoints",
+      "offer": "价格表和公开模型 API 将 Olala Mini 的输入和输出价格列为零。其他模型可能产生费用。符合条件的首个 Public Cloud 项目还可领取一张为期一个月的代金券。金额因站点而异。新加坡站点列出 S$300，并要求提供支付方式。",
+      "access": "兼容 OpenAI。使用有效支付方式创建 Public Cloud 项目并生成 AI Endpoints API 密钥。调用前请查看模型价格和项目计费。创建首个项目时领取任何试用代金券。",
+      "sources": {
+        "Model and chat API": "模型与 chat API",
+        "Public Cloud pricing": "Public Cloud 定价",
+        "AI API trial and conditions": "AI API 试用与条件",
+        "API key setup": "API 密钥设置",
+        "Public model list": "公开模型列表"
+      }
+    },
+    "infomaniak": {
+      "name": "Infomaniak AI Services（瑞士）",
+      "offer": "试用包含一百万 AI credits，为期一个月。开始使用 API 需要信用卡。控制面板支持设置消费上限。示例模型处于 beta 阶段。",
+      "access": "兼容 OpenAI。启用 AI Services，创建具有 AI 权限范围的 API token，并将 {product_id} 替换为你的 product ID。",
+      "sources": {
+        "Trial, payment, and setup": "试用、付款与设置",
+        "Text models and IDs": "文本模型与 ID",
+        "Chat API": "Chat API"
+      }
+    },
+    "scaleway": {
+      "name": "Scaleway Generative APIs（法国）",
+      "offer": "新客户可获得 1 million 个免费 serverless 推理 token，在各模型间共享。超出额度的使用按公布费率计费。官方注册优惠未给出重置周期。",
+      "access": "兼容 OpenAI。登记有效的支付方式并创建 API 密钥。完成客户验证可提高速率限制。文档中的 serverless 模型地域为巴黎。",
+      "sources": {
+        "New-customer allowance and pricing": "新客户额度与定价",
+        "Serverless billing FAQ": "Serverless 计费常见问题",
+        "Rate limits and verification": "速率限制与验证",
+        "API quickstart": "API 快速开始"
+      }
+    },
+    "aws-bedrock": {
+      "name": "Amazon Bedrock",
+      "offer": "符合条件的 AWS Free Plan 新账户可获得 $100 共享云额度，并可通过完成活动再获得最多 $100。该套餐包含 Bedrock，并在六个月后或额度用尽时结束，以先到者为准。",
+      "access": "兼容 OpenAI。选择 AWS Free Plan。AWS 可能要求提供支付方式以进行身份验证。选择支持该模型的已启用商业区域。美国项目示例使用俄亥俄州。Free Plan 不包含跨区域推理、AWS China 和 GovCloud。",
+      "sources": {
+        "Bedrock Free Plan eligibility": "Bedrock Free Plan 资格",
+        "Free Plan credit and duration": "Free Plan 额度与时长",
+        "Account and payment verification": "账户与支付验证",
+        "Free Plan project regions": "Free Plan 项目区域",
+        "Regional Chat Completions API": "区域 Chat Completions API"
+      }
+    },
+    "oracle-oci": {
+      "name": "Oracle Cloud Infrastructure Generative AI",
+      "offer": "符合条件的新 OCI 客户可获得 $300 共享云试用额度，最长 30 天。Oracle 文档将 Generative AI 列为该试用的用途。调用前请确认试用租户的配额、可用模型和区域访问情况。",
+      "access": "兼容 OpenAI。多数申请者必须验证手机号码和支付卡。创建 Generative AI API 密钥或获取 OCI IAM 会话。示例 URL 和模型 ID 可在美国中西部（芝加哥）使用。",
+      "sources": {
+        "Cloud trial eligibility": "云试用资格",
+        "Signing up and payment verification": "注册与支付验证",
+        "Generative AI trial use": "Generative AI 试用用途",
+        "Chat Completions API": "Chat Completions API",
+        "Regional model availability": "区域模型可用性"
+      }
+    },
+    "pollinations": {
+      "name": "Pollinations Classic",
+      "offer": "匿名文本生成允许最多 100 replies per IP per day，并于 00:00 UTC 重置。每次只能使用 one request，并且请求之间至少等待 45 seconds。提示词限制为 16,000 characters，回复限制为 1,500 tokens。",
+      "access": "OpenAI-compatible Chat Completions。Classic 端点接受匿名请求，在免费限额内无需账户、API key 或付款。",
+      "sources": {
+        "Classic API and limits": "Classic API 与限额",
+        "Anonymous model list": "匿名模型列表"
+      }
+    },
+    "sovinfra": {
+      "name": "SovInfra（法国）",
+      "offer": "符合条件的新账户可获得 1 billion trial tokens，有效期 14 days；每个账户的每日上限为 100 million tokens per day，且并发请求上限为 two concurrent requests per account。试用无需支付卡，结束时不会自动扣费。",
+      "access": "OpenAI-compatible。使用姓名、电子邮箱以及专业或个人资料或网站注册。激活试用并生成 API key。转售 API 访问权限须获得提供商授权。",
+      "sources": {
+        "Trial quota and conditions": "试用额度与条件",
+        "Pricing and models": "定价与模型",
+        "Account registration": "账户注册",
+        "OpenAPI specification": "OpenAPI 规范"
+      }
+    },
+    "ibm-watsonx": {
+      "name": "IBM watsonx.ai Runtime Lite",
+      "offer": "Lite plan 每月包含最多 300,000 foundation model tokens，并提供 two inference requests per second 用于评估。请检查所在区域和项目，确认 Lite 账户可用的模型。",
+      "access": "IBM 原生 Chat API，路径为 /ml/v1/text/chat。新 IBM Cloud 账户通常需要支付卡进行身份验证，符合条件的注册代码可例外。在受支持区域选择 Lite Runtime 实例。使用 IAM bearer token 进行身份验证，并传入 project 或 space ID。示例 URL 使用 Dallas。",
+      "sources": {
+        "Current Lite plan and limits": "当前 Lite plan 与限额",
+        "Published pricing": "已公布定价",
+        "Account and identity verification": "账户与身份验证",
+        "Developer quickstart": "开发者快速入门",
+        "Dallas chat model list": "Dallas 聊天模型列表"
+      }
+    },
+    "lg-exaone": {
+      "name": "LG AI Research EXAONE（韩国）",
+      "offer": "该平台目前每天提供 100 free API requests。其 FAQ 未公布结束日期。选择加入用于模型训练的分析可提高配额。条款将使用限制为非商业用途，并禁止向第三方提供访问权限或接受第三方输入。",
+      "access": "OpenAI-compatible Chat Completions。注册时须提供准确的国家信息。用户必须年满 19 years old。在个人资料中创建 API key。每个账户可持有 one key，有效期为 30 days。",
+      "sources": {
+        "Current free quota and key rules": "当前免费配额与密钥规则",
+        "Model and chat API": "模型与聊天 API",
+        "Eligibility and use restrictions": "资格与使用限制"
+      }
+    },
+    "sarashina": {
+      "name": "SB Intuitions Sarashina（日本）",
+      "offer": "公开 beta 免费，且未公布结束日期。此处列出的 two thinking models 各自有 30 RPM 限制，Sarashina3 Nano 有 60 RPM 限制。条款允许将输入和输出用于模型训练。",
+      "access": "OpenAI-compatible。注册并创建 API key。条款将资格限制为日本居民以及总部位于日本的组织。",
+      "sources": {
+        "Free beta": "免费 beta",
+        "Chat API": "聊天 API",
+        "Rate limits": "速率限制",
+        "Eligibility and data handling": "资格与数据处理"
+      }
+    },
+    "hasa-open": {
+      "name": "HASA Open（韩国）",
+      "offer": "免费 Development tier 允许 500 successful general calls per key per day、10 requests per minute，以及 one in-flight request。账户范围的每日上限为 20 million tokens per day。每日配额在 Korea Standard Time 午夜重置。",
+      "access": "OpenAI-compatible。以个人身份注册，并生成用于集成和测试的 Development key。公开目录列出示例 ID。请检查你的 key 可用性。",
+      "sources": {
+        "Account tiers and quotas": "账户层级与配额",
+        "OpenAI-compatible API guide": "OpenAI-compatible API 指南",
+        "Public model catalog": "公开模型目录",
+        "Model card": "模型卡片"
+      }
+    },
+    "kenari": {
+      "name": "Kenari（印度尼西亚）",
+      "offer": "免费账户在所有免费路由上可获得 50 requests per day 和 5 requests per minute。明确的 `:free` 路由费用为 Rp0。回退路由 `kenari-free` 使用免费路由。",
+      "access": "OpenAI-compatible。注册并使用 API key 进行推理。免费层无需充值或支付卡。公开 models 端点无需 key 即可使用。",
+      "sources": {
+        "Free-tier rules": "免费层规则",
+        "Signup and payment requirements": "注册与付款要求",
+        "Authentication": "身份验证",
+        "Public model catalog": "公开模型目录"
+      }
+    },
+    "bharatrouter": {
+      "name": "BharatRouter（印度）",
+      "offer": "每个新组织可获得 INR 100 的一次性试用额度。条款称，促销额度可能在授予后 30 to 90 days 到期，具体取决于优惠活动。请查看该额度显示的到期时间。",
+      "access": "OpenAI-compatible。使用 GitHub 或 Google 注册并签发 API key。试用无需支付卡。注册额度可在印度境外使用。付费充值仅限印度。",
+      "sources": {
+        "Trial credits": "试用额度",
+        "API quickstart": "API 快速入门",
+        "Signup eligibility": "注册资格",
+        "Credit expiry": "额度到期"
+      }
+    },
+    "nabh": {
+      "name": "nabh.cloud（印度）",
+      "offer": "Free plan 在注册时提供 50 credits，此后每月提供 50 credits，并于每月第一天补充。它支持 one key、最多 5 requests per minute，以及最多 500 requests per day。对所列模型进行推理会从额度余额中扣减。",
+      "access": "OpenAI-compatible。创建 Free 账户和 API key。Free plan 不需要支付卡。",
+      "sources": {
+        "Free plan and limits": "Free plan 与限额",
+        "Model and rates": "模型与费率",
+        "API quickstart": "API 快速入门",
+        "Terms": "条款"
+      }
+    },
+    "wisa": {
+      "name": "WISA AI API（越南）",
+      "offer": "通过电子邮件注册可获得 VND 10,000 的一次性试用额度。符合条件的模型按已公布费率从该余额扣减。余额不足时请求会停止。",
+      "access": "OpenAI-compatible。通过电子邮件注册并创建 API key。注册优惠无需支付卡。",
+      "sources": {
+        "Trial credit and eligible models": "试用额度与符合条件的模型",
+        "API documentation": "API 文档",
+        "Signup and setup": "注册与设置"
+      }
+    },
+    "alibaba-intl": {
+      "name": "Alibaba Cloud Model Studio（新加坡）",
+      "offer": "在 Singapore 区域首次激活可获得各模型专属的免费配额，有效期 90 days。只有 Singapore 区域的模型享有免费配额。激活前必须完善账户信息。每个模型都有自己的配额，通常为 1 million tokens，不能合并或转移。配额用尽后，除非启用 Free Quota Only，否则计费将切换为 pay-as-you-go。",
+      "access": "OpenAI-compatible。激活国际服务，选择 Singapore，并使用为该区域签发的 key。将 `{WorkspaceId}` 替换为你的 workspace ID。文档中较早的 Singapore base URL 使用 `dashscope-intl.aliyuncs.com`。",
+      "sources": {
+        "First-activation quota and free-only setting": "首次激活配额与仅免费设置",
+        "Model pricing": "模型定价",
+        "Region and workspace requirements": "区域与 workspace 要求",
+        "OpenAI compatibility": "OpenAI 兼容性"
+      }
+    },
+    "felo": {
+      "name": "Felo API Platform",
+      "offer": "选定模型在限时 API trial 期间的输入和输出价格均为 zero。提供商未公布示例路由的结束日期或固定配额。",
+      "access": "注册并使用 API key。平台文档说明支持 OpenAI-compatible Chat Completions。模型卡片建议示例路由使用 Messages。免费访问无需支付卡或正余额。负余额会阻止请求。",
+      "sources": {
+        "Free access and eligibility": "免费访问与资格",
+        "Example model and prices": "示例模型与价格",
+        "API quickstart": "API 快速入门"
+      }
+    },
+    "axforge": {
+      "name": "AxForge（瑞典）",
+      "offer": "当前 Free tier 包含 3 million serverless inference tokens every 30 days。超出包含余额的付费使用需要 prepaid credits。",
+      "access": "OpenAI-compatible。注册、完成银行卡检查并创建 API key。提供商称该检查不会扣款。文档中的 serverless 区域为 Stockholm。",
+      "sources": {
+        "Current free allowance": "当前免费额度",
+        "Chat quickstart": "聊天快速入门",
+        "Regional details": "区域详情",
+        "Service terms": "服务条款"
+      }
+    },
+    "regolo": {
+      "name": "Regolo.ai（意大利）",
+      "offer": "30-day trial 包含在所有 Core models 上合计每日最多 1 million tokens per day，速率限制低于付费套餐。试用结束后，推理需要购买 credits。",
+      "access": "OpenAI-compatible。注册并生成 API key。试用无需支付卡。推理托管在 EU。",
+      "sources": {
+        "Free trial and model classes": "免费试用与模型类别",
+        "Billing and transition after trial": "计费与试用后过渡",
+        "Chat examples": "聊天示例",
+        "Core model catalog": "Core 模型目录"
+      }
+    },
+    "sail-research": {
+      "name": "Sail Research",
+      "offer": "Free plan 包含 USD 5 in monthly credits。推理按已公布的 per-token 价格扣减 credits。启用付费使用前请检查控制台。",
+      "access": "OpenAI-compatible。注册、添加付款方式以解锁免费 credits，并创建 API key。",
+      "sources": {
+        "Models and published rates": "模型与已公布费率",
+        "Free-plan credit and billing": "Free plan 额度与计费",
+        "Payment method requirements": "付款方式要求",
+        "Chat API specification": "聊天 API 规范"
+      }
+    },
+    "telekom-llm-serving": {
+      "name": "T-Systems LLM Serving（德国）",
+      "offer": "试用包含 5 million tokens，最长为 three months。身份验证指南称，trial keys 可访问所有模型，包括 Premium models。",
+      "access": "OpenAI-compatible。注册试用并在 API Key Portal 中签发 key。无需支付卡。请查看提供商针对所选模型的托管条款。",
+      "sources": {
+        "Trial quota and signup": "试用配额与注册",
+        "Trial key and chat example": "Trial key 与聊天示例",
+        "Hosting and model FAQ": "托管与模型 FAQ"
+      }
+    },
+    "entrim": {
+      "name": "Entrim Model API（斯洛文尼亚）",
+      "offer": "新账户可在验证电子邮件后的 seven days 内领取 USD 10 in one-time credits。条款规定，未使用的促销额度在授予后有 14-day 有效期，除非账户进行付费充值。",
+      "access": "OpenAI-compatible。验证电子邮件、添加有效银行卡并创建 API key。银行卡验证会使用临时 USD 1 authorization hold。公开目录列出位于 Slovenia 的示例模型。",
+      "sources": {
+        "Trial credit": "试用 credit",
+        "Claim window and card verification": "领取窗口与银行卡验证",
+        "API documentation": "API 文档",
+        "Public model catalog": "公开模型目录"
+      }
+    },
+    "packet-ai": {
+      "name": "packet.ai Token Factory",
+      "offer": "在已公布的促销期间，Token Factory 的输入和输出免费。促销结束后开始按量计费。提供商称钱包余额可能变为负数，且 Token Factory 的使用不受其预算控制约束。",
+      "access": "OpenAI-compatible。注册、验证电话号码，并在控制台中该功能可用的位置创建 Token Factory API key。促销无需支付卡。",
+      "sources": {
+        "Promotion deadline and billing": "促销截止日期与计费",
+        "Card-free promotion": "无需银行卡的促销",
+        "Signup and API setup": "注册与 API 设置",
+        "Current model IDs": "当前模型 ID",
+        "OpenAI-compatible launch notes": "OpenAI-compatible 发布说明"
+      }
+    },
+    "bigiverse": {
+      "name": "Bigiverse（尼日利亚）",
+      "offer": "提供商列出了以 `free/` 为前缀的专用零价路由。访问要求账户至少充值 NGN 100。其他路由按已公布价格计费。",
+      "access": "OpenAI-compatible。注册、达到最低充值要求，然后创建 API key。使用完整的 `free/` 路由 ID。",
+      "sources": {
+        "Free model list and funding requirement": "免费模型列表与充值要求",
+        "Example model card": "示例模型卡片",
+        "API documentation": "API 文档",
+        "Public model catalog": "公开模型目录"
+      }
+    },
+    "sovereigneg-student": {
+      "name": "SovereignEG Student Plan（埃及）",
+      "offer": "通过验证的学生可在符合条件的 Egypt-hosted models 上获得每日免费配额，于 Cairo time 午夜重置。控制台显示配额和符合条件的模型。学生验证有效期为 365 days，可续期。",
+      "access": "OpenAI-compatible。验证个人账户电子邮件、唯一手机号码和受支持的大学电子邮件。创建 API key。如果希望请求在免费限额处停止，请禁用自动使用余额。",
+      "sources": {
+        "Student verification and daily quota": "学生验证与每日配额",
+        "Example model and API setup": "示例模型与 API 设置",
+        "Terms": "条款"
+      }
+    },
+    "xinference-cloud": {
+      "name": "Xinference Model API Startup Program（澳大利亚）",
+      "offer": "该项目向 first 100 家获批的新 AI-native 公司提供首月 USD 1,000 的 Model API credits。合作伙伴加速器或投资者投资组合中的符合条件的初创公司可获得 USD 2,000。超出 credits 的使用按已公布定价计费。",
+      "access": "OpenAI-compatible。使用公司名称和工作电子邮件申请。提供商在批准后发放 credits。调用模型前，请检查账户并启用 API key。",
+      "sources": {
+        "Startup eligibility and credit terms": "初创公司资格与 credit 条款",
+        "API base URL, example models, and pricing": "API base URL、示例模型与定价"
+      }
+    },
+    "bunyan": {
+      "name": "Bunyan（沙特阿拉伯）",
+      "offer": "提供商宣传提供 14-day free trial，其中包含可用于 tokens 和 APIs 的 USD 30 in credits。Riyadh 是目前宣传的上线区域。请查看入门表单，了解当前资格和付款验证要求。",
+      "access": "OpenAI-compatible。通过提供商的入门表单申请 API key。使用 production inference base URL，并检查你被分配的模型访问权限。",
+      "sources": {
+        "Trial and live region": "试用与上线区域",
+        "Production API and model ID": "Production API 与模型 ID"
+      }
+    },
+    "sea-lion": {
+      "name": "AI Singapore SEA-LION",
+      "offer": "免费 evaluation API 允许每个用户 10 requests per minute per user。trial key 用于评估和开发。",
+      "access": "OpenAI-compatible。使用 Google 账户登录 SEA-LION Playground，并从 Key Manager 申请 trial API key。",
+      "sources": {
+        "Free API and rate limit": "免费 API 与速率限制",
+        "Key setup and chat model example": "密钥设置与聊天模型示例",
+        "Trial key purpose": "试用密钥用途"
+      }
+    },
+    "alapi-deep": {
+      "name": "DEEP.SA alAPI（沙特阿拉伯）",
+      "offer": "当前生效的 Starter offer 包含 seven free days、60 requests per minute 和 one concurrent request。它涵盖 Saudi-hosted 和全球模型目录。该 plan 未公布试用专属的 token allowance。",
+      "access": "OpenAI-compatible。注册仅限沙特阿拉伯，并要求使用带 SMS 验证的沙特手机号码和电子邮件地址。创建 API key。Starter trial 无需支付卡。",
+      "sources": {
+        "Current Starter trial and example models": "当前 Starter 试用与示例模型",
+        "Saudi signup requirements": "沙特注册要求",
+        "API setup": "API 设置"
+      }
+    },
+    "wekoya-bridge": {
+      "name": "Bridge by Wekoya（尼日利亚）",
+      "offer": "个人钱包可领取一次性 NGN 2,000 欢迎额度。公司钱包不会自动获得欢迎额度。推理按已公布模型费率从钱包扣减。",
+      "access": "OpenAI-compatible。用户必须年满 18。注册、添加电话号码、在个人钱包中设置尼日利亚账户号码，并创建 API key。支付卡为可选项。",
+      "sources": {
+        "Signup offer and wallet setup": "注册优惠与钱包设置",
+        "Company wallet and credit FAQ": "公司钱包与额度 FAQ",
+        "API setup": "API 设置",
+        "Public rates and model IDs": "公开费率与模型 ID",
+        "Eligibility terms": "资格条款"
+      }
+    },
+    "openference": {
+      "name": "Openference",
+      "offer": "选定活动路由在各自结束日期前的 token 价格为 zero。DeepSeek 示例可用至 January 31, 2027 UTC。Free calls 有各自的并发、每日和每分钟限制。",
+      "access": "OpenAI-compatible。注册并创建 API key。该活动要求已有 plan 或至少 USD 1 in credits。发送带 `stream: true` 的 Chat Completions。符合条件的 Free calls 不消耗 plan allowance 或 wallet credits。适用年龄和制裁限制。",
+      "sources": {
+        "Campaign eligibility and model deadlines": "活动资格与模型截止日期",
+        "Public model catalog": "公开模型目录",
+        "Eligibility terms": "资格条款"
+      }
+    }
+  },
+  "resources": {
+    "github-copilot-free": {
+      "name": "GitHub Copilot Free",
+      "offer": "Copilot Free 包含每月限 2,000 次补全的行内建议，以及用于聊天和智能体用途的每月 GitHub AI credits 额度。Free and Student plans 下的模型访问采用自动模型选择。",
+      "eligibility": "任何拥有 GitHub 账户的人都可以使用 Free plan。",
+      "requirements": "需要 GitHub 账户。无需支付卡。",
+      "official_sources": {
+        "Plans for GitHub Copilot": "GitHub Copilot 计划"
+      }
+    },
+    "github-copilot-student": {
+      "name": "GitHub Copilot Student",
+      "offer": "通过验证的学生可免费使用 Copilot 的功能，包括每月 GitHub AI credits 额度、无限行内建议，以及采用自动模型选择的有限聊天和智能体用途。该计划并非无限。",
+      "eligibility": "通过 GitHub Student Developer Pack 验证的学生。",
+      "requirements": "需要已验证的学生账户。无需支付卡。",
+      "official_sources": {
+        "Plans for GitHub Copilot": "GitHub Copilot 计划",
+        "Student Developer Pack": "Student Developer Pack"
+      }
+    },
+    "google-antigravity": {
+      "name": "Google Antigravity",
+      "offer": "individual plan 每月费用为 $0，包含 Antigravity 应用、CLI、IDE 扩展和 Python SDK 的访问权限，以及每周刷新的基础智能体配额。包含的模型是 Gemini 4 Hydrogen。Google 未公布配额数量。",
+      "eligibility": "任何拥有符合条件的 Google 账户的人都可以开始使用 individual plan。",
+      "requirements": "需要 Google 账户。开始使用无需支付卡。",
+      "official_sources": {
+        "Pricing and plans": "定价和计划"
+      }
+    },
+    "devin-desktop-free": {
+      "name": "Devin Desktop（原 Windsurf）",
+      "offer": "Free plan 每月费用为 $0，包含用于智能体编程的少量配额、有限的模型可用性、无限行内编辑和无限 Tab 补全。Free mode 允许每位用户同时进行 2 个会话。配额数量未公布。",
+      "eligibility": "任何拥有符合条件的账户的人都可以使用 Free plan。",
+      "requirements": "需要账户。请查看当前注册页面了解付款要求。",
+      "official_sources": {
+        "Pricing": "定价",
+        "Usage documentation": "用量文档"
+      }
+    },
+    "trae-free": {
+      "name": "Trae",
+      "offer": "Free plan 费用为 $0，仅包含 Auto 模式、有限用量和有限 Autocomplete。官方定价页面未公布 Free 用量的具体数量。",
+      "eligibility": "任何拥有符合条件的账户的人都可以使用 Free plan。",
+      "requirements": "需要账户。请查看当前注册页面了解付款要求。",
+      "official_sources": {
+        "Pricing": "定价"
+      }
+    },
+    "workbuddy-code-free": {
+      "name": "WorkBuddy Code",
+      "offer": "Free plan 包含每月 100 个 base credits、每月 5,000 次实时代码补全、3 个自动化任务和自动模型路由。当前限时促销额外提供每天 30 个 credits、无限补全、全模型路由和最多 99 个自动化任务。促销结束后恢复标准配额，且未公布结束日期。",
+      "eligibility": "任何拥有符合条件的账户的人都可以使用 Free plan。",
+      "requirements": "需要账户。请查看当前注册页面了解付款要求。",
+      "official_sources": {
+        "Pricing": "定价"
+      }
+    },
+    "aws-kiro-free": {
+      "name": "AWS Kiro",
+      "offer": "Kiro Free 每月费用为 $0，包含 50 个 credits，可使用开放权重模型和有限的 Claude Sonnet 4.5。单独的 500-credit trial 需要升级到 Pro，因此不属于免费注册奖励。",
+      "eligibility": "任何拥有符合条件的账户的人都可以使用 Free plan。",
+      "requirements": "需要账户。500-credit trial 需要付费升级到 Pro，并提供有效的支付卡。",
+      "official_sources": {
+        "Pricing": "定价"
+      }
+    },
+    "lovable-free": {
+      "name": "Lovable",
+      "offer": "Free plan 费用为 $0，包含每天发放的 5 个 build credits（每月最多 30 个）、每月发放的 20 个 Cloud credits、用于 AI 功能的每月 credits，以及每月 1 个由 Lovable 计费的连接器 credit。每日 build credits 在当天结束时过期，不会结转。",
+      "eligibility": "任何拥有符合条件的账户的人都可以使用 Free plan。",
+      "requirements": "需要账户。无需信用卡。",
+      "official_sources": {
+        "Pricing": "定价"
+      }
+    },
+    "bolt-free": {
+      "name": "Bolt",
+      "offer": "Free plan 每月费用为 $0，包含每月 1 million tokens（每天上限为 300,000 tokens）、公开和私有项目、最多 3 位协作者、无限数据库和网站托管。免费 tokens 不会累积。",
+      "eligibility": "任何拥有符合条件的账户的人都可以使用 Free plan。",
+      "requirements": "需要账户。请查看当前注册页面了解付款要求。",
+      "official_sources": {
+        "Pricing": "定价"
+      }
+    },
+    "v0-free": {
+      "name": "v0 by Vercel",
+      "offer": "Free plan 每月费用为 $0，包含对 v0 的免费访问、部署到 Vercel、Design Mode、GitHub 同步，以及每天 7 条消息的限制。",
+      "eligibility": "任何拥有符合条件的 Vercel 账户的人都可以使用 Free plan。",
+      "requirements": "需要账户。请查看当前注册页面了解付款要求。",
+      "official_sources": {
+        "Pricing": "定价"
+      }
+    },
+    "zed-personal": {
+      "name": "Zed",
+      "offer": "Personal 编辑器套餐永久 $0，支持使用你自己的 API 密钥或外部 agent 无限使用。它不包含周期性免费托管 AI 额度。单独的 Pro 试用提供 $5 的 token 和无限次已接受的编辑预测，为期 14 天，在余额用尽或 14 天到期时结束。",
+      "eligibility": "任何人都可以使用 Personal 套餐。",
+      "requirements": "编辑器无需账户。托管 AI 需要你自己的 API 密钥、外部 agent，或无需信用卡的 Pro 试用。",
+      "official_sources": {
+        "Pricing": "定价"
+      }
+    },
+    "warp-free": {
+      "name": "Warp",
+      "offer": "Free plan 每月 $0，包含核心终端、Warp Agent CLI 访问权限，以及最多 30 个云端存储的会话。额外的 agent 使用按量计费，该套餐不包含捆绑的免费 AI 请求。你可以使用自己的 API 密钥、SuperGrok、自定义 OpenAI 兼容端点或 ChatGPT 登录来驱动 agent。",
+      "eligibility": "任何拥有符合条件账户的人都可以使用 Free plan。",
+      "requirements": "需要账户。免费终端之外的捆绑 AI 使用需要你自己的密钥或按量付费。",
+      "official_sources": {
+        "Pricing": "定价"
+      }
+    },
+    "kilo-code-auto-free": {
+      "name": "Kilo Code Auto Free",
+      "offer": "Auto Free 是 Kilo 提供的层级，无需配置即可将请求路由到可用的最佳免费模型。提供方可能会记录提示和输出并用于改进其服务，Auto Free 还可能路由到仅供试用的 NVIDIA 免费端点。请勿提交个人或机密数据。",
+      "eligibility": "任何拥有 Kilo Code 账户的人都可以使用 Auto Free。",
+      "requirements": "需要账户。匿名网关访问限制为每个 IP 地址每小时 200 次请求。",
+      "official_sources": {
+        "Using Kilo for free": "免费使用 Kilo",
+        "Gateway authentication": "网关认证"
+      }
+    },
+    "elevenlabs-free": {
+      "name": "ElevenLabs",
+      "offer": "Free plan 每月 $0，包含每月 10,000 credits 和 3 个 Studio 项目。它包含 Text to Speech、Speech to Text、Sound Effects、Voice Design、Music、Productions 和 Image。免费套餐没有商业授权。",
+      "eligibility": "任何拥有符合条件账户的人都可以使用 Free plan。",
+      "requirements": "需要账户。credits 重置和 API 使用规则请查看当前定价页面。",
+      "official_sources": {
+        "Pricing": "定价"
+      }
+    },
+    "suno-free": {
+      "name": "Suno",
+      "offer": "Free plan 每月 $0，包含免费模型访问权限、每天 50 个 song credits、标准功能、最长 8 分钟的音频上传，以及共享创作队列。它不包含每月歌曲下载、商业权利和附加 credits 购买。",
+      "eligibility": "任何拥有符合条件账户的人都可以使用 Free plan。",
+      "requirements": "需要账户。无需信用卡。",
+      "official_sources": {
+        "Pricing": "定价"
+      }
+    },
+    "dify-cloud-sandbox": {
+      "name": "Dify Cloud Sandbox",
+      "offer": "Sandbox 套餐免费，包含 1 个团队工作区、1 名成员，以及数量有限的应用、知识文档和 message credits。定价页面未说明 message credits 的周期。自 December 14, 2026 起，Sandbox 工作区共享每分钟 50 次请求的限制，每个工作区每个自然月 500 次 App Runs，新工作区共有 1,000 次 Trigger Events。",
+      "eligibility": "任何拥有符合条件账户的人都可以使用 Sandbox 套餐。",
+      "requirements": "需要账户。套餐限制请查看当前定价页面。",
+      "official_sources": {
+        "Pricing": "定价",
+        "December 2026 plan updates": "2026 年 12 月套餐更新"
+      }
+    },
+    "google-colab": {
+      "name": "Google Colab",
+      "offer": "Colab 提供对计算资源的免费访问，包括 GPU 和 TPU。资源不保证提供，也不无限，使用限制会波动。免费 GPU 的类型和可用性不保证。",
+      "eligibility": "任何拥有符合条件的 Google 账户的人都可以使用 Colab。",
+      "requirements": "需要 Google 账户。免费服务无需支付卡。",
+      "official_sources": {
+        "FAQ and limitations": "常见问题与限制"
+      }
+    },
+    "oracle-cloud-free-tier": {
+      "name": "Oracle Cloud Free Tier",
+      "offer": "新账户起始可获得最长 30 天的 US$300 云额度，此外还有 Always Free 服务。试用额度与 Always Free 服务是分开的。",
+      "eligibility": "Oracle Cloud 新客户，每人一个账户。",
+      "requirements": "需要信用卡，或功能等同信用卡的借记卡。Oracle 不接受带 PIN 的借记卡、虚拟卡、一次性卡或预付卡。可能会有临时授权冻结。",
+      "official_sources": {
+        "Free Tier overview": "Free Tier 概览"
+      }
+    },
+    "github-student-developer-pack": {
+      "name": "GitHub Student Developer Pack",
+      "offer": "通过验证的学生可获得 GitHub Copilot Student、GitHub Pro、JetBrains 学生订阅、免费访问 25+ 项 Microsoft Azure 云服务外加 $100 Azure 额度，以及其他合作伙伴优惠。该 Pack 页面未公布合计美元价值。",
+      "eligibility": "通过验证的学生，在优惠有要求时需年满 18 岁。",
+      "requirements": "需要学生身份验证。Azure 优惠无需信用卡。",
+      "official_sources": {
+        "Student Developer Pack": "Student Developer Pack"
+      }
+    },
+    "google-for-startups-ai": {
+      "name": "Google for Startups AI program",
+      "offer": "该 AI program 面向 Scale tier AI 初创公司，在 two years 内提供最高 $200,000 的 Google Cloud credits，AI 初创公司最高可获得 $350,000。Year 1 为大多数初创公司提供 100% 额度，最高 $100,000；为 AI-first 初创公司提供最高 $250,000。是否录取由 Google Cloud 自行决定。",
+      "eligibility": "符合已公布融资、阶段和既往 credit 标准的合格 AI 初创公司。",
+      "requirements": "需要申请。不涵盖第三方模型费用。",
+      "official_sources": {
+        "AI startup program": "AI 初创公司计划"
+      }
+    },
+    "azure-for-students": {
+      "name": "Azure for Students",
+      "offer": "全日制大学生可获得 $100 的 Azure credit；新 Azure 客户可在 12 months 内每月免费使用 20+ 项热门服务；还可每月免费使用 65+ 项 always-free 服务。学生在校期间，订阅可每年续期。",
+      "eligibility": "全日制大学生，每人限 one account。",
+      "requirements": "需要学生验证。无需信用卡。",
+      "official_sources": {
+        "Azure for Students": "Azure 学生计划"
+      }
+    },
+    "alibaba-cloud-student-grant": {
+      "name": "Alibaba Cloud student grant",
+      "offer": "通过 Alibaba Cloud 学生验证的中国高校学生，在学生验证有效期间可每 12 months 领取 one 300 yuan voucher。该 voucher 自领取之日起 one year 内有效。",
+      "eligibility": "就读于中国高校并通过 Alibaba Cloud 学生验证的学生。",
+      "requirements": "需要学生验证。该 voucher 适用于指定的公有云产品，不得出售、出借或转让。",
+      "official_sources": {
+        "University program rules": "高校项目规则"
+      }
+    },
+    "aws-activate": {
+      "name": "AWS Activate",
+      "offer": "Activate Founders 提供最高 $5,000 的 Activate credits，其中自举或自筹资金的初创公司起始额度为 $1,000。Activate Portfolio 为 Pre-Series B 初创公司提供最高 $200,000 的 Activate credits，AI 初创公司还可获得额外 credits。",
+      "eligibility": "符合已公布阶段、年龄和账户要求，且此前未获得 Activate credits 或申请额度高于此前所得的初创公司。",
+      "requirements": "需要申请。Portfolio 申请需要 Activate Provider Organization ID。AWS 账户必须处于 Paid Tier plan。",
+      "official_sources": {
+        "Activate credits": "Activate 额度"
+      }
+    },
+    "cloudflare-for-startups": {
+      "name": "Cloudflare for Startups",
+      "offer": "该计划分 three tiers，提供有效期一年的 credits，最高 $350,000；无最低融资要求的初创公司起始额度为 $10,000。自 December 1 起，credits 不再覆盖新加入初创公司的 Workers AI，AI Gateway 也不在覆盖范围内。",
+      "eligibility": "符合已公布年龄、融资、产品和网站要求，且首次申请的初创公司。",
+      "requirements": "需要申请和有效的付款方式。credits 用尽后，使用量将自动计费。",
+      "official_sources": {
+        "Program tiers and criteria": "项目层级与标准"
+      }
+    },
+    "nvidia-inception": {
+      "name": "NVIDIA Inception",
+      "offer": "Inception 是免费项目，没有申请费、截止日期或批次。它提供培训、部分 NVIDIA 硬件和软件的优惠定价、合作伙伴优惠，以及来自 NVIDIA 和合作伙伴的免费 cloud credits。credit 金额未公布。",
+      "eligibility": "处于任何融资阶段的初创公司。",
+      "requirements": "需要申请。",
+      "official_sources": {
+        "Program overview": "项目概览"
+      }
+    },
+    "posthog-for-startups": {
+      "name": "PostHog for Startups",
+      "offer": "该项目提供 $50,000 的 PostHog credits，有效期 12 months，并提供约 $12,000 的合作伙伴权益。请查看当前项目页面，了解 credits 覆盖哪些产品。",
+      "eligibility": "符合已公布年龄和融资要求的初创公司。",
+      "requirements": "需要 PostHog 账户和申请。请查看当前项目页面，了解电子邮件和套餐要求。",
+      "official_sources": {
+        "Program overview": "项目概览"
+      }
+    },
+    "mongodb-for-startups": {
+      "name": "MongoDB for Startups",
+      "offer": "获接受的初创公司可获得最高 $15,000 的 MongoDB Atlas credits。金额取决于初创公司的阶段和投资合作伙伴。促销码必须在 30 days 内激活。",
+      "eligibility": "新的和现有的 MongoDB 用户均可申请。",
+      "requirements": "需要申请。请查看当前项目页面，了解 credit 有效期。",
+      "official_sources": {
+        "Program overview": "项目概览"
+      }
+    },
+    "vercel-for-startups": {
+      "name": "Vercel for Startups",
+      "offer": "符合条件的团队可获得最高 $30,000 的 Flexible Commitment Amount、Enterprise-tier 访问权限以及面向初创公司的支持。",
+      "eligibility": "符合条件的团队。页面未公布详细资格标准。",
+      "requirements": "需要提交意向表单，提供姓名、工作电子邮件、公司规模、公司网站和国家。",
+      "official_sources": {
+        "Program overview": "项目概览"
+      }
+    }
+  }
+}
