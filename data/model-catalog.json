@@ -1,6 +1,6 @@
 {
   "bazaarlink": {
-    "checked_on": "2026-12-08",
+    "checked_on": "2026-12-09",
     "models": [
       {
         "id": "auto:free"
@@ -26,7 +26,7 @@
     ]
   },
   "exosai": {
-    "checked_on": "2026-12-08",
+    "checked_on": "2026-12-09",
     "models": [
       {
         "id": "deepseek-v4.1-flash:free"
@@ -42,14 +42,11 @@
       },
       {
         "id": "grok-4.7:free"
-      },
-      {
-        "id": "qwen/qwen3.8-27b:free"
       }
     ]
   },
   "kilo": {
-    "checked_on": "2026-12-08",
+    "checked_on": "2026-12-09",
     "models": [
       {
         "id": "google/gemma-4-31b-it:free"
@@ -59,6 +56,9 @@
       },
       {
         "id": "liquid/lfm-3-1.7b:free"
+      },
+      {
+        "id": "meta/muse-ember-1.1:free"
       },
       {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
@@ -84,7 +84,7 @@
     ]
   },
   "openrouter": {
-    "checked_on": "2026-12-08",
+    "checked_on": "2026-12-09",
     "models": [
       {
         "id": "google/gemma-4-26b-a4b-it:free"
@@ -94,6 +94,9 @@
       },
       {
         "id": "liquid/lfm-3-1.7b:free"
+      },
+      {
+        "id": "meta/muse-ember-1.1:free"
       },
       {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
@@ -125,7 +128,7 @@
     ]
   },
   "requesty": {
-    "checked_on": "2026-12-08",
+    "checked_on": "2026-12-09",
     "models": [
       {
         "id": "google/gemma-4-31b-it"
@@ -142,8 +145,11 @@
     ]
   },
   "vercel": {
-    "checked_on": "2026-12-08",
+    "checked_on": "2026-12-09",
     "models": [
+      {
+        "id": "meta/muse-ember-1.1"
+      },
       {
         "id": "nvidia/nemotron-3.5-lightning-free"
       },
@@ -160,15 +166,12 @@
         "id": "stealth/glyph-cluster"
       },
       {
-        "id": "stealth/tinsel-alpha"
-      },
-      {
         "id": "subquadratic/subq-savant-1.4"
       }
     ]
   },
   "xkiro": {
-    "checked_on": "2026-12-08",
+    "checked_on": "2026-12-09",
     "models": [
       {
         "id": "cohere/aya-expanse-32b"
