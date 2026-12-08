@@ -51,6 +51,8 @@ class SiteBuildTests(unittest.TestCase):
                 (output / "data" / "free-ai-resources.json").read_text(encoding="utf-8")
             )
             self.assertEqual(download, resources)
+            self.assertIn('<section class="hero">', page)
+            self.assertIn('<div class="hero-copy">', page)
             self.assertIn('href="../data/free-ai-resources.json"', page)
             self.assertIn("Official sources", page)
             self.assertIn("Discovery source", page)

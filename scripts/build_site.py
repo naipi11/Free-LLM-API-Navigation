@@ -234,9 +234,13 @@ def resources_page(resources):
         if any(item["category"] == category for item in resources)
     )
     return f"""
+    <section class="hero">
+      <div class="hero-copy">
+        <h1>Free AI Resources</h1>
+        <p class="lede">Find free AI coding tools, chat products, creative tools, cloud compute, and startup or student grants. These offers are separate from the hosted LLM API directory.</p>
+      </div>
+    </section>
     <section class="guide">
-      <h1>Free AI Resources</h1>
-      <p class="lede">Find free AI coding tools, chat products, creative tools, cloud compute, and startup or student grants. These offers are separate from the hosted LLM API directory.</p>
       <p>Every entry links to current official sources. Quotas can change by account, region, or promotion. This page records public offers and does not establish account entitlement.</p>
       <p><a href="../data/free-ai-resources.json">Download the resource directory (JSON)</a> · <a href="../">Browse hosted LLM APIs</a></p>
       <nav class="jump-links" aria-label="Resource categories">{links}</nav>
