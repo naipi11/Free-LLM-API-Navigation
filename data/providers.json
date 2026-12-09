@@ -15,7 +15,7 @@
       "Rate limits": "https://console.groq.com/docs/rate-limits",
       "Quickstart": "https://console.groq.com/docs/quickstart"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "gemini",
@@ -72,7 +72,7 @@
       "Free plan restrictions": "https://developers.cloudflare.com/changelog/post/2026-07-28-models-require-workers-paid/",
       "OpenAI compatibility": "https://developers.cloudflare.com/workers-ai/configuration/open-ai-compatibility/"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "bigmodel",
@@ -90,7 +90,7 @@
       "Model pricing": "https://docs.bigmodel.cn/cn/guide/start/pricing",
       "Developer documentation": "https://docs.bigmodel.cn/cn/guide/develop/openai/introduction"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "zai",
@@ -108,7 +108,7 @@
       "Model pricing": "https://docs.z.ai/guides/overview/pricing",
       "Developer documentation": "https://docs.z.ai/guides/overview/quick-start"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "siliconflow",
@@ -165,7 +165,7 @@
       "Authentication and anonymous limits": "https://kilo.ai/docs/gateway/authentication",
       "Billing": "https://kilo.ai/docs/gateway/usage-and-billing"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "requesty",
@@ -180,7 +180,7 @@
       "Free plan terms": "https://www.requesty.ai/terms",
       "Rate limits": "https://www.requesty.ai/blog/openrouter-free-models"
     },
-    "verified_on": "2026-12-04",
+    "verified_on": "2026-12-09",
     "use_live_examples": true
   },
   {
@@ -197,7 +197,7 @@
       "Free usage rules and setup": "https://bazaarlink.ai/en/docs",
       "Free model catalog": "https://bazaarlink.ai/free"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "vercel",
@@ -213,7 +213,7 @@
       "Zero-priced models": "https://vercel.com/ai-gateway/models?features=free",
       "Setup requirements": "https://vercel.com/docs/ai-gateway/getting-started"
     },
-    "verified_on": "2026-12-04",
+    "verified_on": "2026-12-09",
     "use_live_examples": true
   },
   {
@@ -263,27 +263,13 @@
       "Quickstart": "https://tokenharbor.ai/docs/getting-started/quickstart",
       "Regional restrictions": "https://tokenharbor.ai/faq"
     },
-    "verified_on": "2026-12-04"
-  },
-  {
-    "id": "onomeo",
-    "name": "Onomeo",
-    "group": "recurring",
-    "offer": "Free models are limited to 10 requests per account and 20 requests per network per day. These allowances are separate from web activity rewards.",
-    "models": [],
-    "base_url": "https://onomeo.com/v1",
-    "access": "OpenAI-compatible. Sign up for an API key and copy a free model ID from the model page.",
-    "sources": {
-      "Help and allowances": "https://onomeo.com/zh/help",
-      "Model catalog": "https://onomeo.com/zh/models"
-    },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "cheapllm",
     "name": "CheapLLM",
     "group": "recurring",
-    "offer": "Free accounts have an hourly allowance. The current integration page lists 25,000 input and 5,000 output tokens. The terms guarantee a minimum of 5,000 input and 1,000 output tokens.",
+    "offer": "The beta ended on December 9, 2026. Free accounts get 25,000 input and 5,000 output tokens per hour. Beyond that, usage is metered at $0.06 input, $0.011 cached input, and $0.50 output per million tokens. The terms guarantee a card-free floor of at least 5,000 input and 1,000 output tokens per hour.",
     "models": [
       "deepseek-v4.1-flash-1017"
     ],
@@ -294,7 +280,7 @@
       "Terms": "https://cheapllm.shop/zh/terms/",
       "Setup and current allowance": "https://cheapllm.shop/integrations"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "zro",
@@ -310,7 +296,7 @@
       "Pricing": "https://zro.moonmath.ai/pricing",
       "Quickstart": "https://zro.moonmath.ai/docs/quickstart"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "aion",
@@ -327,7 +313,7 @@
       "Plans and pricing": "https://www.aionlabs.ai/pricing/",
       "Model list": "https://www.aionlabs.ai/docs/models/"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "experiential",
@@ -341,7 +327,7 @@
       "Current setup and limits": "https://www.experientiallabs.ai/setup",
       "Model catalog": "https://platform.experientiallabs.ai/models"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "orcarouter",
@@ -359,7 +345,7 @@
       "Service homepage": "https://www.orcarouter.ai/",
       "Example model": "https://www.orcarouter.ai/models/deepseek-v4.1-flash-free"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "typhoon",
@@ -377,7 +363,7 @@
       "Usage limits": "https://docs.opentyphoon.ai/en/rate-limits/",
       "Quickstart": "https://docs.opentyphoon.ai/en/quickstart/"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "cohere",
@@ -415,7 +401,7 @@
       "Model APIs": "https://docs.api.nvidia.com/nim/reference/llm-apis",
       "Preview model card": "https://build.nvidia.com/minimaxai/minimax-m3.1-flash"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "cerebras",
@@ -468,7 +454,7 @@
     "sources": {
       "Official allowance and API documentation": "https://ai.baidu.com/ai-doc/AISTUDIO/rm344erns"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "vertex-express",
@@ -481,7 +467,7 @@
     "sources": {
       "Express mode and free-tier eligibility": "https://docs.cloud.google.com/gemini-enterprise-agent-platform/models/start/express-mode/overview?hl=en"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "nebius-builder",
@@ -495,7 +481,7 @@
       "Application terms": "https://nebius.com/builders-terms-and-conditions",
       "Developer documentation": "https://docs.tokenfactory.nebius.com/quickstart"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "reflection",
@@ -511,7 +497,7 @@
       "Public beta pricing": "https://reflection.ai/legal/beta-pricing-information",
       "Developer documentation": "https://developers.reflection.ai/"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "internai",
@@ -547,7 +533,7 @@
       "Usage limits": "https://docs.xkiro.com/api/rate-limits/",
       "Model eligibility": "https://docs.xkiro.com/models/tiers/"
     },
-    "verified_on": "2026-12-04",
+    "verified_on": "2026-12-09",
     "use_live_examples": true
   },
   {
@@ -565,7 +551,7 @@
       "Model API documentation (Chinese)": "https://amd-aim.github.io/radeon-cloud-docs/zh-cn/guides/model-apis/",
       "Terms": "https://amd-aim.github.io/radeon-cloud-docs/api/terms/"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "moark",
@@ -579,7 +565,7 @@
       "Access tokens and free eligibility": "https://www.moark.com/docs/account/access-token",
       "Setup instructions": "https://www.moark.com/docs/integrations/Development-Tools/Codex"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "xfyun-maas",
@@ -595,7 +581,7 @@
       "iFLYTEK year-end promotion": "https://www.xfyun.cn/activities/promotion",
       "Official setup documentation": "https://maas.xfyun.cn/doc/"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "exosai",
@@ -635,7 +621,7 @@
       "Free model card": "https://www.tokenrouter.com/models/deepseek/deepseek-v4.1-flash-1017-free/",
       "Model catalog": "https://www.tokenrouter.com/models/"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "alibaba-cn",
@@ -669,7 +655,7 @@
       "New-user free allowance": "https://cloud.baidu.com/doc/qianfan/s/Imi2rpirg",
       "Current models": "https://cloud.baidu.com/doc/qianfan/s/rmh4stp0j"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "volcengine-ark",
@@ -715,7 +701,7 @@
       "Official signup": "https://platform.sensenova.ai/",
       "Setup documentation": "https://github.com/OpenSenseNova/SenseNova-Skills/blob/main/INSTALL_CN.md"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "beatapi",
@@ -734,7 +720,7 @@
       "Text API": "https://docs.beatapi.io/text-api",
       "Public catalog": "https://api.beatapi.io/v1/text/models"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "aihubmix",
@@ -752,7 +738,7 @@
       "Free plan and current catalog": "https://aihubmix.com/models/free",
       "Official documentation": "https://docs.aihubmix.com/"
     },
-    "verified_on": "2026-12-04"
+    "verified_on": "2026-12-09"
   },
   {
     "id": "sakura-ai-engine",
@@ -1401,5 +1387,156 @@
     },
     "verified_on": "2026-12-07",
     "expires_at": "2027-02-01T00:00:00Z"
+  },
+  {
+    "id": "freemodel",
+    "name": "FreeModel (India)",
+    "group": "recurring",
+    "offer": "Claim 1,000,000 tokens every 30 days for 5 models (GPT-6.2 Astra, Grok 4.7, Claude Haiku 5.5, GLM-5.3 Flash, DeepSeek V4.1 Flash 1017). One-time Telegram verification required, no credit card. Rate limits: 30 requests per minute, 400K tokens per minute.",
+    "models": [
+      "gpt-6.2-astra",
+      "claude-haiku-5.5",
+      "deepseek-v4.1-flash-1017"
+    ],
+    "base_url": "https://freemodel.in/v1",
+    "access": "OpenAI-compatible. Sign up, complete Telegram verification, and create an API key. Also supports Anthropic Messages and Gemini formats.",
+    "sources": {
+      "Free plan": "https://freemodel.in/docs/free-plan",
+      "Model catalog": "https://freemodel.in/v1/models",
+      "India and payments": "https://freemodel.in/ai-api-india"
+    },
+    "verified_on": "2026-12-09"
+  },
+  {
+    "id": "grexlabs",
+    "name": "GrexLabs (India)",
+    "group": "recurring",
+    "offer": "21 free models plus auto:free run with zero authentication, no signup, no key, no credit card, unlimited requests forever. Rate limits: 60 requests per minute, 100K tokens per minute, 5 concurrent.",
+    "models": [
+      "auto:free",
+      "deepseek/deepseek-v4:free",
+      "nvidia/nemotron-3-ultra-550b:free"
+    ],
+    "base_url": "https://www.grexlabs.in/api/v1",
+    "access": "OpenAI-compatible. No authentication required for free models. Also offers a keyless web search API.",
+    "sources": {
+      "Pricing": "https://www.grexlabs.in/pricing",
+      "Docs and rate limits": "https://www.grexlabs.in/docs",
+      "Model catalog": "https://www.grexlabs.in/api/v1/models"
+    },
+    "verified_on": "2026-12-09"
+  },
+  {
+    "id": "raon-api",
+    "name": "Raon API (South Korea)",
+    "group": "promotion",
+    "offer": "The model is free for a limited time with no published end date. Token usage counts toward rate limits and the 262,144-token context window. Rate-limit numbers are not published and are shown per-organization in the console.",
+    "models": [
+      "raon-1-mini"
+    ],
+    "base_url": "https://raon-api.krafton.ai/v1",
+    "access": "OpenAI Chat Completions, Responses, and Anthropic Messages APIs. Sign up for the Raon console, create an organization and workspace, then generate an API key. No credit card mentioned.",
+    "sources": {
+      "Usage and pricing": "https://raon.krafton.ai/en/docs/usage.md",
+      "Rate limits": "https://raon.krafton.ai/en/docs/rate-limits.md",
+      "Models": "https://raon.krafton.ai/en/docs/models.md",
+      "Product page": "https://raon-mini.krafton.ai/en"
+    },
+    "verified_on": "2026-12-09"
+  },
+  {
+    "id": "fikra-api",
+    "name": "Fikra API (Kenya)",
+    "group": "recurring",
+    "offer": "Every account can call qwen3.8-27b-free at no cost: 200 requests and 2 million tokens per day per account, with a 1M-token context window. A shared daily free pool across all free users resets at 00:00 UTC. No card is asked for until a paid model or plan is chosen.",
+    "models": [
+      "qwen3.8-27b-free"
+    ],
+    "base_url": "https://api.fikraapi.co.ke/v1",
+    "access": "OpenAI-compatible. Sign up with an email address and create an API key from the dashboard. The free model ID is not listed on the unauthenticated model endpoint.",
+    "sources": {
+      "Free AI API": "https://fikraapi.co.ke/free-deepseek-api",
+      "Price table": "https://fikraapi.co.ke/pricing.md",
+      "Documentation": "https://docs.fikraapi.co.ke/",
+      "Model catalog": "https://api.fikraapi.co.ke/v1/models"
+    },
+    "verified_on": "2026-12-09"
+  },
+  {
+    "id": "fanar",
+    "name": "Fanar API (Qatar)",
+    "group": "recurring",
+    "offer": "The provider states the service is completely free to use and publishes no paid tier. Default limits are 50 requests per minute for the main chat models, 200 requests per minute for Sadiq validation, and 20 requests per day for deep research. Keys with unlimited quota omit the rate-limit headers.",
+    "models": [
+      "Fanar-C-2-27B",
+      "Fanar-2.0-Tools",
+      "Fanar-Sadiq-2",
+      "Fanar-Guard-2"
+    ],
+    "base_url": "https://api.fanar.qa/v1",
+    "access": "OpenAI-compatible chat completions plus audio, image, translation, and moderation routes. Request API access through the provider form, then use the issued key. Which models a key can reach is returned by the List Models call.",
+    "sources": {
+      "FAQ": "https://fanar.qa/en/faq",
+      "Models and release history": "https://fanar.qa/en/models",
+      "OpenAPI and rate limits": "https://api.fanar.qa/openapi.json",
+      "API access request": "https://api.fanar.qa/request"
+    },
+    "verified_on": "2026-12-09"
+  },
+  {
+    "id": "berget-ai",
+    "name": "Berget AI (Sweden)",
+    "group": "evaluation",
+    "offer": "The Trial plan costs EUR 0 per month and includes a one-time EUR 5 signup bonus with standard rate limits, one user, and community support. Unused balance rolls over monthly, and usage above the included amount is charged on top.",
+    "models": [
+      "mistralai/Mistral-Small-3.2-24B-Instruct-2506",
+      "zai-org/GLM-5.3-Flash",
+      "google/gemma-4-31B-it"
+    ],
+    "base_url": "https://api.berget.ai/v1",
+    "access": "OpenAI-compatible. Create a console account and an API key. The public model endpoint is readable without authentication. Swedish data centres and EU-only data are included on every plan.",
+    "sources": {
+      "Pricing and Trial plan": "https://berget.ai/en/pricing",
+      "Serverless inference": "https://berget.ai/en/serverless-inference",
+      "Model catalog": "https://api.berget.ai/v1/models"
+    },
+    "verified_on": "2026-12-09"
+  },
+  {
+    "id": "ai21",
+    "name": "AI21 Labs (Israel)",
+    "group": "evaluation",
+    "offer": "New accounts receive a USD 10 credit good for three months on the AI21 platform, usable across the APIs, the SDK, and the playground. Once the trial usage is exceeded or expires, valid billing information is required to continue.",
+    "models": [
+      "jamba-large",
+      "jamba-mini"
+    ],
+    "base_url": "https://api.ai21.com/studio/v1",
+    "access": "OpenAI-compatible chat completions. Create an AI21 Studio account and an API key. Jamba Large and Jamba Mini each allow 10 requests per second and 200 per minute.",
+    "sources": {
+      "Usage cost and trial credit": "https://docs.ai21.com/docs/usage-cost",
+      "Rate limits": "https://docs.ai21.com/reference/api-rate-limits.md",
+      "Jamba API reference": "https://docs.ai21.com/reference/jamba-1-6-api-ref.md"
+    },
+    "verified_on": "2026-12-09"
+  },
+  {
+    "id": "stackit-model-serving",
+    "name": "STACKIT AI Model Serving (Germany)",
+    "group": "evaluation",
+    "offer": "The provider offers a free trial that ends automatically after 30 days. Shared models publish per-model limits, including 45 requests per minute for Qwen3.8 27B and 80 for GPT-OSS 20B, with a 20 MiB request body cap.",
+    "models": [
+      "Qwen/Qwen3.8-27B",
+      "openai/gpt-oss-120b",
+      "google/gemma-4-31B-it"
+    ],
+    "base_url": "https://api.openai-compat.model-serving.eu01.onstackit.cloud/v1",
+    "access": "OpenAI-compatible chat completions and completions. Registrations are checked manually, and qualifying applicants receive a personal token within 24 hours. The model endpoint requires authentication.",
+    "sources": {
+      "Product and trial access": "https://www.stackit.de/en/product/stackit-ai-model-serving/",
+      "Available shared models": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/basics/available-shared-models/",
+      "Getting started": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/getting-started/getting-started-with-shared-models/"
+    },
+    "verified_on": "2026-12-09"
   }
 ]

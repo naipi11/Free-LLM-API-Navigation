@@ -146,18 +146,9 @@
         "Regional restrictions": "地区限制"
       }
     },
-    "onomeo": {
-      "name": "Onomeo",
-      "offer": "免费模型限制为每个账户每天 10 次请求、每个网络每天 20 次请求。这些额度与网页活动奖励分开。",
-      "access": "OpenAI-compatible。注册获取 API key，并从模型页面复制 free model ID。",
-      "sources": {
-        "Help and allowances": "帮助和额度",
-        "Model catalog": "模型目录"
-      }
-    },
     "cheapllm": {
       "name": "CheapLLM",
-      "offer": "免费账户有每小时额度。当前集成页面列出输入 25,000 tokens、输出 5,000 tokens。条款保证最低提供输入 5,000 tokens、输出 1,000 tokens。",
+      "offer": "测试阶段于 2026 年 12 月 9 日结束。免费账户每小时可获得 25,000 输入和 5,000 输出 tokens。超出部分按量计费：输入 $0.06、缓存输入 $0.011、输出 $0.50 每百万 tokens。条款保证无需绑卡的最低额度为每小时至少 5,000 输入和 1,000 输出 tokens。",
       "access": "OpenAI-compatible。创建账户和 API key，然后查看额度和模型列表。",
       "sources": {
         "Homepage announcement": "首页公告",
@@ -790,6 +781,89 @@
         "Campaign eligibility and model deadlines": "活动资格与模型截止日期",
         "Public model catalog": "公开模型目录",
         "Eligibility terms": "资格条款"
+      }
+    },
+    "freemodel": {
+      "name": "FreeModel（印度）",
+      "offer": "每 30 天可领取 1,000,000 tokens，适用于 5 款模型（GPT-6.2 Astra、Grok 4.7、Claude Haiku 5.5、GLM-5.3 Flash、DeepSeek V4.1 Flash 1017）。需一次性 Telegram 验证，无需信用卡。速率限制：每分钟 30 次请求，每分钟 40 万 tokens。",
+      "access": "兼容 OpenAI。注册后完成 Telegram 验证并创建 API key。同时支持 Anthropic Messages 和 Gemini 格式。",
+      "sources": {
+        "Free plan": "免费套餐",
+        "Model catalog": "模型目录",
+        "India and payments": "印度与支付"
+      }
+    },
+    "grexlabs": {
+      "name": "GrexLabs（印度）",
+      "offer": "21 款免费模型加 auto:free 无需认证，无需注册、无需 key、无需信用卡，永久无限请求。速率限制：每分钟 60 次请求，每分钟 10 万 tokens，5 个并发。",
+      "access": "兼容 OpenAI。免费模型无需认证。还提供无需认证的网页搜索 API。",
+      "sources": {
+        "Pricing": "定价",
+        "Docs and rate limits": "文档与速率限制",
+        "Model catalog": "模型目录"
+      }
+    },
+    "raon-api": {
+      "name": "Raon API（韩国）",
+      "offer": "模型限时免费，未公布结束日期。Token 用量计入速率限制和 262,144 token 上下文窗口。速率限制数值未公开，在控制台中按组织显示。",
+      "access": "支持 OpenAI Chat Completions、Responses 和 Anthropic Messages API。注册 Raon 控制台，创建组织和工作区，然后生成 API key。未提及需要信用卡。",
+      "sources": {
+        "Usage and pricing": "用量与定价",
+        "Rate limits": "速率限制",
+        "Models": "模型",
+        "Product page": "产品页面"
+      }
+    },
+    "fikra-api": {
+      "name": "Fikra API（肯尼亚）",
+      "offer": "每个账户可免费调用 qwen3.8-27b-free：每账户每天 200 次请求和 200 万 tokens，上下文窗口 100 万 tokens。全体免费用户共享的每日免费池在 00:00 UTC 重置。在选择付费模型或套餐之前不会要求绑卡。",
+      "access": "兼容 OpenAI。使用邮箱注册并在控制面板创建 API key。免费模型 ID 不出现在无需认证的模型接口中。",
+      "sources": {
+        "Free AI API": "免费 AI API",
+        "Price table": "价格表",
+        "Documentation": "文档",
+        "Model catalog": "模型目录"
+      }
+    },
+    "fanar": {
+      "name": "Fanar API（卡塔尔）",
+      "offer": "官方表示该服务完全免费，且未公布任何付费档位。默认限制为主聊天模型每分钟 50 次请求、Sadiq 校验每分钟 200 次、深度研究每天 20 次。配额不限的 key 不会返回速率限制响应头。",
+      "access": "兼容 OpenAI 的 chat completions，并提供音频、图像、翻译和审核路由。通过官方表单申请 API 访问权限后使用发放的 key。key 可访问的模型由 List Models 接口返回。",
+      "sources": {
+        "FAQ": "常见问题",
+        "Models and release history": "模型与发布历史",
+        "OpenAPI and rate limits": "OpenAPI 与速率限制",
+        "API access request": "API 访问申请"
+      }
+    },
+    "berget-ai": {
+      "name": "Berget AI（瑞典）",
+      "offer": "Trial 套餐每月 EUR 0，包含一次性 EUR 5 注册额度、标准速率限制、1 个用户和社区支持。未用完的余额可结转至下月，超出包含额度的用量另行计费。",
+      "access": "兼容 OpenAI。创建控制台账户和 API key。公开模型接口无需认证即可读取。所有套餐均包含瑞典数据中心和欧盟境内数据。",
+      "sources": {
+        "Pricing and Trial plan": "定价与 Trial 套餐",
+        "Serverless inference": "无服务器推理",
+        "Model catalog": "模型目录"
+      }
+    },
+    "ai21": {
+      "name": "AI21 Labs（以色列）",
+      "offer": "新账户可获得 USD 10 额度，在 AI21 平台上有效期三个月，可用于 API、SDK 和 Playground。试用额度用尽或过期后，需提供有效的账单信息才能继续使用。",
+      "access": "兼容 OpenAI 的 chat completions。创建 AI21 Studio 账户和 API key。Jamba Large 和 Jamba Mini 均为每秒 10 次、每分钟 200 次请求。",
+      "sources": {
+        "Usage cost and trial credit": "用量计费与试用额度",
+        "Rate limits": "速率限制",
+        "Jamba API reference": "Jamba API 参考"
+      }
+    },
+    "stackit-model-serving": {
+      "name": "STACKIT AI Model Serving（德国）",
+      "offer": "官方提供免费试用，30 天后自动结束。共享模型公布各自的限制，例如 Qwen3.8 27B 每分钟 45 次请求、GPT-OSS 20B 每分钟 80 次，请求体上限为 20 MiB。",
+      "access": "兼容 OpenAI 的 chat completions 和 completions。注册需人工审核，符合条件者将在 24 小时内收到个人 token。模型接口需要认证。",
+      "sources": {
+        "Product and trial access": "产品与试用申请",
+        "Available shared models": "可用共享模型",
+        "Getting started": "快速开始"
       }
     }
   },
