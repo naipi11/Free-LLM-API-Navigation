@@ -7,7 +7,7 @@ The [provider directory](../README.md) covers quotas, access requirements, and t
 
 [Official catalog API](https://openrouter.ai/api/v1/models) · [Free routes](https://openrouter.ai/collections/free-models/)
 
-Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 13.
+Last successful sync on 2026-12-10 (UTC+08:00). Matching routes: 13.
 
 - <img src="../assets/model-icons/gemma.png" width="18" height="18" alt=""> `google/gemma-4-26b-a4b-it:free`
 - <img src="../assets/model-icons/gemma.png" width="18" height="18" alt=""> `google/gemma-4-31b-it:free`
@@ -27,7 +27,7 @@ Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 13.
 
 [Official catalog API](https://ai-gateway.kilo.ai/api/v1/models) · [Free routes](https://kilo.ai/docs/gateway/usage-and-billing)
 
-Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 11.
+Last successful sync on 2026-12-10 (UTC+08:00). Matching routes: 11.
 
 - <img src="../assets/model-icons/gemma.png" width="18" height="18" alt=""> `google/gemma-4-31b-it:free`
 - <img src="../assets/model-icons/kilo.png" width="18" height="18" alt=""> `kilo-auto/free`
@@ -45,7 +45,7 @@ Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 11.
 
 [Official catalog API](https://api.bazaarlink.ai/v1/models) · [Free routes](https://bazaarlink.ai/en/docs)
 
-Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 7.
+Last successful sync on 2026-12-10 (UTC+08:00). Matching routes: 7.
 
 - `auto:free`
 - <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `deepseek/deepseek-flash-free:free`
@@ -59,7 +59,7 @@ Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 7.
 
 [Official catalog API](https://ai-gateway.vercel.sh/v1/models) · [Zero-price promotions](https://vercel.com/ai-gateway/models?features=free)
 
-Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 7.
+Last successful sync on 2026-12-10 (UTC+08:00). Matching routes: 7.
 
 - `meta/muse-ember-1.1`
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3.5-lightning-free`
@@ -73,7 +73,7 @@ Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 7.
 
 [Official catalog API](https://router.requesty.ai/v1/models) · [Free routes](https://www.requesty.ai/models/free)
 
-Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 4.
+Last successful sync on 2026-12-10 (UTC+08:00). Matching routes: 4.
 
 - <img src="../assets/model-icons/gemma.png" width="18" height="18" alt=""> `google/gemma-4-31b-it`
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`
@@ -84,7 +84,7 @@ Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 4.
 
 [Official catalog API](https://api.xkiro.com/v1/models) · [Free-tier pricing](https://docs.xkiro.com/models/pricing/)
 
-Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 43.
+Last successful sync on 2026-12-10 (UTC+08:00). Matching routes: 42.
 
 - <img src="../assets/model-icons/cohere.png" width="18" height="18" alt=""> `cohere/aya-expanse-32b`
 - <img src="../assets/model-icons/cohere.png" width="18" height="18" alt=""> `cohere/aya-vision-32b`
@@ -127,14 +127,13 @@ Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 43.
 - <img src="../assets/model-icons/sensenova.png" width="18" height="18" alt=""> `sensenova/sensenova-6.8-flash-lite`
 - `stealth/glyph-cluster:free`
 - `stealth/iceman:free`
-- `stealth/tinsel-alpha:free`
 - `subquadratic/subq-savant-1.4:free`
 
 ## <img src="../assets/provider-icons/exosai.png" width="18" height="18" alt=""> ExosAI
 
 [Official catalog API](https://api.exosai.tech/v1/catalog) · [Free billing](https://docs.exosai.tech/credits-and-billing)
 
-Last successful sync on 2026-12-09 (UTC+08:00). Matching routes: 5.
+Last successful sync on 2026-12-10 (UTC+08:00). Matching routes: 5.
 
 - <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `deepseek-v4.1-flash:free`
 - `ergo-1.0`
