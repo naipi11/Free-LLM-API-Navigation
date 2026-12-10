@@ -114,24 +114,25 @@
     "id": "siliconflow",
     "name": "SiliconFlow (China)",
     "group": "recurring",
-    "offer": "The pricing table lists 11 chat models at zero input and output prices. `THUDM/GLM-Z1-9B-0414` carries no time limit, while `XingChenAGI/Xing4.1-Preview`, `tencent/Hunyuan-MT-7B`, and `deepseek-ai/DeepSeek-OCR` are marked as limited-time free. Other models, including `deepseek-ai/DeepSeek-V4.1-Flash`, are billed by usage.",
+    "offer": "The China price table lists 10 text or vision routes at zero input and output prices. `THUDM/GLM-Z1-9B-0414` has no listed time limit. `XingChenAGI/Xing4.1-Preview` is free through December 15, 2026, with a paid discount announced for December 16 to 20. `tencent/Hunyuan-MT-7B` and `deepseek-ai/DeepSeek-OCR` are also marked limited-time free.",
     "models": [
       "THUDM/GLM-Z1-9B-0414",
       "THUDM/GLM-4-9B-0414",
       "Qwen/Qwen3-8B",
       "Qwen/Qwen3.5-4B",
       "Qwen/Qwen2.5-7B-Instruct",
-      "zai-org/GLM-5.3-Flash",
       "XingChenAGI/Xing4.1-Preview",
-      "tencent/Hunyuan-MT-7B"
+      "tencent/Hunyuan-MT-7B",
+      "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B"
     ],
     "base_url": "https://api.siliconflow.cn/v1",
     "access": "OpenAI-compatible. Sign up and create an API key.",
     "sources": {
       "Model pricing": "https://www.siliconflow.cn/pricing",
-      "Quickstart": "https://docs.siliconflow.com/cn/userguide/quickstart"
+      "Quickstart": "https://docs.siliconflow.com/cn/userguide/quickstart",
+      "Xing4.1 campaign dates": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91"
     },
-    "verified_on": "2026-12-08"
+    "verified_on": "2026-12-10"
   },
   {
     "id": "sambanova",
@@ -269,18 +270,20 @@
     "id": "cheapllm",
     "name": "CheapLLM",
     "group": "recurring",
-    "offer": "The beta ended on December 9, 2026. Free accounts get 25,000 input and 5,000 output tokens per hour. Beyond that, usage is metered at $0.06 input, $0.011 cached input, and $0.50 output per million tokens. The terms guarantee a card-free floor of at least 5,000 input and 1,000 output tokens per hour.",
+    "offer": "Free accounts receive 25,000 input and 2,000 output tokens per hour for `deepseek-v4.1-flash-1017`. `qwen4-35b-a3b` is free with no hourly token limit. The current DeepSeek prices above the allowance are USD 0.06 input, USD 0.011 cached input, and USD 0.50 output per million tokens. The terms guarantee a card-free floor of 5,000 input and 1,000 output tokens per hour and require an added payment method before any charge.",
     "models": [
-      "deepseek-v4.1-flash-1017"
+      "deepseek-v4.1-flash-1017",
+      "qwen4-35b-a3b"
     ],
     "base_url": "https://cheapllm.shop/v1",
     "access": "OpenAI-compatible. Create an account and API key, then check the allowance and model list.",
     "sources": {
       "Homepage announcement": "https://cheapllm.shop/zh/",
       "Terms": "https://cheapllm.shop/zh/terms/",
-      "Setup and current allowance": "https://cheapllm.shop/integrations"
+      "Setup and current allowance": "https://cheapllm.shop/integrations",
+      "Public model list": "https://cheapllm.shop/v1/models"
     },
-    "verified_on": "2026-12-09"
+    "verified_on": "2026-12-10"
   },
   {
     "id": "zro",
@@ -527,13 +530,15 @@
       "qwen/qwen3-coder-plus:free"
     ],
     "base_url": "https://api.xkiro.com/v1",
-    "access": "OpenAI-compatible. Sign up and create an API key, then filter for models eligible for the Free tier.",
+    "access": "OpenAI-compatible. Sign up without a card and create an API key, then filter for models eligible for the Free tier. Telegram verification raises the daily allowance.",
     "sources": {
       "Plans": "https://docs.xkiro.com/guides/pricing/",
       "Usage limits": "https://docs.xkiro.com/api/rate-limits/",
-      "Model eligibility": "https://docs.xkiro.com/models/tiers/"
+      "Model eligibility": "https://docs.xkiro.com/models/tiers/",
+      "Free plan and verification": "https://xkiro.com/",
+      "Public model list": "https://api.xkiro.com/v1/models"
     },
-    "verified_on": "2026-12-09",
+    "verified_on": "2026-12-10",
     "use_live_examples": true
   },
   {
@@ -661,7 +666,7 @@
     "id": "volcengine-ark",
     "name": "Volcengine Ark",
     "group": "evaluation",
-    "offer": "New users receive a free inference allowance per model, shared across the primary account and its sub-accounts. The allowance offsets pay-as-you-go online inference only. It does not cover batch inference, plugins, knowledge bases, or context-cache storage fees. Base models and their fine-tuned variants share the same allowance. When the allowance is exhausted, calls fail until identity verification and per-model activation are completed. The exact per-model amounts are shown only in the console.",
+    "offer": "New users receive a free allowance for online inference, shared across the primary account and its sub-accounts. Console limits vary by model. Separately, accounts that have never activated model services can opt into Free Tokens Only Mode, which pauses eligible online inference at 500,000 tokens. The mode is off by default and cannot be re-enabled after disabling it. Batch inference, plugins, knowledge bases, and context-cache storage are outside the online inference allowance.",
     "models": [],
     "base_url": "https://ark.cn-beijing.volces.com/api/v3",
     "access": "OpenAI-compatible. Sign up for Volcengine, then follow the console instructions for configuring an API key and a model or endpoint ID.",
@@ -669,7 +674,7 @@
       "Free inference allowance": "https://docs.volcengine.com/docs/ark/free-inference-quota?lang=zh",
       "Free Tokens Only Mode": "https://docs.volcengine.com/docs/ark/free-tokens-only-mode?lang=zh"
     },
-    "verified_on": "2026-12-08"
+    "verified_on": "2026-12-10"
   },
   {
     "id": "kimi-cn",
@@ -760,10 +765,11 @@
     "id": "plamo",
     "name": "Preferred Networks PLaMo (Japan)",
     "group": "recurring",
-    "offer": "The Free plan currently allows 20 requests per minute on PLaMo 3.1 Prime. Additional limits start on February 1, 2027. PLaMo 3.0 Fin Beta is free for up to 50 requests per user per 24 hours. The Free plan uses inputs and outputs for training and prohibits personal information.",
+    "offer": "The Free plan currently allows 20 requests per minute on PLaMo 3.1 Prime. Additional limits start on February 1, 2027. PLaMo 3.0 Fin Beta allows 50 requests per user per 24 hours. The Free plan generally uses inputs and outputs for training and prohibits personal information. The separate `plamo-3.0-translate-trial` route has zero input and output prices on all plans through January 31, 2027, and its requests and outputs are excluded from training.",
     "models": [
       "plamo-3.1-prime",
-      "plamo-3.0-fin-beta"
+      "plamo-3.0-fin-beta",
+      "plamo-3.0-translate-trial"
     ],
     "base_url": "https://api.platform.preferredai.jp/v1",
     "access": "OpenAI-compatible. Sign up for the Free plan with an email address and create an API key. The terms require adult residents of Japan or Japanese companies and restrict use to Japan and other authorized regions.",
@@ -772,9 +778,11 @@
       "Pricing and data handling": "https://docs.plamo.preferredai.jp/en/pricing",
       "Free plan and signup": "https://plamo.preferredai.jp/api",
       "Regional and account terms": "https://plamo.preferredai.jp/info/terms",
-      "API quickstart": "https://docs.plamo.preferredai.jp/en/getting-started"
+      "API quickstart": "https://docs.plamo.preferredai.jp/en/getting-started",
+      "Translation trial pricing": "https://docs.plamo.preferredai.jp/ja/pricing",
+      "Translation trial announcement": "https://www.preferred.jp/ja/news/pr20261208"
     },
-    "verified_on": "2026-12-05"
+    "verified_on": "2026-12-10"
   },
   {
     "id": "sarvam",
@@ -815,12 +823,14 @@
     "id": "ovhcloud",
     "name": "OVHcloud AI Endpoints",
     "group": "recurring",
-    "offer": "The price list and public model API list zero input and output prices for Olala Mini. Other models may incur charges. Eligible first Public Cloud projects can also claim a one-month voucher. Amounts vary by storefront. The Singapore storefront lists S$300 and requires a payment method.",
+    "offer": "OVHcloud lists zero input and output prices for Olala Mini, Summarise, and Translate. The documented anonymous limit is two requests per minute per IP and model. With an API key the documented limit is 400 requests per minute per project and model. Eligible first Public Cloud projects can separately claim a one-month voucher. Storefront amounts vary and the Singapore storefront lists SGD 300 with a payment method required.",
     "models": [
-      "Olala-v1.0-mini-7A1B"
+      "Olala-v1.0-mini-7A1B",
+      "Olala-v1.0-summarise",
+      "Olala-v1.0-translate"
     ],
     "base_url": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1",
-    "access": "OpenAI-compatible. Create a Public Cloud project with a valid payment method and generate an AI Endpoints API key. Check the model price and project billing before calling. Claim any trial voucher when creating the first project.",
+    "access": "OpenAI-compatible. The Olala model documentation publishes anonymous access. A Public Cloud project and an AI Endpoints API key are needed for authenticated project limits. Check pricing before using other models.",
     "sources": {
       "Model and chat API": "https://www.ovhcloud.com/en/public-cloud/ai-endpoints/catalog/olala-v1-0-mini-7a1b/",
       "Public Cloud pricing": "https://www.ovhcloud.com/en/public-cloud/prices/?currency=USD",
@@ -828,7 +838,7 @@
       "API key setup": "https://docs.ovhcloud.com/en/guides/public-cloud/ai-machine-learning/ai-endpoints-getting-started",
       "Public model list": "https://oai.endpoints.kepler.ai.cloud.ovh.net/v1/models"
     },
-    "verified_on": "2026-12-06"
+    "verified_on": "2026-12-10"
   },
   {
     "id": "infomaniak",
@@ -1112,23 +1122,6 @@
     "verified_on": "2026-12-08"
   },
   {
-    "id": "felo",
-    "name": "Felo API Platform",
-    "group": "promotion",
-    "offer": "Selected models have zero input and output prices during a limited-time API trial. The provider does not publish an end date or a fixed quota for the example route.",
-    "models": [
-      "gemma-4-26b-a4b-it:free"
-    ],
-    "base_url": "https://openapi.felo.ai/api/v1",
-    "access": "Sign up and use an API key. The platform documents OpenAI-compatible Chat Completions. The model card recommends Messages for the example route. Free access requires no payment card or positive balance. A negative balance blocks requests.",
-    "sources": {
-      "Free access and eligibility": "https://openapi.felo.ai/en/free-llm-api",
-      "Example model and prices": "https://openapi.felo.ai/models/google/gemma-4-26b-a4b-it:free",
-      "API quickstart": "https://openapi.felo.ai/docs/getting-started"
-    },
-    "verified_on": "2026-12-07"
-  },
-  {
     "id": "axforge",
     "name": "AxForge (Sweden)",
     "group": "recurring",
@@ -1150,7 +1143,7 @@
     "id": "regolo",
     "name": "Regolo.ai (Italy)",
     "group": "evaluation",
-    "offer": "The 30-day trial includes up to 1 million tokens per day across Core models, with lower rate limits than paid plans. After the trial, inference requires purchasing credits.",
+    "offer": "New subscribers receive a one-time 30-day trial for Core models. The current trial terms give no precise token or request cap. After the trial, continued inference requires a paid subscription or usage credits.",
     "models": [
       "mistral-small-4-119b",
       "gpt-oss-120b",
@@ -1162,9 +1155,10 @@
       "Free trial and model classes": "https://regolo.ai/pricing/",
       "Billing and transition after trial": "https://regolo.ai/faq/",
       "Chat examples": "https://regolo.ai/",
-      "Core model catalog": "https://regolo.ai/pricing-update/"
+      "Core model catalog": "https://regolo.ai/pricing-update/",
+      "Trial eligibility terms": "https://regolo.ai/terms-and-conditions/"
     },
-    "verified_on": "2026-12-07"
+    "verified_on": "2026-12-10"
   },
   {
     "id": "sail-research",
@@ -1411,7 +1405,7 @@
     "id": "grexlabs",
     "name": "GrexLabs (India)",
     "group": "recurring",
-    "offer": "21 free models plus auto:free run with zero authentication, no signup, no key, no credit card, unlimited requests forever. Rate limits: 60 requests per minute, 100K tokens per minute, 5 concurrent.",
+    "offer": "The public catalog lists zero-priced model variants and an `auto:free` route. The site publishes no fixed daily request cap. The Free tier is limited to 60 requests per minute, 100,000 tokens per minute, and five concurrent requests, subject to availability and fair use.",
     "models": [
       "auto:free",
       "deepseek/deepseek-v4:free",
@@ -1424,7 +1418,7 @@
       "Docs and rate limits": "https://www.grexlabs.in/docs",
       "Model catalog": "https://www.grexlabs.in/api/v1/models"
     },
-    "verified_on": "2026-12-09"
+    "verified_on": "2026-12-10"
   },
   {
     "id": "raon-api",
@@ -1503,24 +1497,6 @@
     "verified_on": "2026-12-09"
   },
   {
-    "id": "ai21",
-    "name": "AI21 Labs (Israel)",
-    "group": "evaluation",
-    "offer": "New accounts receive a USD 10 credit good for three months on the AI21 platform, usable across the APIs, the SDK, and the playground. Once the trial usage is exceeded or expires, valid billing information is required to continue.",
-    "models": [
-      "jamba-large",
-      "jamba-mini"
-    ],
-    "base_url": "https://api.ai21.com/studio/v1",
-    "access": "OpenAI-compatible chat completions. Create an AI21 Studio account and an API key. Jamba Large and Jamba Mini each allow 10 requests per second and 200 per minute.",
-    "sources": {
-      "Usage cost and trial credit": "https://docs.ai21.com/docs/usage-cost",
-      "Rate limits": "https://docs.ai21.com/reference/api-rate-limits.md",
-      "Jamba API reference": "https://docs.ai21.com/reference/jamba-1-6-api-ref.md"
-    },
-    "verified_on": "2026-12-09"
-  },
-  {
     "id": "stackit-model-serving",
     "name": "STACKIT AI Model Serving (Germany)",
     "group": "evaluation",
@@ -1538,5 +1514,382 @@
       "Getting started": "https://docs.stackit.cloud/products/data-and-ai/ai-model-serving/getting-started/getting-started-with-shared-models/"
     },
     "verified_on": "2026-12-09"
+  },
+  {
+    "id": "qiniu-conatus",
+    "name": "Qiniu Cloud Conatus (China)",
+    "group": "promotion",
+    "offer": "Verified accounts get 100 million free tokens per day through December 31, 2026 at 23:59 Beijing time. A single credited recharge above CNY 100 raises the daily allowance to 1 billion tokens. The quota resets at midnight. Calls stop when the quota runs out or the campaign ends.",
+    "models": [
+      "qiniu/conatus-free"
+    ],
+    "base_url": "https://api.qnaigc.com/v1",
+    "access": "OpenAI-compatible. Sign in, complete real-name verification, and use a Qiniu AI API key. No top-up is required for the standard verified allowance.",
+    "sources": {
+      "Campaign and eligibility": "https://www.qiniu.com/ai/free-models/conatus-2026",
+      "Model and API example": "https://www.qiniu.com/ai/model/qiniu/conatus-free"
+    },
+    "verified_on": "2026-12-10",
+    "expires_at": "2027-01-01T00:00:00+08:00"
+  },
+  {
+    "id": "teleai-xing",
+    "name": "China Telecom TeleAI Xing (China)",
+    "group": "promotion",
+    "offer": "The campaign offers a one-time voucher for 1 billion Xing4.1-Preview tokens. Claims are open through December 15, 2026 at 23:59 as shown on the campaign page, subject to availability. Redeem the voucher within 10 days of receipt for a CNY 0 resource pack.",
+    "models": [
+      "Xing4.1-Preview"
+    ],
+    "base_url": "https://api-maas.teleai.com.cn/v1",
+    "access": "OpenAI-compatible. Sign in to claim once per primary account. Redeem in Activation Management in the desktop Xing MaaS console and create an API key with the model enabled.",
+    "sources": {
+      "China Telecom offer announcement": "https://www.chinatelecom.com.cn/ct/news/jtxw/169720.html",
+      "Coupon claim and terms": "https://console.teleai.com.cn/model-service-web/coupon",
+      "Official campaign page rules": "https://maas-cdn.teleai.com.cn/maas-service/static/js/coupon-DkWXl4H9.js",
+      "Chat request and model ID": "https://www.teleai.com.cn/doc/cQo5DXMRNoHECdaPasOv/hjQ3zhABy0YZFlT3o42b",
+      "OpenAI-compatible base URL": "https://www.teleai.com.cn/doc/efishKT14hYeEVR1FvYN/KoM0ZAIbiP6UkC0y1LHA"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "ilmu-claw",
+    "name": "YTL AI Labs ILMU Claw (Malaysia)",
+    "group": "evaluation",
+    "offer": "Claw Free grants a one-time token allocation that expires 30 days after redemption. The current number of included tokens is not published. The offer has limited places. The larger model uses three times as many allowance tokens as ILMU Nemo Nano.",
+    "models": [
+      "ilmu-nemo-nano",
+      "nemo-super"
+    ],
+    "base_url": "https://api.ilmu.ai/v1",
+    "access": "OpenAI-compatible. Register, verify your phone, and redeem Claw Free before purchasing any paid plan. Create a console API key. The offer page does not state a card requirement.",
+    "sources": {
+      "Claw Free rules and models": "https://console.ilmu.ai/pricing",
+      "API and model overview": "https://docs.ilmu.ai/docs/getting-started/overview"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "anoman",
+    "name": "Anoman (Indonesia)",
+    "group": "recurring",
+    "offer": "The Free plan publishes a best-effort allowance of up to 2 million tokens per day, 20 requests per minute, and 400,000 tokens per minute on eligible open models. The provider also advertises a separate one-time Rp 55,400 credit for new accounts, limited to one per person.",
+    "models": [
+      "l3-lunaris-8b",
+      "mistral-nemo",
+      "qwen-2.5-7b"
+    ],
+    "base_url": "https://api.anoman.io/v1",
+    "access": "OpenAI-compatible. Create an account and a gateway API key. The Free plan requires no credit card. Check the free model list for route availability.",
+    "sources": {
+      "Free plan and rates": "https://www.anoman.io/pricing",
+      "Permanent free model list": "https://www.anoman.io/free-models",
+      "Gateway and SDK setup": "https://www.anoman.io/platform/gateway"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "neosantara",
+    "name": "Neosantara (Indonesia)",
+    "group": "recurring",
+    "offer": "The Developer Free plan includes Rp 10,000 in monthly credits. Its published limits are 10 requests, 30,000 input tokens, and 8,000 output tokens per minute. The model catalog marks eligible examples Free or Included.",
+    "models": [
+      "glm-4.7-flash",
+      "minimax-m3-free",
+      "solar-mini-4.5-free"
+    ],
+    "base_url": "https://api.neosantara.xyz/v1",
+    "access": "OpenAI-compatible. Create an account and a dashboard API key. The Developer Free plan requires no credit card.",
+    "sources": {
+      "Pricing and card policy": "https://www.neosantara.xyz/en/pricing",
+      "Free rate limits": "https://docs.neosantara.xyz/en/about/rate-limits",
+      "Model catalog": "https://docs.neosantara.xyz/en/gateway/models",
+      "API quickstart": "https://docs.neosantara.xyz/en/quickstart"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "thaillm",
+    "name": "ThaiLLM (Thailand)",
+    "group": "recurring",
+    "offer": "The ThaiLLM terms describe free service and explicitly include the API. The public model catalog lists these four Thai language routes. The checked public terms do not give a numeric API allowance or an end date.",
+    "models": [
+      "OpenThaiGPT-ThaiLLM-8B-Instruct-v7.2",
+      "Typhoon-S-ThaiLLM-8B-Instruct",
+      "Pathumma-ThaiLLM-qwen3-8b-think-3.0.0",
+      "THaLLE-0.2-ThaiLLM-8B-fa"
+    ],
+    "base_url": "https://api.thaillm.or.th/v1",
+    "access": "Sign in to the ThaiLLM Playground using Google and accept the API terms. The terms forbid personal and sensitive data and allow submitted material to be used to provide, develop, and train models.",
+    "sources": {
+      "Free service and API terms": "https://playground.thaillm.or.th/terms/",
+      "Google sign-in": "https://playground.thaillm.or.th/login/",
+      "Public model catalog": "https://api.thaillm.or.th/v1/models"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "priyo-forge",
+    "name": "Priyo Forge (Bangladesh)",
+    "group": "recurring",
+    "offer": "The Starter Developer tier gives 100,000 tokens per day and 10 requests per minute. The Verified Builder tier advertises 500,000 tokens per day and higher rate limits after verification.",
+    "models": [
+      "priyo-llama"
+    ],
+    "base_url": "https://api.priyo.ai/v1",
+    "access": "OpenAI-compatible. Register and create a Forge API key. The provider advertises no credit card requirement and describes the service as built for Bangladesh.",
+    "sources": {
+      "Free tiers and eligibility": "https://forge.priyo.com/",
+      "Forge API and model example": "https://forge.priyo.com/docs"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "tokens-bd",
+    "name": "Tokens (Bangladesh)",
+    "group": "evaluation",
+    "offer": "New users receive USD 1 in signup credit for selected models, valid for 14 days. The public pricing page does not identify the exact trial-eligible model IDs.",
+    "models": [],
+    "base_url": "https://tokens.bd/v1",
+    "access": "OpenAI-compatible. Register and create an API key. Signup credit requires no payment card. Check model eligibility in the account before use.",
+    "sources": {
+      "Signup credit and eligibility": "https://tokens.bd/pricing",
+      "OpenAI-compatible API quickstart": "https://tokens.bd/docs/quickstart"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "apollo11-fusion",
+    "name": "APOLLO11 Fusion LLM (Japan)",
+    "group": "evaluation",
+    "offer": "Registration starts a seven-day trial with the equivalent of 3.3 million tokens at the APOLLO11 Fusion Coder rate. The official product page says the trial applies to all its models and incurs no charge for trial usage.",
+    "models": [
+      "apollo11-fusion-coder"
+    ],
+    "base_url": "https://api.apollo11.ai/v1",
+    "access": "OpenAI-compatible. Register with a credit card and create a console API key. Production usage is metered and billed to the card.",
+    "sources": {
+      "Trial, model pricing, and API setup": "https://apollo11.co.jp/fusion-llm/"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "coreai-uz",
+    "name": "CoreAI (Uzbekistan)",
+    "group": "promotion",
+    "offer": "The operator describes a shared free quota across chat and API during public testing. The API documents HTTP 429 when the account quota is reached. The operator does not publish a numeric allowance or a public-test end date.",
+    "models": [
+      "gemma4-31b-it",
+      "qwen3.8-27b"
+    ],
+    "base_url": "https://inference-api.coreai.uz/v1",
+    "access": "OpenAI-compatible. Create a Chat/API account and a bearer key in the API console. The service runs in Tashkent. The API documents retention of free-tier inputs, parameters, and responses for up to 30 days.",
+    "sources": {
+      "Shared free allowance": "https://coreai.uz/",
+      "Public testing and models": "https://coreai.uz/en/ai/",
+      "API, authentication, and data handling": "https://chat.coreai.uz/docs"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "ksyun-xingliu",
+    "name": "Kingsoft Cloud Xingliu Model Service (China)",
+    "group": "evaluation",
+    "offer": "Activation grants 1 million free tokens per text or vision-understanding model. Usage after the free quota is metered unless automatic disabling is enabled for that model. Delinquent accounts cannot use the API, including models with remaining free quota.",
+    "models": [
+      "deepseek-v3.1",
+      "deepseek-r1-0528"
+    ],
+    "base_url": "https://kspmas.ksyun.com/v1",
+    "access": "OpenAI-compatible. Activate the model service and create a Kingsoft Cloud API key. Review the selected model entitlement in the console and enable its free-quota stop if needed.",
+    "sources": {
+      "Activation quota and price schedule": "https://docs.ksyun.com/documents/45801",
+      "Per-model quota stop": "https://docs.ksyun.com/documents/45809",
+      "Model examples and API": "https://docs.ksyun.com/documents/45814"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "subq",
+    "name": "SubQ (United States)",
+    "group": "promotion",
+    "offer": "SubQ Savant 1.4 has free input, cached input, and output through December 13, 2026. The service does not state a cutoff timezone. Organization limits for this version are 250 requests per minute, 5.5 million tokens per minute, and 10 concurrent requests.",
+    "models": [
+      "subq-savant-1.4"
+    ],
+    "base_url": "https://api.subq.ai/v1",
+    "access": "OpenAI-compatible. Register and create an organization API key. The release notes say every organization can call Savant without requesting access. The promotion does not publish card or country eligibility requirements.",
+    "sources": {
+      "Free promotion": "https://subq.ai/contextmax",
+      "Model availability": "https://docs.subq.ai/markdown/using-the-api/release-notes.md",
+      "Models and pricing": "https://docs.subq.ai/markdown/using-the-api/models.md",
+      "Generate text": "https://docs.subq.ai/using-the-api/generate-text/",
+      "Rate limits": "https://docs.subq.ai/markdown/using-the-api/rate-limits.md"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "asari-ai",
+    "name": "Asari AI (United States)",
+    "group": "promotion",
+    "offer": "A limited-availability promotion provides USD 100 in inference credits through December 31, 2026. The official launch announcement says a card is unnecessary. Live availability and the cutoff timezone are unconfirmed.",
+    "models": [
+      "deepseek-v4.1-flash-1017"
+    ],
+    "base_url": "https://api.asari.ai/api/v1/serving",
+    "access": "OpenAI-compatible. Register for the platform and create an API key. Export-control and sanctions restrictions apply.",
+    "sources": {
+      "Official promotion": "https://asari.ai/",
+      "Promotion announcement": "https://x.com/AsariAILabs/status/2130399585168400478",
+      "API introduction": "https://docs.asari.ai/introduction",
+      "Models": "https://docs.asari.ai/models",
+      "Service terms": "https://docs.asari.ai/legal/terms.md"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "freeinference",
+    "name": "Harvard SEAS FreeInference (United States)",
+    "group": "recurring",
+    "offer": "The project offers three free chat models. The daily quota adjusts to usage and system load and renews at 00:00 UTC. Requests return HTTP 429 after the quota is spent. The project publishes no fixed token allowance or end date.",
+    "models": [
+      "glm-5.3-flash",
+      "deepseek-v4-flash",
+      "qwen3.6-35b"
+    ],
+    "base_url": "https://freeinference.org/v1",
+    "access": "OpenAI-compatible. Register and create an API key. No card is required. Users must be 18 or older and accept research participation and data collection, including prompts and responses. The project publishes no country list.",
+    "sources": {
+      "Research project": "https://freeinference.org/",
+      "Models and daily quota": "https://doc.freeinference.org/models",
+      "Quickstart": "https://doc.freeinference.org/quickstart",
+      "Participation terms": "https://freeinference.org/terms"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "inception-mercury",
+    "name": "Inception Labs Mercury (United States)",
+    "group": "evaluation",
+    "offer": "The official quickstart offers one shared grant of 100 million tokens per new account, with no payment details needed. The Mercury API is scheduled to shut down after December 28, 2026. The operator does not state the shutdown timezone. The signup page returned HTTP 429 during the review.",
+    "models": [
+      "mercury-3",
+      "mercury-2.5",
+      "mercury-2"
+    ],
+    "base_url": "https://api.inceptionlabs.ai/v1",
+    "access": "OpenAI-compatible. The quickstart directs users to create an Inception Platform account and an API key. Regional availability was not confirmed.",
+    "sources": {
+      "Signup grant and quickstart": "https://docs.inceptionlabs.ai/get-started.md",
+      "Free token FAQ": "https://docs.inceptionlabs.ai/resources/faq.md",
+      "Model IDs and pricing": "https://docs.inceptionlabs.ai/get-started/models.md",
+      "Shutdown notice": "https://docs.inceptionlabs.ai/support/wind-down.md"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "plugsky",
+    "name": "Plugsky (United States)",
+    "group": "recurring",
+    "offer": "The Free tier includes Plugsky Micro and Lite. The pricing page gives new accounts about 21 requests and 10,400 tokens per rolling five-hour window, with 100 requests and 50,000 tokens per day as reference figures. It lists one concurrent request, 30 requests per minute, and two keys. Official descriptions differ on when any higher allowance begins.",
+    "models": [
+      "plugsky-micro",
+      "plugsky-lite"
+    ],
+    "base_url": "https://api.plugsky.com/v1",
+    "access": "OpenAI-compatible. Verify an email address and generate a key. No card is required. The operator does not list country eligibility for this plan.",
+    "sources": {
+      "Pricing and free limits": "https://plugsky.com/pricing",
+      "Free API key setup": "https://plugsky.com/free-api-key",
+      "Terms of service": "https://plugsky.com/legal/terms"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "langa",
+    "name": "Langa (Nigeria)",
+    "group": "recurring",
+    "offer": "The Free plan includes 12,500 tokens per month, 10 requests per minute, and up to two keys. The N-ATLaS model supports Hausa, Igbo, Yoruba, and English.",
+    "models": [
+      "n-atlas"
+    ],
+    "base_url": "https://langa.julimer.com/v1",
+    "access": "OpenAI-compatible. Create an account and API key. The Free plan does not require a card. The provider does not publish a country list. The model license applies to deployment and commercial use.",
+    "sources": {
+      "Free plan": "https://langa.julimer.com/",
+      "Public plan API": "https://langa.julimer.com/account/plans",
+      "Developer guide and model license": "https://langa.julimer.com/developers",
+      "Signup": "https://langa.julimer.com/signup"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "addis-ai",
+    "name": "Addis AI (Ethiopia)",
+    "group": "evaluation",
+    "offer": "The operator advertises a signup credit displayed as USD 3.17, with billing denominated in Ethiopian birr and converted at a changing exchange rate. The credit requires no card. The operator does not publish a credit expiry or country eligibility list.",
+    "models": [],
+    "base_url": "https://api.addisassistant.com/api/v1",
+    "access": "Native REST API. Register and send the issued key as `x-api-key` to `POST /chat_generate`. The endpoint serves the first-party Addis-፩-አሌፍ model for languages including Amharic and Afaan Oromo, with no model selector.",
+    "sources": {
+      "Signup credit and pricing": "https://addisassistant.com/",
+      "API quickstart": "https://docs.addisassistant.com/docs/get-started/quickstart",
+      "Text generation and languages": "https://docs.addisassistant.com/docs/capabilities/text-generation"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "public-ai",
+    "name": "Public AI Gateway (United States)",
+    "group": "evaluation",
+    "offer": "Every new account receives USD 2 in starter credits usable for API inference. Payment setup is needed after the credit is spent. The public documentation lists 100 requests per minute per key and does not specify an expiry for the starter credit.",
+    "models": [
+      "swiss-ai/apertus-v1.5-8b"
+    ],
+    "base_url": "https://api.publicai.co/v1",
+    "access": "OpenAI-compatible. Register, generate an API key, and set a User-Agent header. The terms welcome users worldwide and require account holders to be 18 or older. The example model is the Swiss multilingual Apertus.",
+    "sources": {
+      "Starter credit and plans": "https://platform.publicai.co/plans",
+      "API documentation": "https://platform.publicai.co/docs",
+      "Apertus release": "https://publicai.co/stories/apertus-1-5",
+      "Service terms": "https://publicai.co/tc"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "gonka-broker",
+    "name": "Gonka Broker (United States)",
+    "group": "recurring",
+    "offer": "Offers at least 1 million tokens per calendar month across the current catalog. The allowance refreshes on the first day of each month and unused tokens expire. The free-only account rate is available through the authenticated `/test-auth` endpoint. A fixed public rate is unavailable.",
+    "models": [
+      "MiniMaxAI/MiniMax-M2.7",
+      "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "zai-org/GLM-5.3-Flash"
+    ],
+    "base_url": "https://proxy.gonkabroker.com/v1",
+    "access": "OpenAI-compatible. Register with email or Google, verify an eligible mobile number by SMS, then create an API key. No card or deposit is required for the monthly grant. The operator does not publish supported SMS countries.",
+    "sources": {
+      "Free plan and API base URL": "https://gonkabroker.com/free-llm-api/",
+      "Monthly grant and mobile verification": "https://docs.gonkabroker.com/guides/billing-and-deposits/",
+      "Model catalog": "https://proxy.gonkabroker.com/v1/models",
+      "Operator and service terms": "https://app.gonkabroker.com/terms-of-service"
+    },
+    "verified_on": "2026-12-10"
+  },
+  {
+    "id": "normistral",
+    "name": "NorMistral Research Inference (Norway)",
+    "group": "recurring",
+    "offer": "The University of Oslo describes its Norwegian language model research service as fully free of charge, accessible through API endpoints. The university and its model maintainers do not publish quota numbers or a service end date.",
+    "models": [
+      "NorMistral-11b-thinking:latest"
+    ],
+    "base_url": "https://chat.llm.sigma2.no:443/api",
+    "access": "Native Ollama API through Sigma2. Create an account and generate an API key in settings. The public instructions do not specify a card requirement or country eligibility.",
+    "sources": {
+      "University research project": "https://www.mn.uio.no/ifi/english/research/groups/ltg/llms-for-norwegian/",
+      "Maintainer API example": "https://huggingface.co/norallm/normistral-11b-thinking",
+      "Hosted inference service": "https://chat.llm.sigma2.no/"
+    },
+    "verified_on": "2026-12-10"
   }
 ]
