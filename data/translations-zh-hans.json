@@ -12,12 +12,13 @@
     "gemini": {
       "name": "Google Gemini API",
       "offer": "Free Tier 为所列模型提供免费的输入和输出 tokens。速率限制按项目而非按 API key 应用，并在 AI Studio 中显示，未按模型公布。Free Tier 不提供 Google Search 和 Google Maps grounding、Batch、Flex 及 Priority。Free Tier 内容会被用于改进 Google 产品。",
-      "access": "使用 OpenAI-compatible 端点或 native Google API。在受支持的地区使用 free-tier project key。",
+      "access": "在支持地区使用免费项目密钥，调用兼容 OpenAI 的端点或 Google 原生 API。部分免费项目或账户须用手机扫描二维码验证，无需提交手机号或安装应用。",
       "sources": {
         "Pricing": "定价",
         "Rate limits": "速率限制",
         "Supported regions": "支持的地区",
-        "OpenAI compatibility": "OpenAI 兼容性"
+        "OpenAI compatibility": "OpenAI 兼容性",
+        "Project and account verification": "项目与账户验证"
       }
     },
     "openrouter": {
@@ -188,7 +189,7 @@
     },
     "orcarouter": {
       "name": "OrcaRouter",
-      "offer": "符合条件的账户可使用免费自动路由器和轮换的免费模型。新用户应查看当前 GitHub 账户要求，以确认 free tier 资格。",
+      "offer": "符合资格的工作区可使用零价自动路由和轮换模型。工作区所有者可通过关联已有使用历史的 GitHub 账号免费取得资格。新建 GitHub 账号须等待，等待时长未公布。付费购买也可取得资格。",
       "access": "OpenAI-compatible。使用 OrcaRouter 账户中的 API key。",
       "sources": {
         "Free models and eligibility": "免费模型和资格",
@@ -408,7 +409,7 @@
     },
     "aihubmix": {
       "name": "AIHubMix",
-      "offer": "新账户可获得 10 次试用请求，在选定的免费模型间共享，无需支付卡。充值 $1 可解锁单独的每日额度。",
+      "offer": "新账户免绑卡可获 10 次试用请求，适用于免费目录中的所有模型，调用次数在模型之间共享且不会过期。充值 1 美元可另外解锁按模型计算的每日额度。",
       "access": "兼容 OpenAI。注册获取 API 密钥，并从免费目录中复制模型 ID。",
       "sources": {
         "Free plan and current catalog": "免费套餐与当前目录",
@@ -792,7 +793,7 @@
     },
     "grexlabs": {
       "name": "GrexLabs（印度）",
-      "offer": "公开目录列有零价模型和 `auto:free` 自动路由。官网未公布固定的每日请求上限。免费档受可用容量与公平使用规则约束，每分钟最多 60 次请求、10 万 token，最多 5 个并发。",
+      "offer": "公开目录列有零价模型和 `auto:free` 自动路由。匿名调用按 IP 限制，每 10 秒最多 20 次、每分钟 60 次、每 UTC 日 100 次。免费档另列每分钟 10 万 token、最多 5 个并发。",
       "access": "兼容 OpenAI。免费模型无需认证。还提供无需认证的网页搜索 API。",
       "sources": {
         "Pricing": "定价",
@@ -813,13 +814,14 @@
     },
     "fikra-api": {
       "name": "Fikra API（肯尼亚）",
-      "offer": "每个账户可免费调用 qwen3.8-27b-free：每账户每天 200 次请求和 200 万 tokens，上下文窗口 100 万 tokens。全体免费用户共享的每日免费池在 00:00 UTC 重置。在选择付费模型或套餐之前不会要求绑卡。",
+      "offer": "长期免费档已取代三天试用。每账户每天可免费调用 `qwen3.8-27b-free` 200 次、共 200 万 token，上下文窗口为 100 万 token。账户额度和共享免费池均在 UTC 零点重置。仅在选择付费模型或套餐时需要绑卡。",
       "access": "兼容 OpenAI。使用邮箱注册并在控制面板创建 API key。免费模型 ID 不出现在无需认证的模型接口中。",
       "sources": {
         "Free AI API": "免费 AI API",
         "Price table": "价格表",
         "Documentation": "文档",
-        "Model catalog": "模型目录"
+        "Model catalog": "模型目录",
+        "Free-tier change log": "免费档更新记录"
       }
     },
     "fanar": {
@@ -974,11 +976,11 @@
     },
     "asari-ai": {
       "name": "Asari AI（美国）",
-      "offer": "限量活动发放 100 美元的推理额度，活动持续至 2026 年 12 月 31 日。官方发布公告称无需绑卡。当前名额和截止时区未核实。",
+      "offer": "当前活动限量发放 20 美元推理额度，申领持续至 2026 年 12 月 31 日。除非活动另有规定，通用条款限制每人或机构领一次，额度发放后 30 天到期。官方未公布剩余名额、绑卡要求及申领截止时区。",
       "access": "兼容 OpenAI。注册平台账户并创建 API key。受出口管制与制裁条款约束。",
       "sources": {
         "Official promotion": "官方活动",
-        "Promotion announcement": "活动发布公告",
+        "Current pricing": "现行定价",
         "API introduction": "API 简介",
         "Models": "模型",
         "Service terms": "服务条款"
@@ -1067,6 +1069,156 @@
         "University research project": "大学研究项目",
         "Maintainer API example": "模型维护者的 API 示例",
         "Hosted inference service": "托管推理服务"
+      }
+    },
+    "agnes-ai": {
+      "name": "Agnes AI（国际站）",
+      "offer": "默认账户试用 `agnes-3.0-flash` 时，输入、缓存输入和输出均为 0 美元。官方定价页未公布这款模型的优惠截止日。免费密钥有独立限速，具体以控制台为准。",
+      "access": "兼容 OpenAI。注册国际站并创建免费 API 密钥。服务商公告显示无需绑卡或排队。",
+      "sources": {
+        "Trial pricing": "试用定价",
+        "API quickstart": "API 快速入门",
+        "Free key limits": "免费密钥限制",
+        "Free access announcement": "免费开放公告",
+        "Eligibility terms": "资格条款"
+      }
+    },
+    "pekpik": {
+      "name": "PEKPIK LLM（澳大利亚）",
+      "offer": "验证邮箱后，个人密钥立即获得 1 美元额度。服务商公开数据列明每日可手动领取 0.50 美元，领取时重置余额，欢迎期结束后也可领。个人免费档每分钟最多 10 次请求。",
+      "access": "兼容 OpenAI。验证邮箱领取个人密钥，随后可在免费额度页面手动领取每日额度。此档无需绑卡。",
+      "sources": {
+        "Personal free credit": "个人免费额度",
+        "Current claim amount and free models": "当前领取金额与免费模型",
+        "API setup and operator": "API 接入与运营方",
+        "Terms": "服务条款"
+      }
+    },
+    "cometapi": {
+      "name": "CometAPI",
+      "offer": "首次注册账户自动获得一次性 0.10 美元测试额度。官方示例中的 Muse Wonder 对话接口按公开的 token 单价抵扣额度。继续用量需要充值，最后一次请求的费用可能超出剩余额度。",
+      "access": "兼容 OpenAI。注册并生成 API 密钥。官方快速入门注明开始试用无需绑卡。",
+      "sources": {
+        "Starter credit and model example": "注册试用额度与模型示例",
+        "API quickstart": "API 快速入门",
+        "Terms": "服务条款"
+      }
+    },
+    "munito-ai": {
+      "name": "Munito AI（法国）",
+      "offer": "免费层使用剩余算力。所列的 DeepSeek 和 GLM 模型各为每个组织每天提供 200 万词元。Gemma 4 12B 及其他不属于官方 200 万词元档的聊天模型，各提供每天 400 万词元。缓存读取全额计入，额度于每日 00:00 UTC 重置。单次免费请求的上下文含输出最多为 256,000 词元。",
+      "access": "兼容 OpenAI。注册并创建 API 密钥，完成邮箱和手机号验证及自动反滥用检查。零余额可使用免费层，绑卡用于可选的自动充值。文档列有全球、欧盟和美国端点。官方未公布活动结束日期。",
+      "sources": {
+        "Free-tier limits": "免费层限额",
+        "Inference pricing": "推理定价",
+        "Quickstart": "快速入门",
+        "Account verification": "账号验证",
+        "Regions": "服务地区",
+        "French launch announcement": "法国服务商发布公告",
+        "Public model catalog": "公开模型目录"
+      }
+    },
+    "llm-kiwi": {
+      "name": "LLM.kiwi（克罗地亚）",
+      "offer": "零欧元免费计划支持 3 个有效 API 密钥和 `auto` 自动路由。定价页和文档也宣传可直接使用克罗地亚语模型 `hrllm`，本次核查时公开模型目录未显示该 ID。基础限额视容量及模型可用性而定。官方未公布具体限额和到期日。",
+      "access": "兼容 OpenAI。通过 Google 或 GitHub 登录，在控制台创建 API 密钥。无需信用卡或充值。官网称服务覆盖全球，条款未列出适用国家名单。",
+      "sources": {
+        "Free plan": "免费计划",
+        "Models": "模型说明",
+        "API and limits": "API 和限额",
+        "Sign-in options": "登录方式",
+        "Terms": "服务条款",
+        "Provider profile": "服务商资料",
+        "Public model catalog": "公开模型目录"
+      }
+    },
+    "nlp-cloud": {
+      "name": "NLP Cloud（美国）",
+      "offer": "零美元免费计划允许 2 个并发请求，GPT-OSS 120B、LLaMA 3 和 ChatDolphin 的速率较低并动态调整。定价页未公布固定每日额度或免费计划终止日期。按量计费计划另有 15 美元额度。",
+      "access": "注册免费计划并使用 API 令牌，无需信用卡。原生聊天路由为 `/gpu/{model}/chatbot`。服务商未公布免费账户适用国家名单。",
+      "sources": {
+        "Free plan limits": "免费计划限额",
+        "Card-free access": "免绑卡说明",
+        "Chat API and model IDs": "聊天 API 与模型 ID",
+        "Provider headquarters": "服务商总部"
+      }
+    },
+    "mixlayer": {
+      "name": "Mixlayer",
+      "offer": "所列 Qwen 模型的按需输入和输出价格均为零。请求仍受按组织和模型计算的请求速率与词元吞吐量限制，平台可能随容量调整。官方未公布固定每日额度或结束日期。",
+      "access": "兼容 OpenAI。注册并创建 API 密钥。免费模型无需预存余额。文档将绑定支付方式列于充值流程，并提供美国推理路由。",
+      "sources": {
+        "Free model pricing": "免费模型定价",
+        "Credits and limits": "余额与限额",
+        "Quickstart": "快速入门",
+        "Regional routing": "区域路由"
+      }
+    },
+    "kado": {
+      "name": "Kado 托管免费推理（印度）",
+      "offer": "由赞助商资助的美国托管推理免费，无需信用卡，未公布结束日期。每位终端用户每分钟最多请求 60 次，并发上限为 5。UTC 当日累计达到 200 次请求或 40 万有效词元时切换至备用模型，达到 1,000 次请求或 200 万有效词元时暂停至 UTC 次日。工作区另有共享额度。",
+      "access": "兼容 OpenAI。注册并验证邮箱，创建工作区和托管免费 API 密钥，并为每位终端用户传入使用化名的 `safety_identifier`。开发沙盒每个工作区在一个 UTC 日内可接入 5 位终端用户。应用对公众上线前须通过审核，进入免费的 Build 层。服务由印度团队运营，使用美国的 Microsoft Azure 托管。",
+      "sources": {
+        "Models and per-user limits": "模型与单用户限额",
+        "Workspace tiers": "工作区等级",
+        "Quickstart": "快速入门",
+        "Terms and hosting": "服务条款与托管地区",
+        "Public model catalog": "公开模型目录"
+      }
+    },
+    "tryflama": {
+      "name": "AI by TryFlama",
+      "offer": "该 API 由捐助支持，文档所列模型路由免费。共享公平使用、速率和并发限额会随模型、上游供应商、服务负载和账户状态而变化。官方未公布具体额度或结束日期。",
+      "access": "兼容 OpenAI，文档也提供 Anthropic 和 Gemini 格式。使用受支持的邮箱域名注册，验证邮箱后生成 API 密钥。无需信用卡或充值。条款要求具备当地法律规定的缔约资格，并排除受禁止性制裁的司法辖区。",
+      "sources": {
+        "Service terms": "服务条款",
+        "Getting started": "快速入门",
+        "Featured models": "精选模型"
+      }
+    },
+    "meta-model-api": {
+      "name": "Meta Model API",
+      "offer": "Muse Ember 1.1 的模型推理免费至北京时间 2026 年 12 月 16 日 15:59。官方团队限额为每分钟 150 次请求、300 万 token。活动结束后恢复标准 token 费率，网页搜索功能单独计费。",
+      "access": "符合资格的成年人可注册，添加支付卡并创建 Model API 密钥。地区限制包含中国大陆、香港和澳门。支持 Responses API 和兼容 OpenAI 的客户端。",
+      "sources": {
+        "Promotion and cutoff": "活动与结束时间",
+        "Rates and model limits": "费率与模型限额",
+        "API overview": "API 概览",
+        "Account and payment requirements": "账号与支付要求",
+        "Billing setup": "账单设置",
+        "Geographic restrictions": "地区限制"
+      }
+    },
+    "vikasit": {
+      "name": "Vikasit AI（印度）",
+      "offer": "Vikasit Nova 每天提供 200 万免费 token，受每账户公平使用限制。官方未公布每日重置时间或活动截止日期。",
+      "access": "接口兼容 OpenAI。使用 GitHub 登录并创建 API 密钥。官方称 Nova 免费档无需绑卡，公开文档未列出注册地区名单。",
+      "sources": {
+        "Free quota and model ID": "免费额度与模型 ID",
+        "Hosted API example": "托管 API 示例",
+        "Pricing": "定价"
+      }
+    },
+    "inferbase": {
+      "name": "Inferbase（印度）",
+      "offer": "免费计划每个组织在一个 UTC 日内最多发起 50 次托管请求，每分钟最多 10 次。按上游价格折算的用量每天最多 0.50 美元，每个自然月最多 5,000 次成功的平台请求。免费托管模型的输出价格上限是每百万词元 2 美元。每次聊天请求最多输入 8,192 个词元、输出 1,024 个词元，推理词元计入输出。余额为零时，`auto` 从符合条件的模型中路由。 已充值账户默认启用额度外扣费。",
+      "access": "兼容 OpenAI。验证邮箱或通过 Google、GitHub 注册，然后创建项目 API 密钥。免费计划无需信用卡或充值。用户须年满 16 岁，若当地数字同意年龄更高，则以当地规定为准。运营方位于印度，官方未公布适用国家名单或免费计划结束日期。",
+      "sources": {
+        "Current billing and quotas": "现行计费与额度",
+        "Quickstart and eligibility": "快速入门与资格",
+        "API base URL": "API 基础地址",
+        "Public model catalog": "公开模型目录",
+        "Terms": "服务条款"
+      }
+    },
+    "agnes-ai-cn": {
+      "name": "Agnes AI（中国站）",
+      "offer": "中国站默认账户试用 `agnes-3.0-flash` 时，输入、缓存输入和输出均为 0 元。官方定价页未公布这款模型的优惠截止日。免费密钥有独立限速，具体以控制台为准。",
+      "access": "兼容 OpenAI。注册中国站并创建免费 API 密钥，用于中国站端点。公开接入文档列出的前置条件是账户和 API 密钥。 公开文档未说明是否要求绑卡或验证手机号。",
+      "sources": {
+        "China trial pricing": "中国站试用定价",
+        "China API quickstart": "中国站 API 快速入门",
+        "China free key limits": "中国站免费密钥限制"
       }
     }
   },

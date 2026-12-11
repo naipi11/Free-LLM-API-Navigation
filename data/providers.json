@@ -29,14 +29,15 @@
       "gemini-3.5-flash-lite"
     ],
     "base_url": "https://generativelanguage.googleapis.com/v1beta/openai/",
-    "access": "Use the OpenAI-compatible endpoint or the native Google API. Use a free-tier project key in a supported region.",
+    "access": "Use the OpenAI-compatible endpoint or the native Google API with a Free Tier project key in a supported region. Some free projects or accounts require scanning a QR code with a mobile device. Google does not request a phone number or app installation for that check.",
     "sources": {
       "Pricing": "https://aistudio.google.com/docs/pricing",
       "Rate limits": "https://aistudio.google.com/docs/rate-limits",
       "Supported regions": "https://ai.google.dev/gemini-api/docs/available-regions",
-      "OpenAI compatibility": "https://ai.google.dev/gemini-api/docs/openai"
+      "OpenAI compatibility": "https://ai.google.dev/gemini-api/docs/openai",
+      "Project and account verification": "https://aistudio.google.com/docs/verification"
     },
-    "verified_on": "2026-12-08"
+    "verified_on": "2026-12-11"
   },
   {
     "id": "openrouter",
@@ -336,7 +337,7 @@
     "id": "orcarouter",
     "name": "OrcaRouter",
     "group": "recurring",
-    "offer": "A free automatic router and rotating free models are available to eligible accounts. New users should check the current GitHub account requirements for the free tier.",
+    "offer": "A zero-priced automatic router and rotating models are available to established workspaces. The owner can qualify without payment by linking an established GitHub account. New GitHub accounts become eligible after an unpublished waiting period. A paid purchase is an alternative qualification path.",
     "models": [
       "orcarouter/free",
       "deepseek/deepseek-v4.1-flash-free"
@@ -348,7 +349,7 @@
       "Service homepage": "https://www.orcarouter.ai/",
       "Example model": "https://www.orcarouter.ai/models/deepseek-v4.1-flash-free"
     },
-    "verified_on": "2026-12-09"
+    "verified_on": "2026-12-11"
   },
   {
     "id": "typhoon",
@@ -731,11 +732,14 @@
     "id": "aihubmix",
     "name": "AIHubMix",
     "group": "evaluation",
-    "offer": "New accounts get 10 trial requests shared across select free models, with no payment card required. A $1 top-up unlocks a separate daily allowance.",
+    "offer": "New accounts get 10 non-expiring trial requests shared across the free catalog, with no payment card required. A USD 1 top-up unlocks separate daily limits that vary by model.",
     "models": [
       "agents-a1-free",
       "coding-glm-5.3-flash-free",
-      "coding-kimi-k3-free"
+      "coding-kimi-k3-free",
+      "coding-glm-5.4-free",
+      "ernie-5.5-flash-preview-free",
+      "particle-1-free"
     ],
     "base_url": "https://aihubmix.com/v1",
     "access": "OpenAI-compatible. Sign up for an API key and copy a model ID from the free catalog.",
@@ -743,7 +747,7 @@
       "Free plan and current catalog": "https://aihubmix.com/models/free",
       "Official documentation": "https://docs.aihubmix.com/"
     },
-    "verified_on": "2026-12-09"
+    "verified_on": "2026-12-11"
   },
   {
     "id": "sakura-ai-engine",
@@ -1405,7 +1409,7 @@
     "id": "grexlabs",
     "name": "GrexLabs (India)",
     "group": "recurring",
-    "offer": "The public catalog lists zero-priced model variants and an `auto:free` route. The site publishes no fixed daily request cap. The Free tier is limited to 60 requests per minute, 100,000 tokens per minute, and five concurrent requests, subject to availability and fair use.",
+    "offer": "The public catalog lists zero-priced model variants and an `auto:free` route. Anonymous traffic is limited per IP to 20 requests per 10 seconds, 60 per minute, and 100 per UTC day. The Free tier table lists 100,000 tokens per minute and five concurrent requests.",
     "models": [
       "auto:free",
       "deepseek/deepseek-v4:free",
@@ -1415,10 +1419,10 @@
     "access": "OpenAI-compatible. No authentication required for free models. Also offers a keyless web search API.",
     "sources": {
       "Pricing": "https://www.grexlabs.in/pricing",
-      "Docs and rate limits": "https://www.grexlabs.in/docs",
+      "Docs and rate limits": "https://www.grexlabs.in/docs#rate-limits",
       "Model catalog": "https://www.grexlabs.in/api/v1/models"
     },
-    "verified_on": "2026-12-10"
+    "verified_on": "2026-12-11"
   },
   {
     "id": "raon-api",
@@ -1442,7 +1446,7 @@
     "id": "fikra-api",
     "name": "Fikra API (Kenya)",
     "group": "recurring",
-    "offer": "Every account can call qwen3.8-27b-free at no cost: 200 requests and 2 million tokens per day per account, with a 1M-token context window. A shared daily free pool across all free users resets at 00:00 UTC. No card is asked for until a paid model or plan is chosen.",
+    "offer": "The ongoing tier replaces the former three-day trial. Each account can use `qwen3.8-27b-free` for 200 requests and 2 million tokens per day, with a 1-million-token context window. The account allowance and shared free pool reset at 00:00 UTC. A card is needed only for a paid model or plan.",
     "models": [
       "qwen3.8-27b-free"
     ],
@@ -1452,9 +1456,10 @@
       "Free AI API": "https://fikraapi.co.ke/free-deepseek-api",
       "Price table": "https://fikraapi.co.ke/pricing.md",
       "Documentation": "https://docs.fikraapi.co.ke/",
-      "Model catalog": "https://api.fikraapi.co.ke/v1/models"
+      "Model catalog": "https://api.fikraapi.co.ke/v1/models",
+      "Free-tier change log": "https://fikraapi.co.ke/changelog"
     },
-    "verified_on": "2026-12-09"
+    "verified_on": "2026-12-11"
   },
   {
     "id": "fanar",
@@ -1731,7 +1736,7 @@
     "id": "asari-ai",
     "name": "Asari AI (United States)",
     "group": "promotion",
-    "offer": "A limited-availability promotion provides USD 100 in inference credits through December 31, 2026. The official launch announcement says a card is unnecessary. Live availability and the cutoff timezone are unconfirmed.",
+    "offer": "The current promotion advertises USD 20 in inference credits with limited spots through December 31, 2026. Unless the promotion states otherwise, service terms limit promotional credits to one grant per person or organization, expiring 30 days after issue. The remaining spots, payment-card requirement, and claim cutoff time zone are unpublished.",
     "models": [
       "deepseek-v4.1-flash-1017"
     ],
@@ -1739,12 +1744,12 @@
     "access": "OpenAI-compatible. Register for the platform and create an API key. Export-control and sanctions restrictions apply.",
     "sources": {
       "Official promotion": "https://asari.ai/",
-      "Promotion announcement": "https://x.com/AsariAILabs/status/2130399585168400478",
+      "Current pricing": "https://asari.ai/pricing",
       "API introduction": "https://docs.asari.ai/introduction",
       "Models": "https://docs.asari.ai/models",
       "Service terms": "https://docs.asari.ai/legal/terms.md"
     },
-    "verified_on": "2026-12-10"
+    "verified_on": "2026-12-11"
   },
   {
     "id": "freeinference",
@@ -1891,5 +1896,255 @@
       "Hosted inference service": "https://chat.llm.sigma2.no/"
     },
     "verified_on": "2026-12-10"
+  },
+  {
+    "id": "agnes-ai",
+    "name": "Agnes AI (International)",
+    "group": "evaluation",
+    "offer": "The default-account trial price for agnes-3.0-flash is $0 for input, cached input, and output. The official pricing page gives no end date for this model's promotion. Free keys have their own rate limits, shown in the dashboard.",
+    "models": [
+      "agnes-3.0-flash"
+    ],
+    "base_url": "https://apihub.agnes-ai.com/v1",
+    "access": "OpenAI-compatible. Register on the international platform and create a free API key. The provider advertises access without a payment card or waitlist.",
+    "sources": {
+      "Trial pricing": "https://wiki.agnes-ai.com/en/docs/pricing",
+      "API quickstart": "https://wiki.agnes-ai.com/en/docs/quickstart",
+      "Free key limits": "https://wiki.agnes-ai.com/en/docs/faqs",
+      "Free access announcement": "https://www.linkedin.com/posts/agnesaisapiens_free-access-to-agnes-apis-and-models-is-now-activity-7464595895762706433-XBDz",
+      "Eligibility terms": "https://wiki.agnes-ai.com/en/docs/terms-of-service"
+    },
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "pekpik",
+    "name": "PEKPIK LLM (Australia)",
+    "group": "recurring",
+    "offer": "Email verification places $1 on the personal key. The provider's public offer data lists a $0.50 daily manual claim that resets the balance instead of accumulating, including after the welcome period. The personal free tier is limited to 10 requests per minute.",
+    "models": [
+      "deepseek-chat",
+      "gemini-2.5-flash"
+    ],
+    "base_url": "https://aiapiv2.pekpik.com/v1",
+    "access": "OpenAI-compatible. Verify your email to receive a personal key and use the free-credit page to claim the daily refill. No payment card is required for this tier.",
+    "sources": {
+      "Personal free credit": "https://aiapiv2.pekpik.com/free-credit",
+      "Current claim amount and free models": "https://aiapiv2.pekpik.com/growth/stats",
+      "API setup and operator": "https://aiapiv2.pekpik.com/about",
+      "Terms": "https://aiapiv2.pekpik.com/terms"
+    },
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "cometapi",
+    "name": "CometAPI",
+    "group": "evaluation",
+    "offer": "First-time accounts receive a one-time $0.10 test balance automatically. The documented Muse Wonder chat route draws on this balance at published per-token rates. Further use requires funding, and the final request can cost more than the remaining starter balance.",
+    "models": [
+      "muse-wonder"
+    ],
+    "base_url": "https://api.cometapi.com/v1",
+    "access": "OpenAI-compatible. Create an account and generate an API key. The official quickstart says a payment card is not required to begin.",
+    "sources": {
+      "Starter credit and model example": "https://www.cometapi.com/use-muse-wonder-for-free/",
+      "API quickstart": "https://www.cometapi.com/quickstart/",
+      "Terms": "https://www.cometapi.com/terms-of-service/"
+    },
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "munito-ai",
+    "name": "Munito AI (France)",
+    "group": "recurring",
+    "offer": "The capacity-dependent Free tier grants each organization 2 million tokens per day for each listed DeepSeek or GLM model and 4 million per day for Gemma 4 12B and each other chat model outside the published 2 million group. Cached reads count in full and the allowance resets at 00:00 UTC. Free requests can use up to 256,000 context tokens including output.",
+    "models": [
+      "deepseek-ai/deepseek-v4.1-flash-1017",
+      "zai-org/glm-5.3-flash",
+      "deepseek-ai/deepseek-v4-flash",
+      "google/gemma-4-12b"
+    ],
+    "base_url": "https://api.munito.ai/inference/v1",
+    "access": "OpenAI-compatible. Create an account and API key, verify your email and phone, and pass automated abuse checks. The Free tier works with a zero credit balance. Payment cards are used for optional automatic top-ups. Global, EU, and US API endpoints are documented. No offer end date is published.",
+    "sources": {
+      "Free-tier limits": "https://docs.munito.ai/rate-limits#free-tier-limits",
+      "Inference pricing": "https://docs.munito.ai/pricing",
+      "Quickstart": "https://docs.munito.ai/quickstart",
+      "Account verification": "https://docs.munito.ai/security",
+      "Regions": "https://docs.munito.ai/regions",
+      "French launch announcement": "https://munito.ai/blog/launching-inference",
+      "Public model catalog": "https://api.munito.ai/inference/v1/models"
+    },
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "llm-kiwi",
+    "name": "LLM.kiwi (Croatia)",
+    "group": "recurring",
+    "offer": "The €0 Free plan includes three active API keys and the `auto` router. Pricing and documentation also advertise direct access to the Croatian-language `hrllm` model, which the public catalog did not list during this review. Baseline limits depend on capacity and model availability. Numeric limits and an expiry date are not published.",
+    "models": [
+      "auto"
+    ],
+    "base_url": "https://api.llm.kiwi/v1",
+    "access": "OpenAI-compatible. Sign in with Google or GitHub and create a dashboard API key. No credit card or top-up is required. The frontend describes worldwide access, and the terms publish no country list.",
+    "sources": {
+      "Free plan": "https://llm.kiwi/pricing",
+      "Models": "https://docs.llm.kiwi/models",
+      "API and limits": "https://docs.llm.kiwi/limits",
+      "Sign-in options": "https://llm.kiwi/",
+      "Terms": "https://llm.kiwi/terms-of-service",
+      "Provider profile": "https://github.com/LLM-kiwi",
+      "Public model catalog": "https://api.llm.kiwi/v1/models"
+    },
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "nlp-cloud",
+    "name": "NLP Cloud (United States)",
+    "group": "recurring",
+    "offer": "The $0 Free plan allows two concurrent requests and lists variable, low throughput for GPT-OSS 120B, LLaMA 3, and ChatDolphin. The pricing page publishes no fixed daily quota or free-plan end date. The separate $15 pay-as-you-go credit follows a different billing plan.",
+    "models": [
+      "gpt-oss-120b",
+      "finetuned-llama-3-70b",
+      "chatdolphin"
+    ],
+    "base_url": "https://api.nlpcloud.io/v1",
+    "access": "Register for the Free plan and use an API token. No credit card is required. The native chat route is `/gpu/{model}/chatbot`. The provider publishes no country list for Free accounts.",
+    "sources": {
+      "Free plan limits": "https://nlpcloud.com/pricing.html",
+      "Card-free access": "https://nlpcloud.com/",
+      "Chat API and model IDs": "https://docs.nlpcloud.com/#chatbot-and-conversational-ai",
+      "Provider headquarters": "https://nlpcloud.com/about-us.html"
+    },
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "mixlayer",
+    "name": "Mixlayer",
+    "group": "recurring",
+    "offer": "The listed Qwen model has zero on-demand input and output prices. Requests still count toward per-organization, per-model request and token throughput limits, which may change with capacity. The public terms for this model give no fixed daily allowance or end date.",
+    "models": [
+      "qwen/qwen3.5-4b-free"
+    ],
+    "base_url": "https://mixlayer.ai/v1",
+    "access": "OpenAI-compatible. Sign up and create an API key. Free models do not require a prepaid balance. The documentation places saved payment methods under recharging and publishes US inference routing.",
+    "sources": {
+      "Free model pricing": "https://www.mixlayer.com/models/qwen/qwen3.5-4b-free",
+      "Credits and limits": "https://docs.mixlayer.com/credits-and-limits",
+      "Quickstart": "https://docs.mixlayer.com/quickstart",
+      "Regional routing": "https://docs.mixlayer.com/regions-and-routing"
+    },
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "kado",
+    "name": "Kado Managed Free (India)",
+    "group": "recurring",
+    "offer": "Sponsor-funded US-hosted inference is $0 with no card or published expiry. Per end user, the limits are 60 requests per minute and 5 concurrent requests. At 200 requests or 400,000 effective tokens in a UTC day, traffic moves to the overflow model. At 1,000 requests or 2 million effective tokens, it pauses until UTC midnight. The workspace has a separate shared allowance.",
+    "models": [
+      "kado",
+      "kado-overflow"
+    ],
+    "base_url": "https://api.kado.so/v1",
+    "access": "OpenAI-compatible. Sign up, verify email, create a workspace and a Managed Free key, and pass a pseudonymous `safety_identifier`. The development Sandbox permits five managed end users per workspace per UTC day. A public launch requires the free Build tier after app verification. This service is operated from India and hosted on Microsoft Azure in the United States.",
+    "sources": {
+      "Models and per-user limits": "https://kado.so/docs/products/llm",
+      "Workspace tiers": "https://kado.so/docs/usage-tiers",
+      "Quickstart": "https://kado.so/docs",
+      "Terms and hosting": "https://kado.so/legal/terms",
+      "Public model catalog": "https://api.kado.so/v1/models"
+    },
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "tryflama",
+    "name": "AI by TryFlama",
+    "group": "recurring",
+    "offer": "The donation-supported API provides free access to the documented model routes. Shared fair-use, rate, and concurrency limits may vary by model, upstream provider, service load, and account status. No numeric quota or end date is published.",
+    "models": [
+      "deepseek-v4.1-flash-1017",
+      "qwen3.8-27b"
+    ],
+    "base_url": "https://ai.tryflama.com/v1",
+    "access": "OpenAI-compatible with Anthropic and Gemini formats also documented. Register with a supported email domain, verify your email, and generate an API key. No credit card or top-up is required. The terms require local legal capacity and exclude jurisdictions subject to prohibitive sanctions.",
+    "sources": {
+      "Service terms": "https://ai.tryflama.com/tos",
+      "Getting started": "https://ai.tryflama.com/docs/getting-started",
+      "Featured models": "https://ai.tryflama.com/"
+    },
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "meta-model-api",
+    "name": "Meta Model API",
+    "group": "promotion",
+    "offer": "Meta offers Muse Ember 1.1 inference at no charge through December 15, 2026 at 11:59 p.m. PST. The published team limits are 150 requests per minute and 3 million tokens per minute. Standard token rates apply after the promotion. Web search grounding is separately priced.",
+    "models": [
+      "muse-ember-1.1"
+    ],
+    "base_url": "https://api.meta.ai/v1",
+    "access": "Register as an eligible adult, add a payment card, and create a Model API key. Meta restricts access by country and territory, including China, Hong Kong, and Macau. Supports the Responses API and OpenAI-compatible clients.",
+    "sources": {
+      "Promotion and cutoff": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
+      "Rates and model limits": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "API overview": "https://dev.meta.ai/docs/overview",
+      "Account and payment requirements": "https://dev.meta.ai/help/accounts-and-login/sign-up",
+      "Billing setup": "https://dev.meta.ai/help/billing/set-up-billing",
+      "Geographic restrictions": "https://dev.meta.ai/legal/geographic-use-policy"
+    },
+    "verified_on": "2026-12-11",
+    "expires_at": "2026-12-16T00:00:00-08:00"
+  },
+  {
+    "id": "vikasit",
+    "name": "Vikasit AI (India)",
+    "group": "recurring",
+    "offer": "Vikasit Nova includes 2 million free tokens per day, subject to per-account fair-use limits. The provider publishes neither the daily reset time nor an end date.",
+    "models": [
+      "vikasit-nova"
+    ],
+    "base_url": "https://api.vikasit.ai/v1",
+    "access": "OpenAI-compatible. Sign in with GitHub and create an API key. The provider says no card is required for Nova. The public docs do not give a signup country list.",
+    "sources": {
+      "Free quota and model ID": "https://vikasit.ai/inference",
+      "Hosted API example": "https://vikasit.ai/",
+      "Pricing": "https://vikasit.ai/pricing"
+    },
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "inferbase",
+    "name": "Inferbase (India)",
+    "group": "recurring",
+    "offer": "The Free plan gives each organization up to 50 managed requests per UTC day and 10 per minute, capped at USD 0.50 in daily provider-priced usage and 5,000 successful platform requests per calendar month. Free managed models are capped at USD 2 per million output tokens. Chat requests have up to 8,192 input and 1,024 output tokens, including reasoning. Auto picks from the qualifying models at zero balance. Funded accounts can be charged beyond free limits when the credit fallback is enabled, which is the default.",
+    "models": [
+      "auto"
+    ],
+    "base_url": "https://api.inferbase.ai/v1",
+    "access": "OpenAI-compatible. Verify your email or sign up with Google or GitHub, then create a project API key. The Free plan requires no card or top-up. Account holders must be at least 16 or meet the local age of digital consent, if higher. The terms identify an Indian operator and publish no country list or free-plan end date.",
+    "sources": {
+      "Current billing and quotas": "https://inferbase.ai/docs/organization-and-account/billing",
+      "Quickstart and eligibility": "https://inferbase.ai/docs/getting-started/quickstart",
+      "API base URL": "https://inferbase.ai/docs/api",
+      "Public model catalog": "https://api.inferbase.ai/v1/models",
+      "Terms": "https://inferbase.ai/terms"
+    },
+    "verified_on": "2026-12-11"
+  },
+  {
+    "id": "agnes-ai-cn",
+    "name": "Agnes AI (China)",
+    "group": "evaluation",
+    "offer": "The China platform lists a default-account trial price of CNY 0 for input, cached input, and output on agnes-3.0-flash. The pricing page gives no end date for this model's promotion. Free keys have their own rate limits, shown in the dashboard.",
+    "models": [
+      "agnes-3.0-flash"
+    ],
+    "base_url": "https://api.agnes-ai.cn/v1",
+    "access": "OpenAI-compatible. Create a China platform account and a free API key for the China endpoint. The public setup guide lists an account and API key as prerequisites. The public guide does not specify a payment-card or phone requirement.",
+    "sources": {
+      "China trial pricing": "https://wiki.agnes-ai.cn/zh-Hans/docs/pricing",
+      "China API quickstart": "https://wiki.agnes-ai.cn/zh-Hans/docs/quickstart",
+      "China free key limits": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs"
+    },
+    "verified_on": "2026-12-11"
   }
 ]

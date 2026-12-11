@@ -12,16 +12,6 @@
       "capabilities": {"file": true, "image": false, "audio": false}
     },
     {
-      "id": "particle-ai/particle-1:free",
-      "reviewed_on": "2026-12-07",
-      "evidence": ["https://api.kilo.ai/api/gateway/models", "https://kilo.ai/docs/gateway/authentication", "https://kilo.ai/terms"],
-      "public_use": true,
-      "zero_cost": true,
-      "no_paid_fallback": true,
-      "max_tokens": 1024,
-      "capabilities": {"file": true, "image": true, "audio": false}
-    },
-    {
       "id": "recursive/flint-v1.1:free",
       "reviewed_on": "2026-12-07",
       "evidence": ["https://api.kilo.ai/api/gateway/models", "https://kilo.ai/docs/gateway/authentication", "https://kilo.ai/terms"],
