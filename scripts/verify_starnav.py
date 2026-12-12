@@ -232,7 +232,7 @@ def check_chat(actual, commit, candidates, approvals, *, require_policy=False):
                     and model["reason"].strip() and not any(flags.values()), "Invalid unavailable chat status or reason")
             unavailable.add(public_id)
     require(available | unavailable == candidates, "The public chat list does not cover the recurring directory candidates")
-    require(available, "No approved chat route is available")
+    require(available or (approval_version == 1 and approvals == {}), "No approved chat route is available")
     legacy_extra = 0
     if approvals is not None:
         expected = {f"kilo:{model}" for model in approvals}.intersection(candidates)

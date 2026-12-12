@@ -87,6 +87,17 @@ class IntegrationCheckTests(unittest.TestCase):
         with self.assertRaisesRegex(CheckError, "expected approval schema"):
             check_chat(chat, COMMIT, self.candidates, self.approvals)
 
+    def test_empty_published_approvals_require_all_routes_to_be_unavailable(self):
+        approvals = approval_routes({"version": 1, "routes": []}, NOW)
+        chat = {"commit": COMMIT, "approvalVersion": 1,
+                "models": [model_entry(APPROVED, enabled=False), model_entry(ADDITIONAL, enabled=False)]}
+        self.assertEqual(check_chat(chat, COMMIT, self.candidates, approvals, require_policy=True), (0, 2, 1, 0))
+        with self.assertRaisesRegex(CheckError, "No approved chat route is available"):
+            check_chat(chat, COMMIT, self.candidates, self.approvals, require_policy=True)
+        chat["models"][0] = model_entry(APPROVED, enabled=True)
+        with self.assertRaisesRegex(CheckError, "unapproved"):
+            check_chat(chat, COMMIT, self.candidates, approvals, require_policy=True)
+
     def test_manifest_rejects_unofficial_evidence_and_tool_only_routes(self):
         self.manifest["routes"][0]["evidence"] = ["https://kilo.ai.example.org/models/example"]
         with self.assertRaisesRegex(CheckError, "official Kilo HTTPS"):

@@ -771,16 +771,6 @@
         "Eligibility terms": "资格条款"
       }
     },
-    "openference": {
-      "name": "Openference",
-      "offer": "选定活动路由在各自结束日期前的 token 价格为 zero。DeepSeek 示例可用至 January 31, 2027 UTC。Free calls 有各自的并发、每日和每分钟限制。",
-      "access": "OpenAI-compatible。注册并创建 API key。该活动要求已有 plan 或至少 USD 1 in credits。发送带 `stream: true` 的 Chat Completions。符合条件的 Free calls 不消耗 plan allowance 或 wallet credits。适用年龄和制裁限制。",
-      "sources": {
-        "Campaign eligibility and model deadlines": "活动资格与模型截止日期",
-        "Public model catalog": "公开模型目录",
-        "Eligibility terms": "资格条款"
-      }
-    },
     "freemodel": {
       "name": "FreeModel（印度）",
       "offer": "每 30 天可领取 1,000,000 tokens，适用于 5 款模型（GPT-6.2 Astra、Grok 4.7、Claude Haiku 5.5、GLM-5.3 Flash、DeepSeek V4.1 Flash 1017）。需一次性 Telegram 验证，无需信用卡。速率限制：每分钟 30 次请求，每分钟 40 万 tokens。",
@@ -972,18 +962,6 @@
         "Models and pricing": "模型与定价",
         "Generate text": "文本生成",
         "Rate limits": "速率限制"
-      }
-    },
-    "asari-ai": {
-      "name": "Asari AI（美国）",
-      "offer": "当前活动限量发放 20 美元推理额度，申领持续至 2026 年 12 月 31 日。除非活动另有规定，通用条款限制每人或机构领一次，额度发放后 30 天到期。官方未公布剩余名额、绑卡要求及申领截止时区。",
-      "access": "兼容 OpenAI。注册平台账户并创建 API key。受出口管制与制裁条款约束。",
-      "sources": {
-        "Official promotion": "官方活动",
-        "Current pricing": "现行定价",
-        "API introduction": "API 简介",
-        "Models": "模型",
-        "Service terms": "服务条款"
       }
     },
     "freeinference": {
@@ -1181,8 +1159,8 @@
       "offer": "Muse Ember 1.1 的模型推理免费至北京时间 2026 年 12 月 16 日 15:59。官方团队限额为每分钟 150 次请求、300 万 token。活动结束后恢复标准 token 费率，网页搜索功能单独计费。",
       "access": "符合资格的成年人可注册，添加支付卡并创建 Model API 密钥。地区限制包含中国大陆、香港和澳门。支持 Responses API 和兼容 OpenAI 的客户端。",
       "sources": {
-        "Promotion and cutoff": "活动与结束时间",
-        "Rates and model limits": "费率与模型限额",
+        "Promotion and limits": "活动时间与限额",
+        "Model announcement": "模型公告",
         "API overview": "API 概览",
         "Account and payment requirements": "账号与支付要求",
         "Billing setup": "账单设置",
@@ -1219,6 +1197,161 @@
         "China trial pricing": "中国站试用定价",
         "China API quickstart": "中国站 API 快速入门",
         "China free key limits": "中国站免费密钥限制"
+      }
+    },
+    "jk-ai-hub": {
+      "name": "JK AI Hub（中国香港）",
+      "offer": "官方模型目录为每个账户的两款示例模型分别提供每天 20 次免费调用，每款模型每分钟最多 1 次。`jk-glm-4.7-flash` 的免费额度于北京时间 2026 年 12 月 21 日 01:07:18 截止，`jk-deepseek-v4-flash` 于同日 01:11:14 截止。额度用完后，无余额的请求会被拒绝，有余额的请求按目录标价扣费。",
+      "access": "兼容 OpenAI。注册即可获取 API 密钥，无需绑定信用卡。平台另有注册赠金，金额和有效期未公开。",
+      "sources": {
+        "Public model catalog and free limits": "公开模型目录与免费限额",
+        "Card-free signup and API setup": "免卡注册与 API 接入",
+        "API documentation": "API 文档"
+      }
+    },
+    "siliconflow-intl": {
+      "name": "硅基流动（国际站）",
+      "offer": "国际站定价常见问题列有 1 美元入门赠金。国际站模型卡另将 `XingChenAGI/Xing4.1-Preview` 的输入、缓存输入和输出均标为零价。国际站公开页面未公布该模型的零价截止日期或入门赠金的有效期。",
+      "access": "兼容 OpenAI。注册国际站账户并创建 API 密钥。国际站服务不向位于中国大陆的用户提供。各模型的限额可在控制台查看。",
+      "sources": {
+        "Pricing and starter credit": "定价与入门赠金",
+        "Zero-priced model card": "零价模型卡",
+        "API quickstart": "API 快速入门",
+        "Regional terms": "地区条款"
+      }
+    },
+    "byteplus-modelark": {
+      "name": "BytePlus ModelArk（国际站）",
+      "offer": "符合条件的新账户可领取一次在线推理试用。产品试用表列出的示例模型额度各为 50 万 tokens，实际发放量及有效期以账户显示为准。新账户可在首次激活模型服务前开启仅用免费额度模式，额度用完后对应模型暂停，关闭该模式后无法再次开启。",
+      "access": "使用新加坡区兼容 OpenAI 的 API。注册并认证 BytePlus 账户，按平台要求提交企业资料。账户设置指南包括绑定银行卡或 PayPal。请使用对应地区的 ModelArk API 密钥。",
+      "sources": {
+        "Trial amounts by model": "各模型试用额度",
+        "Inference trial": "免费推理试用",
+        "Free Tokens Only mode": "仅用免费额度模式",
+        "Eligibility and expiry": "资格及有效期",
+        "Account verification and billing": "账户验证及付款设置",
+        "Model catalog": "模型目录",
+        "Regional API and authentication": "区域 API 与鉴权"
+      }
+    },
+    "upstage-startups": {
+      "name": "Upstage Solar API 创业公司试点（韩国）",
+      "offer": "获批的创业公司可在获批后 90 天内使用 1,000 美元 Solar API 赠金，适用于 Solar Pro 4 和 Solar Mini 4.5。首期名额有限，申请滚动审核。额度用尽或到期后按标准费率计费。",
+      "access": "兼容 OpenAI。申请公司须在过去七年内注册成立，有计划在 Solar 上开发的产品及负责开发的人员。获批后使用 Upstage 控制台 API 密钥。",
+      "sources": {
+        "Startup pilot, credit and eligibility": "创业试点、额度与资格",
+        "Chat API and model IDs": "聊天 API 与模型 ID",
+        "Standard pricing": "标准定价"
+      }
+    },
+    "sber-gigachat": {
+      "name": "Sber GigaChat API（俄罗斯）",
+      "offer": "个人免费模式提供四组共 3.65 亿文本生成 tokens，有效期 12 个月。Lite 为 2.5 亿，Pro 为 4,000 万，Max 为 2,500 万，Ultra 为 5,000 万。文本生成仅支持一个并发流，生成内容仅限个人非商业用途。",
+      "access": "个人用户协议仅适用于年满 18 周岁且具有完全民事行为能力的俄罗斯居民。创建个人 GigaChat API 项目，用项目凭据获取 `GIGACHAT_API_PERS` 权限范围的 OAuth 访问令牌。快速入门要求安装俄罗斯数字发展部证书。",
+      "sources": {
+        "Individual Freemium quotas": "个人免费模式额度",
+        "Individual agreement and residency": "个人用户协议及居住地要求",
+        "Personal-use terms": "个人使用条款",
+        "Individual quickstart": "个人用户快速入门",
+        "API authentication": "API 鉴权",
+        "SDK base URL": "SDK 接口地址"
+      }
+    },
+    "synap402": {
+      "name": "Synap402（美国）",
+      "offer": "`qwen3-coder-30b` 免费路由在前七天每天可用 10 万个 tokens（输入和输出合计）、50 次请求。之后每天为 5 万个 tokens、10 次请求。额度于 UTC 00:00 重置。每个密钥每分钟最多 10 次请求，每次请求最多输出 4,096 个 tokens。另有网络地址和平台共享容量上限。",
+      "access": "兼容 OpenAI。使用 Google 账户或邮箱登录后创建 API 密钥，无需绑卡或充值。免费路由由分配给该模型的 GPU 提供，实际可用性取决于容量。公开优惠页未列出适用国家。",
+      "sources": {
+        "Free API tier": "免费 API 档",
+        "Live free-tier limits": "实时免费限制",
+        "API documentation": "API 文档",
+        "Public model catalog": "公开模型目录",
+        "Operator location": "运营方所在地"
+      }
+    },
+    "unorouter": {
+      "name": "UnoRouter",
+      "offer": "免费路由的输入和输出单价为零，使用限制随模型和上游容量而变化。公开目录中有 146 项标为免费，包含暂不可用的条目。列出的三个文本路由在核查时均在线，且目录显示零价。",
+      "access": "兼容 OpenAI。用邮箱、GitHub 或 Discord 注册后创建 API 密钥。运营方提供无需绑卡或充值的免费路由。对部分上游服务商须一次性确认同意数据传输。免费方案页面未公布国家资格名单。",
+      "sources": {
+        "Free account and API key": "免费账户与 API 密钥",
+        "Free limits and upstream routing": "免费额度与上游路由",
+        "Provider consent": "上游服务商数据传输授权",
+        "Catalog field documentation": "目录字段说明",
+        "Public pricing catalog": "公开定价目录"
+      }
+    },
+    "maritaca": {
+      "name": "Maritaca AI Sabiá API（巴西）",
+      "offer": "运营方 API 仓库说明，新用户可通过登记信用卡或首笔充值获得 20 巴西雷亚尔的试用 API 额度。登记信用卡和首充是两种不同方式，首充最低 5 巴西雷亚尔。API 按输入与输出 tokens 从额度中扣费。官方赠额说明未标注有效期。",
+      "access": "兼容 OpenAI。创建 Maritaca 账户后，登记信用卡领取额度并创建 API 密钥。Sabiá 系列针对巴西葡萄牙语优化，`S5-br-sp` 的推理仅在巴西境内托管。赠额适用的国家和银行卡范围尚未核实。",
+      "sources": {
+        "Developer repository and signup grant": "开发者仓库与注册赠额",
+        "S5 API quickstart": "S5 API 快速入门",
+        "Models and localization": "模型与本地语言支持",
+        "API pricing": "API 定价",
+        "Free-credit rate tier": "免费额度速率档位"
+      }
+    },
+    "api-airforce": {
+      "name": "Api.Airforce",
+      "offer": "0 美元免费方案每分钟可请求 1 次，每天可请求 1,000 次，仅可用免费档模型。公开模型 API 明确标注所列模型可用于免费方案。目录也列出了付费用量的 token 单价。文档提到每日 token 上限，未公布具体数值。",
+      "access": "兼容 OpenAI。创建免费账户并使用该账户的 API 密钥。付费模型需付费订阅或正余额。运营方在免费方案文档中未列出适用国家。",
+      "sources": {
+        "Free plan and billing": "免费方案与计费",
+        "Quickstart": "快速入门",
+        "Terms and account requirements": "条款与账户要求",
+        "Token cap": "Token 上限",
+        "Public model access tier": "公开模型访问档位"
+      }
+    },
+    "sunrise-maas": {
+      "name": "Sunrise AI 模型服务（瑞士）",
+      "offer": "免费评估方案提供一个 API 密钥，模型目录共享 100 万个 tokens，有效期 30 天。每份评估订阅每分钟最多 50 次请求、10 万个 tokens。无需绑卡或承诺按月续订。",
+      "access": "兼容 OpenAI。创建 Sunrise 门户账户，完成双重验证并设置企业资料。Sunrise 核验企业身份，审核期间可订购免费方案。模型托管在瑞士，架构文档列出了从瑞士境外访问时的限制。",
+      "sources": {
+        "Evaluation plan and duration": "评估方案和期限",
+        "Active model IDs and pricing": "在用模型 ID 与定价",
+        "Rate limits": "速率限制",
+        "OpenAI-compatible API": "兼容 OpenAI 的 API",
+        "Account and two-factor setup": "开设账户与双重验证",
+        "Company setup and verification": "创建企业资料与身份核验",
+        "Data residency and access restrictions": "数据驻留与访问限制"
+      }
+    },
+    "graphn": {
+      "name": "GraphN 推理 API",
+      "offer": "新账户获赠 1 美元推理额度，托管模型的输入和输出 token 费用从中扣除。快速入门和定价页面未公布注册额度的有效期限或是否续发。",
+      "access": "兼容 OpenAI。注册后选择或创建工作区，再生成该工作区的 API 密钥。初始赠额无需绑卡。运营方另有绑卡后增加额度的优惠。国家资格尚未核实。",
+      "sources": {
+        "Signup credit and API quickstart": "注册赠额与 API 快速入门",
+        "Hosted model pricing": "托管模型定价",
+        "DeepSeek model ID and card option": "DeepSeek 模型 ID 与绑卡选项",
+        "GLM model ID": "GLM 模型 ID"
+      }
+    },
+    "routeway": {
+      "name": "Routeway",
+      "offer": "入门档每天可调用零价模型 200 次，UTC 零点重置，仅支持 1 个并发。两份官方文档公布的每分钟限额分别为 5 次与 20 次。免费档用于开发与测试，可用性取决于容量。",
+      "access": "接口兼容 OpenAI。符合资格的成年人可注册并创建 API 密钥。条款要求登记有效的付款方式，账单文档说明无需预充值。请使用完整的免费模型 ID。",
+      "sources": {
+        "Starter plan": "入门档",
+        "Payment-method requirement": "付款方式要求",
+        "Rate-limit documentation": "限流文档",
+        "Billing FAQ": "账单常见问题",
+        "Public model catalog": "公开模型目录"
+      }
+    },
+    "dahl-inference": {
+      "name": "Dahl Inference（爱沙尼亚）",
+      "offer": "注册后向账户额度池发放 1 亿个推理 tokens。连续七天没有请求时，免费 tokens 失效。定价页另列付费充值套餐。",
+      "access": "兼容 OpenAI。创建账户后保存恢复指纹，将账户免费池中的 tokens 分配给初始额度为零的首个 API 密钥。注册赠额无需充值。运营方未承诺每条公开路由的处理地域。",
+      "sources": {
+        "Signup grant and API quickstart": "注册赠额与 API 快速入门",
+        "Free token expiry and pricing": "免费额度期限与定价",
+        "Account and key setup": "账户与密钥设置",
+        "Public model catalog": "公开模型目录",
+        "Operator and terms": "运营方与条款"
       }
     }
   },

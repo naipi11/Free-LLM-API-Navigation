@@ -287,10 +287,6 @@
     "file": "wekoya-bridge.png",
     "source": "https://bridge.wekoya.tech/apple-touch-icon.png"
   },
-  "openference": {
-    "file": "openference.png",
-    "source": "https://openference.com/brand/pwa/apple-touch-icon.png"
-  },
   "alibaba-intl": {
     "file": "alibaba-cn.png",
     "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/bailian-color.png"

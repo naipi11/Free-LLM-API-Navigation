@@ -600,7 +600,7 @@
       "grok-4.5:free",
       "grok-4.6:free",
       "grok-4.7:free",
-      "qwen/qwen3.8-27b:free"
+      "gpt-6.1-sol:free"
     ],
     "base_url": "https://api.exosai.tech/v1",
     "access": "OpenAI-compatible. Sign up and create an API key. Free routes require no top-up, but account, key, and model rate limits apply.",
@@ -610,7 +610,7 @@
       "Rate limits": "https://docs.exosai.tech/rate-limits",
       "Public catalog": "https://api.exosai.tech/v1/catalog"
     },
-    "verified_on": "2026-12-08",
+    "verified_on": "2026-12-12",
     "use_live_examples": true
   },
   {
@@ -1369,24 +1369,6 @@
     "verified_on": "2026-12-07"
   },
   {
-    "id": "openference",
-    "name": "Openference",
-    "group": "promotion",
-    "offer": "Selected campaign routes have zero token prices through their respective end dates. The DeepSeek example is available through January 31, 2027 UTC. Free calls have their own concurrency, daily, and per-minute limits.",
-    "models": [
-      "DeepSeek-V4.1-Flash-1017-Free"
-    ],
-    "base_url": "https://api.openference.com/v1",
-    "access": "OpenAI-compatible. Register and create an API key. The campaign requires an existing plan or at least USD 1 in credits. Send Chat Completions with `stream: true`. Qualifying free calls do not consume plan allowance or wallet credits. Age and sanctions restrictions apply.",
-    "sources": {
-      "Campaign eligibility and model deadlines": "https://openference.com/free-ai-api",
-      "Public model catalog": "https://api.openference.com/v1/models",
-      "Eligibility terms": "https://openference.com/terms-of-service"
-    },
-    "verified_on": "2026-12-07",
-    "expires_at": "2027-02-01T00:00:00Z"
-  },
-  {
     "id": "freemodel",
     "name": "FreeModel (India)",
     "group": "recurring",
@@ -1733,25 +1715,6 @@
     "verified_on": "2026-12-10"
   },
   {
-    "id": "asari-ai",
-    "name": "Asari AI (United States)",
-    "group": "promotion",
-    "offer": "The current promotion advertises USD 20 in inference credits with limited spots through December 31, 2026. Unless the promotion states otherwise, service terms limit promotional credits to one grant per person or organization, expiring 30 days after issue. The remaining spots, payment-card requirement, and claim cutoff time zone are unpublished.",
-    "models": [
-      "deepseek-v4.1-flash-1017"
-    ],
-    "base_url": "https://api.asari.ai/api/v1/serving",
-    "access": "OpenAI-compatible. Register for the platform and create an API key. Export-control and sanctions restrictions apply.",
-    "sources": {
-      "Official promotion": "https://asari.ai/",
-      "Current pricing": "https://asari.ai/pricing",
-      "API introduction": "https://docs.asari.ai/introduction",
-      "Models": "https://docs.asari.ai/models",
-      "Service terms": "https://docs.asari.ai/legal/terms.md"
-    },
-    "verified_on": "2026-12-11"
-  },
-  {
     "id": "freeinference",
     "name": "Harvard SEAS FreeInference (United States)",
     "group": "recurring",
@@ -2084,14 +2047,14 @@
     "base_url": "https://api.meta.ai/v1",
     "access": "Register as an eligible adult, add a payment card, and create a Model API key. Meta restricts access by country and territory, including China, Hong Kong, and Macau. Supports the Responses API and OpenAI-compatible clients.",
     "sources": {
-      "Promotion and cutoff": "https://dev.meta.ai/resources/blog/build-with-muse-ember-1-1",
-      "Rates and model limits": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "Promotion and limits": "https://dev.meta.ai/docs/pricing-rate-limits",
+      "Model announcement": "https://research.meta.ai/blog/muse-ember-1-1",
       "API overview": "https://dev.meta.ai/docs/overview",
       "Account and payment requirements": "https://dev.meta.ai/help/accounts-and-login/sign-up",
       "Billing setup": "https://dev.meta.ai/help/billing/set-up-billing",
       "Geographic restrictions": "https://dev.meta.ai/legal/geographic-use-policy"
     },
-    "verified_on": "2026-12-11",
+    "verified_on": "2026-12-12",
     "expires_at": "2026-12-16T00:00:00-08:00"
   },
   {
@@ -2146,5 +2109,274 @@
       "China free key limits": "https://wiki.agnes-ai.cn/zh-Hans/docs/faqs"
     },
     "verified_on": "2026-12-11"
+  },
+  {
+    "id": "jk-ai-hub",
+    "name": "JK AI Hub (Hong Kong)",
+    "group": "promotion",
+    "offer": "The public catalog gives every account 20 free calls per day on each listed model and 1 request per minute per model. The free allowance ends for `jk-glm-4.7-flash` on December 21, 2026 at 01:07:18 and for `jk-deepseek-v4-flash` at 01:11:14 (UTC+08:00). Once the allowance is used up, additional calls are refused without credits and billed at the catalog price with credits.",
+    "models": [
+      "jk-glm-4.7-flash",
+      "jk-deepseek-v4-flash"
+    ],
+    "base_url": "https://aihub-api.jk.hk/v1",
+    "access": "OpenAI-compatible. Sign up for an API key without a credit card. The provider advertises separate signup credits and does not publish their amount or expiry.",
+    "sources": {
+      "Public model catalog and free limits": "https://aihub-api.jk.hk/v1/models",
+      "Card-free signup and API setup": "https://aihub.jk.hk/",
+      "API documentation": "https://aihub.jk.hk/docs"
+    },
+    "verified_on": "2026-12-12",
+    "expires_at": "2026-12-21T01:11:14+08:00"
+  },
+  {
+    "id": "siliconflow-intl",
+    "name": "SiliconFlow (International)",
+    "group": "evaluation",
+    "offer": "The international pricing FAQ advertises USD 1 in starter credits. The international model card also lists zero input, cached-input and output prices for `XingChenAGI/Xing4.1-Preview`. The public international pages give no end date for the zero price or expiry rule for the starter credit.",
+    "models": [
+      "XingChenAGI/Xing4.1-Preview"
+    ],
+    "base_url": "https://api.siliconflow.com/v1",
+    "access": "OpenAI-compatible. Create an international account and API key. The international service excludes users located in mainland China. Model limits are shown in the platform console.",
+    "sources": {
+      "Pricing and starter credit": "https://www.siliconflow.com/pricing",
+      "Zero-priced model card": "https://www.siliconflow.com/models/xing4-1-preview",
+      "API quickstart": "https://docs.siliconflow.com/en/userguide/quickstart",
+      "Regional terms": "https://docs.siliconflow.com/en/legals/terms-of-service"
+    },
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "byteplus-modelark",
+    "name": "BytePlus ModelArk (International)",
+    "group": "evaluation",
+    "offer": "Eligible new accounts receive a one-time trial for online inference. The product's trial table lists 500,000 tokens per example model, with actual allocations and any expiry shown in the account. New accounts can enable Free Tokens Only before activating their first model service. The mode pauses supported models when the free allowance is used and cannot be re-enabled after it is turned off.",
+    "models": [
+      "seed-2-0-lite-260428",
+      "seed-2-0-mini-260428",
+      "deepseek-v4-flash-ga-260731"
+    ],
+    "base_url": "https://ark.ap-southeast.bytepluses.com/api/v3",
+    "access": "OpenAI-compatible API in Singapore. Register and verify a BytePlus account and provide enterprise information where requested. The account setup guide includes card or PayPal binding. Use a region-specific ModelArk API key.",
+    "sources": {
+      "Trial amounts by model": "https://www.byteplus.com/en/product/modelark",
+      "Inference trial": "https://docs.byteplus.com/en/docs/modelark/free-inference-quota",
+      "Free Tokens Only mode": "https://docs.byteplus.com/en/docs/modelark/free-tokens-only-mode",
+      "Eligibility and expiry": "https://docs.byteplus.com/en/docs/legal/termsandconditions_modelark_free-token_campaign",
+      "Account verification and billing": "https://docs.byteplus.com/api-reference/docs/Account/sign-up-and-verify-byteplus-account",
+      "Model catalog": "https://docs.byteplus.com/en/docs/modelark/model-list",
+      "Regional API and authentication": "https://docs.byteplus.com/en/docs/modelark/base-url-and-authentication"
+    },
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "upstage-startups",
+    "name": "Upstage Solar API Startup Pilot (South Korea)",
+    "group": "evaluation",
+    "offer": "Approved startups receive USD 1,000 in Solar API credits, valid for 90 days from acceptance on Solar Pro 4 and Solar Mini 4.5. The first cohort is small and reviews applications on a rolling basis. Standard billing applies after the allocation ends.",
+    "models": [
+      "solar-pro-4",
+      "solar-mini-4-5"
+    ],
+    "base_url": "https://api.upstage.ai/v1",
+    "access": "OpenAI-compatible. Apply with a company incorporated within the past seven years, a product to build on Solar, and a developer to build it. Use an Upstage Console API key after approval.",
+    "sources": {
+      "Startup pilot, credit and eligibility": "https://www.upstage.ai/startups",
+      "Chat API and model IDs": "https://console.upstage.ai/api/chat",
+      "Standard pricing": "https://www.upstage.ai/pricing/api"
+    },
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "sber-gigachat",
+    "name": "Sber GigaChat API (Russia)",
+    "group": "evaluation",
+    "offer": "Individual Freemium access includes 365 million free text-generation tokens across four model groups, valid for 12 months. Lite has 250 million, Pro 40 million, Max 25 million, and Ultra 50 million. Text generation is limited to one concurrent stream. The generated content is for personal, noncommercial use.",
+    "models": [
+      "GigaChat-2",
+      "GigaChat-2-Pro",
+      "GigaChat-2-Max",
+      "GigaChat-3-Ultra"
+    ],
+    "base_url": "https://api.giga.chat/v1",
+    "access": "The individual agreement limits eligibility to Russian residents age 18 or older with full legal capacity. Create an individual GigaChat API project and use its credentials for an OAuth access token with scope `GIGACHAT_API_PERS`. The quickstart requires the Russian Ministry of Digital Development certificates.",
+    "sources": {
+      "Individual Freemium quotas": "https://developers.sber.ru/docs/ru/gigachat/tariffs/individual-tariffs",
+      "Individual agreement and residency": "https://developers.sber.ru/docs/ru/policies/gigachat-agreement/individuals",
+      "Personal-use terms": "https://developers.sber.ru/docs/ru/gigachat/tariffs/commercial",
+      "Individual quickstart": "https://developers.sber.ru/docs/ru/gigachat/individuals-quickstart",
+      "API authentication": "https://developers.sber.ru/docs/ru/gigachat/api/reference/rest/gigachat-api",
+      "SDK base URL": "https://developers.sber.ru/docs/ru/gigachat/guides/using-sdks"
+    },
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "synap402",
+    "name": "Synap402 (United States)",
+    "group": "recurring",
+    "offer": "The free `qwen3-coder-30b` route allows 100,000 input and output tokens combined and 50 requests per day for the first seven days. The allowance then falls to 50,000 tokens and 10 requests per day. Limits reset at 00:00 UTC. Keys allow 10 requests per minute and 4,096 output tokens per request. Network-address and service-wide capacity limits also apply.",
+    "models": [
+      "qwen3-coder-30b"
+    ],
+    "base_url": "https://synap402.com/v1",
+    "access": "OpenAI-compatible. Sign in with Google or email and create an API key. No card or top-up is required. The free route uses GPUs allocated to that model, with availability subject to capacity. The public free offer does not list eligible countries.",
+    "sources": {
+      "Free API tier": "https://www.synap402.com/free.html",
+      "Live free-tier limits": "https://synap402.com/api/account/free-tier",
+      "API documentation": "https://synap402.com/api",
+      "Public model catalog": "https://synap402.com/v1/models",
+      "Operator location": "https://synap402.com/about"
+    },
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "unorouter",
+    "name": "UnoRouter",
+    "group": "recurring",
+    "offer": "Free routes have zero input and output prices. Limits come from upstream capacity and vary by model. The public catalog listed 146 models marked free, including offline entries. The three listed text routes were online and returned zero prices in the catalog.",
+    "models": [
+      "k-exaone-2.5:free",
+      "minimax-m3.1-flash:free",
+      "qwen3.8-27b:free"
+    ],
+    "base_url": "https://api.unorouter.com/v1",
+    "access": "OpenAI-compatible. Sign up by email, GitHub, or Discord and create an API key. The operator offers free routes without a card or top-up. Some upstream providers require one-time data transfer consent. Country eligibility is not published on the free-plan page.",
+    "sources": {
+      "Free account and API key": "https://unorouter.com/en",
+      "Free limits and upstream routing": "https://unorouter.com/en/blog/free-models-aggregated",
+      "Provider consent": "https://unorouter.com/en/blog/consent-per-provider",
+      "Catalog field documentation": "https://unorouter.com/en/docs/platform/platform-api",
+      "Public pricing catalog": "https://api.unorouter.com/api/pricing/catalog"
+    },
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "maritaca",
+    "name": "Maritaca AI Sabiá API (Brazil)",
+    "group": "evaluation",
+    "offer": "The provider's API repository lists BRL 20 in introductory API credit for new users who add a credit card or make their first top-up. The card-registration path is separate from the first top-up, which has a BRL 5 minimum. The API charges per input and output token against credits. The official grant description does not specify an expiry.",
+    "models": [
+      "S5",
+      "S5-br-sp",
+      "S5-nano"
+    ],
+    "base_url": "https://chat.maritaca.ai/api",
+    "access": "OpenAI-compatible. Create a Maritaca account, register a credit card to obtain the grant and create an API key. The Sabiá models target Brazilian Portuguese. `S5-br-sp` offers Brazil-only inference hosting. Country eligibility and supported cards for the credit offer were not verified.",
+    "sources": {
+      "Developer repository and signup grant": "https://github.com/maritaca-ai/maritalk-api/blob/main/README.md",
+      "S5 API quickstart": "https://docs.maritaca.ai/pt/primeiros-passos-s5",
+      "Models and localization": "https://docs.maritaca.ai/en/models",
+      "API pricing": "https://www.maritaca.ai/planos/",
+      "Free-credit rate tier": "https://docs.maritaca.ai/pt/rate-limits"
+    },
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "api-airforce",
+    "name": "Api.Airforce",
+    "group": "recurring",
+    "offer": "The $0 Free plan includes 1 request per minute and 1,000 requests per day, restricted to free-tier models. The public model API explicitly marks the listed model as available to the Free plan. The catalog also publishes a token price for paid usage. The documentation describes a daily token cap but does not give a numeric amount.",
+    "models": [
+      "gpt-oss-20b"
+    ],
+    "base_url": "https://api.airforce/v1",
+    "access": "OpenAI-compatible. Create a Free account and use its API key. A paid subscription or a positive balance is used to unlock paid models. The provider does not list eligible countries in its Free plan documentation.",
+    "sources": {
+      "Free plan and billing": "https://api.airforce/docs/billing/",
+      "Quickstart": "https://api.airforce/docs/quickstart/",
+      "Terms and account requirements": "https://api.airforce/terms/",
+      "Token cap": "https://api.airforce/docs/api/parameters/",
+      "Public model access tier": "https://api.airforce/v1/models/gpt-oss-20b"
+    },
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "sunrise-maas",
+    "name": "Sunrise AI Model Service (Switzerland)",
+    "group": "evaluation",
+    "offer": "The free Evaluation plan gives one API key and a shared allowance of 1 million tokens for 30 days across the model catalog. Evaluation rate limits are 50 requests and 100,000 tokens per minute, per subscription. No card or monthly commitment is required.",
+    "models": [
+      "inference-apertus-v15-70b",
+      "inference-gpt-oss-120b",
+      "inference-mistral-v03-7b"
+    ],
+    "base_url": "https://maas.ai.sunrise.ch/v1",
+    "access": "OpenAI-compatible. Create a Sunrise Portal account, complete two-factor authentication, and set up your company profile. Sunrise performs company identity checks and permits ordering free plans while verification is pending. Models are hosted in Switzerland. The architecture documentation lists restrictions on access from outside Switzerland.",
+    "sources": {
+      "Evaluation plan and duration": "https://documentation.ai.sunrise.ch/maas/subscriptions/",
+      "Active model IDs and pricing": "https://documentation.ai.sunrise.ch/maas/active-models/",
+      "Rate limits": "https://documentation.ai.sunrise.ch/maas/rate-limits-and-throughput/",
+      "OpenAI-compatible API": "https://documentation.ai.sunrise.ch/maas/model-service-guides/sample-api-calls/",
+      "Account and two-factor setup": "https://documentation.ai.sunrise.ch/getting-started/create-an-account/",
+      "Company setup and verification": "https://documentation.ai.sunrise.ch/getting-started/company-user-mgmt/",
+      "Data residency and access restrictions": "https://documentation.ai.sunrise.ch/maas/architecture/"
+    },
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "graphn",
+    "name": "GraphN Inference",
+    "group": "evaluation",
+    "offer": "New accounts receive USD 1 in inference credit. Hosted models deduct input and output token charges from that credit. The quickstart and price pages do not publish an expiry or a recurring allowance for the signup grant.",
+    "models": [
+      "deepseek-v4.1-flash",
+      "qwen3-80b",
+      "glm-5.3"
+    ],
+    "base_url": "https://model.graphn.ai/v1",
+    "access": "OpenAI-compatible. Sign up, select or create a workspace, and generate a workspace API key. The initial credit needs no payment card. The operator advertises separate additional credit for linking a card. Country eligibility was not verified.",
+    "sources": {
+      "Signup credit and API quickstart": "https://graphn.ai/docs/inference-quickstart",
+      "Hosted model pricing": "https://graphn.ai/pricing",
+      "DeepSeek model ID and card option": "https://graphn.ai/inference/deepseek-v4.1-flash",
+      "GLM model ID": "https://graphn.ai/inference/glm-5.3"
+    },
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "routeway",
+    "name": "Routeway",
+    "group": "evaluation",
+    "offer": "The Starter plan covers 200 zero-priced model requests per day, resetting at 00:00 UTC, with one concurrent request. Official pages give different minute limits of five and 20. Capacity is best-effort and the provider describes Free routes as intended for development and testing.",
+    "models": [
+      "gemma-4-26b-a4b-it-chimerax:free",
+      "gemma-4-26b-a4b-it-darksoul:free",
+      "gemma-4-26b-a4b-it-luminous:free",
+      "gemma-4-26b-a4b-it-moonlight:free",
+      "gemma-4-26b-a4b-it-musica:free",
+      "gemma-4-26b-a4b-it-meromero:free"
+    ],
+    "base_url": "https://api.routeway.ai/v1",
+    "access": "OpenAI-compatible. Create an eligible adult account and API key. The terms require a valid payment method on file. The documented billing setup requires no prepaid credits. Use the exact free model IDs.",
+    "sources": {
+      "Starter plan": "https://routeway.ai/pricing",
+      "Payment-method requirement": "https://routeway.ai/terms",
+      "Rate-limit documentation": "https://docs.routeway.ai/getting-started/rate-limits",
+      "Billing FAQ": "https://docs.routeway.ai/getting-started/faq",
+      "Public model catalog": "https://api.routeway.ai/v1/models"
+    },
+    "verified_on": "2026-12-12"
+  },
+  {
+    "id": "dahl-inference",
+    "name": "Dahl Inference (Estonia)",
+    "group": "evaluation",
+    "offer": "The signup grant adds 100 million inference tokens to the account pool. Free tokens expire after seven days without a request. The pricing page distinguishes free credits from prepaid packages.",
+    "models": [
+      "MiniMaxAI/MiniMax-M2.7",
+      "deepseek-ai/DeepSeek-V4-Flash-0731",
+      "zai-org/GLM-5.3-Flash"
+    ],
+    "base_url": "https://inference.dahl.global/v1",
+    "access": "OpenAI-compatible. Create an account, save the recovery fingerprint and allocate tokens from the free account pool to the first API key, which initially has zero tokens. No top-up is required for the signup grant. The provider does not confirm a public processing-region commitment for every route.",
+    "sources": {
+      "Signup grant and API quickstart": "https://inference.dahl.global/docs/quickstart/",
+      "Free token expiry and pricing": "https://inference.dahl.global/pricing",
+      "Account and key setup": "https://inference.dahl.global/docs/authentication/",
+      "Public model catalog": "https://inference.dahl.global/v1/models",
+      "Operator and terms": "https://inference.dahl.global/terms"
+    },
+    "verified_on": "2026-12-12"
   }
 ]
