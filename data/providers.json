@@ -133,7 +133,7 @@
       "Quickstart": "https://docs.siliconflow.com/cn/userguide/quickstart",
       "Xing4.1 campaign dates": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91"
     },
-    "verified_on": "2026-12-10"
+    "verified_on": "2026-12-13"
   },
   {
     "id": "sambanova",
@@ -1225,7 +1225,7 @@
     "id": "packet-ai",
     "name": "packet.ai Token Factory",
     "group": "promotion",
-    "offer": "Token Factory input and output are free during the published promotion. Metered pricing starts when the promotion ends. The provider says the wallet can go negative and that Token Factory usage is outside its budget controls.",
+    "offer": "Token Factory input and output are free until December 16, 2026 at 00:00 UTC, according to the billing guide. The marketing page countdown shows a later time. Metered pricing starts at the billing cutoff. The wallet can go negative, and Token Factory usage is outside its budget controls.",
     "models": [
       "minimaxai-minimax-m3-1-flash"
     ],
@@ -1238,7 +1238,7 @@
       "Current model IDs": "https://dash.packet.ai/docs/token-factory-models",
       "OpenAI-compatible launch notes": "https://packet.ai/blog/openai-compatible-api-quickstart-token-factory"
     },
-    "verified_on": "2026-12-07",
+    "verified_on": "2026-12-13",
     "expires_at": "2026-12-16T00:00:00Z"
   },
   {
@@ -1516,7 +1516,7 @@
       "Campaign and eligibility": "https://www.qiniu.com/ai/free-models/conatus-2026",
       "Model and API example": "https://www.qiniu.com/ai/model/qiniu/conatus-free"
     },
-    "verified_on": "2026-12-10",
+    "verified_on": "2026-12-13",
     "expires_at": "2027-01-01T00:00:00+08:00"
   },
   {
@@ -1536,7 +1536,7 @@
       "Chat request and model ID": "https://www.teleai.com.cn/doc/cQo5DXMRNoHECdaPasOv/hjQ3zhABy0YZFlT3o42b",
       "OpenAI-compatible base URL": "https://www.teleai.com.cn/doc/efishKT14hYeEVR1FvYN/KoM0ZAIbiP6UkC0y1LHA"
     },
-    "verified_on": "2026-12-10"
+    "verified_on": "2026-12-13"
   },
   {
     "id": "ilmu-claw",
@@ -1699,7 +1699,7 @@
     "id": "subq",
     "name": "SubQ (United States)",
     "group": "promotion",
-    "offer": "SubQ Savant 1.4 has free input, cached input, and output through December 13, 2026. The service does not state a cutoff timezone. Organization limits for this version are 250 requests per minute, 5.5 million tokens per minute, and 10 concurrent requests.",
+    "offer": "SubQ Savant 1.4 has free input, cached input, and output through December 13, 2026 Pacific time. Standard rates resume at the cutoff: USD 0.10 input, USD 0.01 cached input, and USD 0.50 output per million tokens. Organization limits for this version are 250 requests per minute, 5.5 million tokens per minute, and 10 concurrent requests.",
     "models": [
       "subq-savant-1.4"
     ],
@@ -1712,7 +1712,8 @@
       "Generate text": "https://docs.subq.ai/using-the-api/generate-text/",
       "Rate limits": "https://docs.subq.ai/markdown/using-the-api/rate-limits.md"
     },
-    "verified_on": "2026-12-10"
+    "verified_on": "2026-12-13",
+    "expires_at": "2026-12-14T08:00:00Z"
   },
   {
     "id": "freeinference",
@@ -1752,7 +1753,7 @@
       "Model IDs and pricing": "https://docs.inceptionlabs.ai/get-started/models.md",
       "Shutdown notice": "https://docs.inceptionlabs.ai/support/wind-down.md"
     },
-    "verified_on": "2026-12-10"
+    "verified_on": "2026-12-13"
   },
   {
     "id": "plugsky",
@@ -2054,7 +2055,7 @@
       "Billing setup": "https://dev.meta.ai/help/billing/set-up-billing",
       "Geographic restrictions": "https://dev.meta.ai/legal/geographic-use-policy"
     },
-    "verified_on": "2026-12-12",
+    "verified_on": "2026-12-13",
     "expires_at": "2026-12-16T00:00:00-08:00"
   },
   {
@@ -2126,7 +2127,7 @@
       "Card-free signup and API setup": "https://aihub.jk.hk/",
       "API documentation": "https://aihub.jk.hk/docs"
     },
-    "verified_on": "2026-12-12",
+    "verified_on": "2026-12-13",
     "expires_at": "2026-12-21T01:11:14+08:00"
   },
   {
@@ -2145,7 +2146,7 @@
       "API quickstart": "https://docs.siliconflow.com/en/userguide/quickstart",
       "Regional terms": "https://docs.siliconflow.com/en/legals/terms-of-service"
     },
-    "verified_on": "2026-12-12"
+    "verified_on": "2026-12-13"
   },
   {
     "id": "byteplus-modelark",
@@ -2168,7 +2169,7 @@
       "Model catalog": "https://docs.byteplus.com/en/docs/modelark/model-list",
       "Regional API and authentication": "https://docs.byteplus.com/en/docs/modelark/base-url-and-authentication"
     },
-    "verified_on": "2026-12-12"
+    "verified_on": "2026-12-13"
   },
   {
     "id": "upstage-startups",
@@ -2186,7 +2187,7 @@
       "Chat API and model IDs": "https://console.upstage.ai/api/chat",
       "Standard pricing": "https://www.upstage.ai/pricing/api"
     },
-    "verified_on": "2026-12-12"
+    "verified_on": "2026-12-13"
   },
   {
     "id": "sber-gigachat",
@@ -2234,11 +2235,11 @@
     "id": "unorouter",
     "name": "UnoRouter",
     "group": "recurring",
-    "offer": "Free routes have zero input and output prices. Limits come from upstream capacity and vary by model. The public catalog listed 146 models marked free, including offline entries. The three listed text routes were online and returned zero prices in the catalog.",
+    "offer": "The public pricing catalog marks selected chat models as online and zero-priced for input and output. Rate limits depend on model and upstream capacity. ALLaM and Jais are Arabic and English chat examples. Upstream consent requirements can apply.",
     "models": [
-      "k-exaone-2.5:free",
-      "minimax-m3.1-flash:free",
-      "qwen3.8-27b:free"
+      "allam-2-7b:free",
+      "jais-3-mova-36b-a4b:free",
+      "k-exaone-2.5:free"
     ],
     "base_url": "https://api.unorouter.com/v1",
     "access": "OpenAI-compatible. Sign up by email, GitHub, or Discord and create an API key. The operator offers free routes without a card or top-up. Some upstream providers require one-time data transfer consent. Country eligibility is not published on the free-plan page.",
@@ -2247,9 +2248,11 @@
       "Free limits and upstream routing": "https://unorouter.com/en/blog/free-models-aggregated",
       "Provider consent": "https://unorouter.com/en/blog/consent-per-provider",
       "Catalog field documentation": "https://unorouter.com/en/docs/platform/platform-api",
-      "Public pricing catalog": "https://api.unorouter.com/api/pricing/catalog"
+      "Public pricing catalog": "https://api.unorouter.com/api/pricing/catalog",
+      "ALLaM model and free API example": "https://unorouter.com/en/models/sdaia/allam-2-7b:free",
+      "Public model IDs": "https://api.unorouter.com/v1/models"
     },
-    "verified_on": "2026-12-12"
+    "verified_on": "2026-12-13"
   },
   {
     "id": "maritaca",
@@ -2378,5 +2381,145 @@
       "Operator and terms": "https://inference.dahl.global/terms"
     },
     "verified_on": "2026-12-12"
+  },
+  {
+    "id": "edgeone-makers",
+    "name": "Tencent EdgeOne Makers Models",
+    "group": "recurring",
+    "offer": "The Free plan lists 500,000 tokens per month for built-in models, shared across projects in the same account. The free feature is suspended for the rest of the cycle once the quota is exhausted. The built-in model documentation limits the intended use to development and technical evaluation.",
+    "models": [
+      "@makers/hy4",
+      "@makers/hy4-flash",
+      "@makers/deepseek-flash",
+      "@makers/deepseek-v4-pro",
+      "@makers/minimax-m3",
+      "@makers/kimi-k2.6"
+    ],
+    "base_url": "https://ai-gateway.edgeone.link/v1",
+    "access": "OpenAI-compatible. Sign up, activate Makers and create a Models API key. The free API requires no credit card or payment method. Tencent documents Makers for domestic and international sites. Confirm the models available to your account in the console.",
+    "sources": {
+      "Free plan and quota exhaustion": "https://edgeone.ai/document/226259496902324224",
+      "Monthly built-in model quota": "https://pages.edgeone.ai/document/limits-and-quotas",
+      "Built-in chat model IDs and API": "https://pages.edgeone.ai/document/models-vendors-overview",
+      "Card-free signup and account quota": "https://pages.edgeone.ai/use-cases/free-llm-api",
+      "China-site product documentation": "https://cloud.tencent.com/document/product/1552/132760"
+    },
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "aiport",
+    "name": "AIport (Indonesia)",
+    "group": "evaluation",
+    "offer": "New accounts that sign up with Google receive IDR 5,000 in welcome credit while the promotion is available. The credit can be used across the catalog, including chat models. The promotion has no published closing date. Requests stop when the credit balance cannot cover usage.",
+    "models": [
+      "deepseek-flash",
+      "qwen-3.8-27b",
+      "glm-5.3-flash"
+    ],
+    "base_url": "https://aiport.id/v1",
+    "access": "OpenAI-compatible. Sign up with Google to receive the credit, then create an AIport API key in the dashboard. The Indonesian gateway advertises no credit card and uses an IDR balance.",
+    "sources": {
+      "Google signup credit and card-free access": "https://aiport.id/id",
+      "Welcome offer and live text model pricing": "https://aiport.id/pricing",
+      "API authentication and chat model IDs": "https://aiport.id/docs",
+      "Account and billing terms": "https://aiport.id/terms"
+    },
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "mindrouter-id",
+    "name": "MindRouter (Indonesia)",
+    "group": "evaluation",
+    "offer": "New accounts receive a one-time welcome balance. The provider does not publish the amount or expiry. Model API calls deduct from that balance. The current English rate-limit documentation lists Free plan ceilings of 20 requests per minute and 10,000 requests per month, subject to the account's balance and displayed plan limits.",
+    "models": [
+      "deepseek/deepseek-flash",
+      "zai/glm-5.3-flash",
+      "mindrouter/qwen3.8-27b"
+    ],
+    "base_url": "https://api.mindrouter.io/v1",
+    "access": "OpenAI-compatible. Sign up with email, Google, or GitHub and create an API key. The quickstart allows users with promotional balance to skip top-up. No credit card is required to start. The provider serves the Indonesian market and publishes no list of permitted signup countries.",
+    "sources": {
+      "Welcome balance and Free plan": "https://mindrouter.io/en/pricing",
+      "Signup bonus, billing and eligibility": "https://mindrouter.io/en/faq",
+      "API setup and promotional-balance access": "https://mindrouter.io/en/docs/quick-start",
+      "Free plan request ceilings": "https://mindrouter.io/en/docs/rate-limits",
+      "Chat model catalog": "https://mindrouter.io/en/docs/models",
+      "Card-free start": "https://mindrouter.io/id"
+    },
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "novita-startups",
+    "name": "Novita AI Startup Program",
+    "group": "evaluation",
+    "offer": "Approved teams can receive up to USD 1,000 in initial credits across the Model APIs and Agent Sandbox, redeemable for one year. Applicants can request Model API access. The program does not publish a guaranteed upfront amount for the Model API alone. Higher credit tiers require matched spending.",
+    "models": [
+      "deepseek/deepseek-v4.1-flash-1017",
+      "moonshotai/kimi-k2.6"
+    ],
+    "base_url": "https://api.novita.ai/openai",
+    "access": "OpenAI-compatible. Apply as a new Novita user with an AI-native product or platform and venture backing at Series B or earlier. After approval, confirm the Model API allocation and create an API key. The public program does not state a card requirement or a list of eligible countries.",
+    "sources": {
+      "Startup eligibility, initial credit, and validity": "https://startups.novita.ai/",
+      "Official startup application": "https://docs.google.com/forms/d/e/1FAIpQLSfU4-JTNobsrS24ZuTu6aGqN7nZxFgVFJc8JCQH7tAy624P4Q/viewform",
+      "LLM API and base URL": "https://docs.novita.ai/guides/llm-api",
+      "Public hosted model catalog": "https://api.novita.ai/v3/openai/models"
+    },
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "bytez",
+    "name": "Bytez Model API",
+    "group": "recurring",
+    "offer": "The USD 0 Free plan grants USD 1 in API credits every four weeks. Each grant expires after four weeks. The open-model allowance covers models up to 7B parameters, with one concurrent request. Inference deducts credits by runtime. No end date for the plan is published.",
+    "models": [
+      "Qwen/Qwen3-4B"
+    ],
+    "base_url": "https://api.bytez.com/models/v2/openai/v1",
+    "access": "OpenAI-compatible. Create a free account and copy the API key from the dashboard. The billing guide lists no Free-plan billing or upfront purchase. The public pages reviewed do not specify whether sign-up requires a card or list country eligibility.",
+    "sources": {
+      "Free plan and credit expiry": "https://docs.bytez.com/model-api/docs/billing.md",
+      "OpenAI chat example and model ID": "https://docs.bytez.com/http-reference/examples/openai-compliant/chatCompletionsExample.md",
+      "API-key quickstart": "https://docs.bytez.com/model-api/docs/get-started.md",
+      "Plan pricing": "https://bytez.com/api/pricing"
+    },
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "embiro-labs",
+    "name": "Embiro Labs (Uganda)",
+    "group": "evaluation",
+    "offer": "Each verified email receives a workspace with USD 5 in trial API credit and a USD 1 daily cap. The provider lists introductory rates for the first 90 days and does not specify when the trial credit expires. Paid service requires separately agreed terms and there are no automatic payments.",
+    "models": [
+      "gemma-4-e4b"
+    ],
+    "base_url": "https://api.embiro.ai/v1",
+    "access": "OpenAI-compatible for Chat Completions. Register and verify your email, then use a workspace API key. Public registration materials do not list a card or top-up step, or a signup country list. The tools are intended for adults acting in a professional or business capacity. The documented Gemma example uses the Africa processing scope. Some other models use global processing and require workspace access.",
+    "sources": {
+      "Trial grant, daily cap and service guide": "https://embiro.ai/developers/service-guide",
+      "Gemma model ID and API base URL": "https://embiro.ai/developers",
+      "Registration and service terms": "https://embiro.ai/terms",
+      "Regional infrastructure": "https://embiro.ai/service-providers"
+    },
+    "verified_on": "2026-12-13"
+  },
+  {
+    "id": "ark-cloud",
+    "name": "ARK Cloud (Poland)",
+    "group": "evaluation",
+    "offer": "New users receive one-time starter credits on the first Google sign-in. The provider does not publish the grant amount or its expiry. API requests after the balance is exhausted require a manual top-up.",
+    "models": [
+      "arklabsai/Bielik-11B-v3.1-Instruct"
+    ],
+    "base_url": "https://api.ark-labs.cloud/api/v1",
+    "access": "OpenAI- and Anthropic-compatible. Sign in with Google and copy the API key from the dashboard. The documented starter flow requires no purchase. The provider publishes no signup country list. Inference is hosted in the EU. Bielik is a Polish-first chat model.",
+    "sources": {
+      "Starter credit and API quickstart": "https://ark-labs.cloud/developers/docs/quickstart/",
+      "Pricing and credit exhaustion": "https://www.ark-labs.cloud/pricing/",
+      "EU hosting and signup": "https://ark-labs.cloud/products/ark-cloud/",
+      "Bielik model documentation": "https://ark-labs.cloud/models/",
+      "Public API model catalog": "https://api.ark-labs.cloud/api/v1/models"
+    },
+    "verified_on": "2026-12-13"
   }
 ]

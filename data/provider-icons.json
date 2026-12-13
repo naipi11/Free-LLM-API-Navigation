@@ -290,5 +290,9 @@
   "alibaba-intl": {
     "file": "alibaba-cn.png",
     "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/bailian-color.png"
+  },
+  "edgeone-makers": {
+    "file": "tencent-tokenhub.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/tencentcloud-color.png"
   }
 }

@@ -690,7 +690,7 @@
     },
     "packet-ai": {
       "name": "packet.ai Token Factory",
-      "offer": "在已公布的促销期间，Token Factory 的输入和输出免费。促销结束后开始按量计费。提供商称钱包余额可能变为负数，且 Token Factory 的使用不受其预算控制约束。",
+      "offer": "按计费文档，Token Factory 的输入和输出免费至北京时间 2026 年 12 月 16 日 08:00。活动宣传页倒计时显示的时间较晚。到达计费文档所列时间后开始按量计费，钱包余额可能变为负数，且 Token Factory 的使用不受其预算控制约束。",
       "access": "OpenAI-compatible。注册、验证电话号码，并在控制台中该功能可用的位置创建 Token Factory API key。促销无需支付卡。",
       "sources": {
         "Promotion deadline and billing": "促销截止日期与计费",
@@ -954,7 +954,7 @@
     },
     "subq": {
       "name": "SubQ（美国）",
-      "offer": "SubQ Savant 1.4 的输入、缓存输入和输出均免费，活动持续至 2026 年 12 月 13 日，官方未注明截止时区。该版本的组织限额为每分钟 250 次请求、550 万 token 和 10 个并发请求。",
+      "offer": "SubQ Savant 1.4 的输入、缓存输入和输出可免费使用至美西时间 2026 年 12 月 13 日结束。活动截止后恢复标准价，每百万 token 输入 0.10 美元、缓存输入 0.01 美元、输出 0.50 美元。该版本的组织限额为每分钟 250 次请求、550 万 token 和 10 个并发请求。",
       "access": "兼容 OpenAI。注册后创建组织 API key。更新日志称任何组织均可调用 Savant，无需另行申请。活动未公布绑卡或开放地区要求。",
       "sources": {
         "Free promotion": "限时免费活动",
@@ -1271,14 +1271,16 @@
     },
     "unorouter": {
       "name": "UnoRouter",
-      "offer": "免费路由的输入和输出单价为零，使用限制随模型和上游容量而变化。公开目录中有 146 项标为免费，包含暂不可用的条目。列出的三个文本路由在核查时均在线，且目录显示零价。",
+      "offer": "公开定价目录将部分聊天模型标为可用，输入和输出均为零价。速率限制随模型和上游容量变化。ALLaM 和 Jais 是支持阿拉伯语及英语的对话模型示例。部分上游提供商可能要求用户授权。",
       "access": "兼容 OpenAI。用邮箱、GitHub 或 Discord 注册后创建 API 密钥。运营方提供无需绑卡或充值的免费路由。对部分上游服务商须一次性确认同意数据传输。免费方案页面未公布国家资格名单。",
       "sources": {
         "Free account and API key": "免费账户与 API 密钥",
         "Free limits and upstream routing": "免费额度与上游路由",
         "Provider consent": "上游服务商数据传输授权",
         "Catalog field documentation": "目录字段说明",
-        "Public pricing catalog": "公开定价目录"
+        "Public pricing catalog": "公开定价目录",
+        "ALLaM model and free API example": "ALLaM 模型与免费 API 示例",
+        "Public model IDs": "公开模型 ID"
       }
     },
     "maritaca": {
@@ -1352,6 +1354,87 @@
         "Account and key setup": "账户与密钥设置",
         "Public model catalog": "公开模型目录",
         "Operator and terms": "运营方与条款"
+      }
+    },
+    "edgeone-makers": {
+      "name": "腾讯云 EdgeOne Makers 模型网关",
+      "offer": "免费版内置模型每月提供 50 万 token，同账号各项目共享。额度用完后，该功能暂停至下一周期。内置模型文档将其用途限定为开发和技术验证。",
+      "access": "兼容 OpenAI。注册账号、开通 Makers 后创建模型 API 密钥。免费 API 无需信用卡或付款方式。腾讯提供国内站和国际站的 Makers 文档，账号可用模型以控制台为准。",
+      "sources": {
+        "Free plan and quota exhaustion": "免费版与额度用尽规则",
+        "Monthly built-in model quota": "内置模型月度额度",
+        "Built-in chat model IDs and API": "内置对话模型 ID 与 API",
+        "Card-free signup and account quota": "免绑卡注册和账号额度",
+        "China-site product documentation": "国内站产品文档"
+      }
+    },
+    "aiport": {
+      "name": "AIport（印度尼西亚）",
+      "offer": "活动期间，使用 Google 注册的新账号可领取 5,000 印尼盾体验金，适用于模型目录中的对话等模型。活动结束日期未公布。余额不足以支付调用时，服务会拒绝请求。",
+      "access": "兼容 OpenAI。用 Google 账号注册领取赠金，再到控制台创建 AIport API 密钥。这家面向印尼的网关以印尼盾计费，并说明无需信用卡。",
+      "sources": {
+        "Google signup credit and card-free access": "Google 注册体验金与免信用卡说明",
+        "Welcome offer and live text model pricing": "新人活动和文本模型实时定价",
+        "API authentication and chat model IDs": "API 鉴权与对话模型 ID",
+        "Account and billing terms": "账号与结算条款"
+      }
+    },
+    "mindrouter-id": {
+      "name": "MindRouter（印度尼西亚）",
+      "offer": "新账号有一次性注册体验金，官方未公布金额或有效期。模型 API 按实际用量扣减余额。当前英文限流文档列出免费套餐每分钟 20 次、每月 10,000 次的上限，以账号剩余余额和控制台显示的套餐限制为准。",
+      "access": "兼容 OpenAI。使用邮箱、Google 或 GitHub 注册并创建 API 密钥。快速入门明确说明，账号已有活动余额时可跳过充值。开通无需信用卡。服务面向印尼市场，未公布允许注册的国家清单。",
+      "sources": {
+        "Welcome balance and Free plan": "注册赠金与免费套餐",
+        "Signup bonus, billing and eligibility": "新人赠金、结算及领取资格",
+        "API setup and promotional-balance access": "API 接入与活动余额使用规则",
+        "Free plan request ceilings": "免费套餐调用上限",
+        "Chat model catalog": "对话模型目录",
+        "Card-free start": "免信用卡开通说明"
+      }
+    },
+    "novita-startups": {
+      "name": "Novita AI 创业公司计划",
+      "offer": "获批团队可获得最高 1,000 美元的初始额度，覆盖模型 API 与智能体沙箱，有效期一年。申请时可选择模型 API。官方未公布初始额度中模型 API 的最低分配额，更高档赠金需按实际消费匹配。",
+      "access": "兼容 OpenAI。申请方须为 Novita 新用户，获得风投资助、处于 B 轮或更早阶段，并开发以人工智能为核心的产品或平台。获批后确认模型 API 分配额并创建 API 密钥。公开计划未说明绑卡要求或适用国家清单。",
+      "sources": {
+        "Startup eligibility, initial credit, and validity": "创业计划资格、初始额度与有效期",
+        "Official startup application": "官方创业计划申请表",
+        "LLM API and base URL": "大模型 API 与接入地址",
+        "Public hosted model catalog": "公开托管模型列表"
+      }
+    },
+    "bytez": {
+      "name": "Bytez 模型 API",
+      "offer": "每月 0 美元的免费档每四周发放 1 美元 API 额度，每笔赠送额度四周后到期。开放模型限 70 亿参数及以下，同一时间可运行一个请求。推理按运行时间扣减额度。平台未公布该计划的结束日期。",
+      "access": "兼容 OpenAI。注册免费账号后，从控制台复制 API 密钥。计费文档显示免费档无账单，也无需预付购买额度。已查阅的公开页面未说明注册是否要求绑卡，也未列出适用国家或地区。",
+      "sources": {
+        "Free plan and credit expiry": "免费档和额度到期时间",
+        "OpenAI chat example and model ID": "OpenAI 聊天示例和模型标识",
+        "API-key quickstart": "API 密钥快速入门",
+        "Plan pricing": "套餐价格"
+      }
+    },
+    "embiro-labs": {
+      "name": "Embiro Labs（乌干达）",
+      "offer": "每个通过验证的邮箱可获得一个工作区，内含 5 美元 API 试用额度，每天使用上限 1 美元。服务方公布的首 90 天为优惠计价期，未说明试用额度何时到期。付费服务需另行约定，不会自动扣款。",
+      "access": "聊天补全接口兼容 OpenAI。注册并验证邮箱后，使用工作区 API 密钥。公开注册资料未列出绑卡、充值步骤或适用国家名单。平台工具面向以专业或商业身份使用的成年人。文档中的 Gemma 示例在非洲处理。部分其他模型在全球范围处理，需要工作区开通相应权限。",
+      "sources": {
+        "Trial grant, daily cap and service guide": "试用额度、每日上限及服务指南",
+        "Gemma model ID and API base URL": "Gemma 模型标识及 API 地址",
+        "Registration and service terms": "注册与服务条款",
+        "Regional infrastructure": "区域基础设施"
+      }
+    },
+    "ark-cloud": {
+      "name": "ARK Cloud（波兰）",
+      "offer": "新用户首次用 Google 登录时获得一次性体验额度。服务方未公布赠送金额与有效期。余额耗尽时，需要手动充值才能继续调用。",
+      "access": "兼容 OpenAI 和 Anthropic。用 Google 登录后，从控制台复制 API 密钥。文档所列的体验流程无需购买额度。服务方未公布适用国家或地区名单。推理部署在欧盟，Bielik 是以波兰语为主的对话模型。",
+      "sources": {
+        "Starter credit and API quickstart": "体验额度与 API 快速入门",
+        "Pricing and credit exhaustion": "计费及余额耗尽规则",
+        "EU hosting and signup": "欧盟部署与注册",
+        "Bielik model documentation": "Bielik 模型文档",
+        "Public API model catalog": "公开 API 模型目录"
       }
     }
   },
