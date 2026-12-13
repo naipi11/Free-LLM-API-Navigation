@@ -7,7 +7,7 @@ The [provider directory](../README.md) covers quotas, access requirements, and t
 
 [Official catalog API](https://openrouter.ai/api/v1/models) · [Free routes](https://openrouter.ai/collections/free-models/)
 
-Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 12.
+Last successful sync on 2026-12-14 (UTC+08:00). Matching routes: 12.
 
 - <img src="../assets/model-icons/gemma.png" width="18" height="18" alt=""> `google/gemma-4-26b-a4b-it:free`
 - <img src="../assets/model-icons/gemma.png" width="18" height="18" alt=""> `google/gemma-4-31b-it:free`
@@ -26,7 +26,7 @@ Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 12.
 
 [Official catalog API](https://ai-gateway.kilo.ai/api/v1/models) · [Free routes](https://kilo.ai/docs/gateway/usage-and-billing)
 
-Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 8.
+Last successful sync on 2026-12-14 (UTC+08:00). Matching routes: 8.
 
 - <img src="../assets/model-icons/kilo.png" width="18" height="18" alt=""> `kilo-auto/free`
 - `meta/muse-ember-1.1:free`
@@ -41,7 +41,7 @@ Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 8.
 
 [Official catalog API](https://api.bazaarlink.ai/v1/models) · [Free routes](https://bazaarlink.ai/en/docs)
 
-Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 7.
+Last successful sync on 2026-12-14 (UTC+08:00). Matching routes: 7.
 
 - `auto:free`
 - <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `deepseek/deepseek-flash-free:free`
@@ -55,7 +55,7 @@ Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 7.
 
 [Official catalog API](https://ai-gateway.vercel.sh/v1/models) · [Zero-price promotions](https://vercel.com/ai-gateway/models?features=free)
 
-Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 7.
+Last successful sync on 2026-12-14 (UTC+08:00). Matching routes: 7.
 
 - `meta/muse-ember-1.1`
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3.5-lightning-free`
@@ -69,7 +69,7 @@ Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 7.
 
 [Official catalog API](https://router.requesty.ai/v1/models) · [Free routes](https://www.requesty.ai/models/free)
 
-Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 4.
+Last successful sync on 2026-12-14 (UTC+08:00). Matching routes: 4.
 
 - <img src="../assets/model-icons/gemma.png" width="18" height="18" alt=""> `google/gemma-4-31b-it`
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning`
@@ -80,7 +80,7 @@ Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 4.
 
 [Official catalog API](https://api.xkiro.com/v1/models) · [Free-tier pricing](https://docs.xkiro.com/models/pricing/)
 
-Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 46.
+Last successful sync on 2026-12-14 (UTC+08:00). Matching routes: 46.
 
 - <img src="../assets/model-icons/cohere.png" width="18" height="18" alt=""> `cohere/aya-expanse-32b`
 - <img src="../assets/model-icons/cohere.png" width="18" height="18" alt=""> `cohere/aya-vision-32b`
@@ -133,11 +133,11 @@ Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 46.
 
 [Official catalog API](https://api.exosai.tech/v1/catalog) · [Free billing](https://docs.exosai.tech/credits-and-billing)
 
-Last successful sync on 2026-12-13 (UTC+08:00). Matching routes: 6.
+Last successful sync on 2026-12-14 (UTC+08:00). Matching routes: 6.
 
 - <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `deepseek-v4.1-flash:free`
 - `ergo-1.0`
-- <img src="../assets/model-icons/openai.png" width="18" height="18" alt=""> `gpt-6.1-sol:free`
+- <img src="../assets/model-icons/openai.png" width="18" height="18" alt=""> `gpt-6.2-sol:free`
 - <img src="../assets/model-icons/grok.png" width="18" height="18" alt=""> `grok-4.5:free`
 - <img src="../assets/model-icons/grok.png" width="18" height="18" alt=""> `grok-4.6:free`
 - <img src="../assets/model-icons/grok.png" width="18" height="18" alt=""> `grok-4.7:free`
