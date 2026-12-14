@@ -74,6 +74,9 @@
       },
       {
         "id": "scaledown/toolcall:free"
+      },
+      {
+        "id": "z-ai/glm-5.3:free"
       }
     ]
   },
@@ -114,7 +117,13 @@
         "id": "scaledown/toolcall:free"
       },
       {
+        "id": "z-ai/glm-5.3:free"
+      },
+      {
         "id": "~recursive/flint-latest:free"
+      },
+      {
+        "id": "~z-ai/glm-latest:free"
       }
     ]
   },
@@ -155,9 +164,6 @@
       },
       {
         "id": "stealth/glyph-cluster"
-      },
-      {
-        "id": "subquadratic/subq-savant-1.4"
       }
     ]
   },
