@@ -563,15 +563,16 @@
     "id": "moark",
     "name": "Moark",
     "group": "evaluation",
-    "offer": "The default free trial access token requires no resource purchase and is subject to daily limits. The account console shows which models are available for evaluation.",
+    "offer": "The default trial access token gives each account 100 free calls per day for selected models without a resource purchase. Moark limits this token to evaluation. The model marketplace shows the currently eligible models.",
     "models": [],
     "base_url": "https://moark.com/v1",
-    "access": "OpenAI-compatible. Sign up and select the free trial access token.",
+    "access": "OpenAI-compatible. Sign up and select the platform's default free trial access token. Regular credentials for Serverless API use require buying a model resource package, including for models marked free.",
     "sources": {
       "Access tokens and free eligibility": "https://www.moark.com/docs/account/access-token",
-      "Setup instructions": "https://www.moark.com/docs/integrations/Development-Tools/Codex"
+      "Setup instructions": "https://www.moark.com/docs/integrations/Development-Tools/Codex",
+      "Daily trial quota and production access": "https://moark.com/docs/FAQ"
     },
-    "verified_on": "2026-12-09"
+    "verified_on": "2026-12-14"
   },
   {
     "id": "xfyun-maas",
@@ -600,7 +601,7 @@
       "grok-4.5:free",
       "grok-4.6:free",
       "grok-4.7:free",
-      "gpt-6.1-sol:free"
+      "gpt-6.2-sol:free"
     ],
     "base_url": "https://api.exosai.tech/v1",
     "access": "OpenAI-compatible. Sign up and create an API key. Free routes require no top-up, but account, key, and model rate limits apply.",
@@ -610,7 +611,7 @@
       "Rate limits": "https://docs.exosai.tech/rate-limits",
       "Public catalog": "https://api.exosai.tech/v1/catalog"
     },
-    "verified_on": "2026-12-12",
+    "verified_on": "2026-12-14",
     "use_live_examples": true
   },
   {
@@ -1018,21 +1019,22 @@
     "id": "hasa-open",
     "name": "HASA Open (South Korea)",
     "group": "evaluation",
-    "offer": "The free Development tier allows 500 successful general calls per key per day, 10 requests per minute, and one in-flight request. The account-wide ceiling is 20 million tokens per day. Daily quotas reset at midnight Korea Standard Time.",
+    "offer": "The Development tier is free and keeps account limits of 20 million tokens per day, 10 requests per minute, and one in-flight request. Starting January 1, 2027 Korea Standard Time, the published ceiling is 300 successful general calls per Development key per day and 500 for institutional Pilot keys. Existing limits may apply until then. Successful-call quotas reset at midnight Korea Standard Time.",
     "models": [
       "midm-2.0-base",
       "solar-open-100b",
       "exaone-4.0-32b"
     ],
     "base_url": "https://open.hasa.re.kr/v1",
-    "access": "OpenAI-compatible. Register as an individual and generate a Development key for integration and testing. The public catalog lists the example IDs. Check availability for your key.",
+    "access": "OpenAI-compatible. Register, verify your email and obtain a Development key for integration and testing. Institutional users can obtain a separate Pilot key with different limits. Both free key types exclude customer-facing production. Check which catalog models are available to your key.",
     "sources": {
       "Account tiers and quotas": "https://open.hasa.re.kr/docs/accounts",
       "OpenAI-compatible API guide": "https://open.hasa.re.kr/docs/api",
       "Public model catalog": "https://open.hasa.re.kr/v1/models",
-      "Model card": "https://open.hasa.re.kr/models/midm-2.0-base"
+      "Model card": "https://open.hasa.re.kr/models/midm-2.0-base",
+      "Use restrictions and start date for call limits": "https://open.hasa.re.kr/guide"
     },
-    "verified_on": "2026-12-07"
+    "verified_on": "2026-12-14"
   },
   {
     "id": "kenari",
@@ -1299,7 +1301,7 @@
     "id": "bunyan",
     "name": "Bunyan (Saudi Arabia)",
     "group": "evaluation",
-    "offer": "The provider advertises a 14-day free trial with USD 30 in credits for tokens and APIs. Riyadh is the currently advertised live region. Check the onboarding form for current eligibility and payment verification requirements.",
+    "offer": "The provider advertises a 14-day free trial with USD 30 in credits for tokens and APIs. Riyadh and Dammam are listed as live regions. Check the onboarding form for eligibility and payment verification requirements.",
     "models": [
       "global/glm-5.3-flash"
     ],
@@ -1309,7 +1311,7 @@
       "Trial and live region": "https://bunyan.ai/",
       "Production API and model ID": "https://wiki.bunyan.ai/deploying-ai-models/llm-endpoints/"
     },
-    "verified_on": "2026-12-07"
+    "verified_on": "2026-12-14"
   },
   {
     "id": "sea-lion",
@@ -1325,25 +1327,6 @@
       "Free API and rate limit": "https://sea-lion.ai/try-sea-lion/",
       "Key setup and chat model example": "https://docs.sea-lion.ai/guides/inferencing/api",
       "Trial key purpose": "https://sea-lion.ai/blog/announcing-sea-lion-v5-our-largest-model-frontier-level-performance-and-open/"
-    },
-    "verified_on": "2026-12-07"
-  },
-  {
-    "id": "alapi-deep",
-    "name": "DEEP.SA alAPI (Saudi Arabia)",
-    "group": "evaluation",
-    "offer": "The live Starter offer includes seven free days, 60 requests per minute, and one concurrent request. It covers Saudi-hosted and global model catalogs. The plan does not publish a trial-specific token allowance.",
-    "models": [
-      "qwen/qwen3.8-27b",
-      "gpt-oss-120b",
-      "llama-3.3-70b"
-    ],
-    "base_url": "https://alapi.deep.sa/v1",
-    "access": "OpenAI-compatible. Registration is limited to Saudi Arabia and requires a Saudi mobile number with SMS verification and an email address. Create an API key. The Starter trial requires no payment card.",
-    "sources": {
-      "Current Starter trial and example models": "https://alapi.deep.sa/pricing",
-      "Saudi signup requirements": "https://alapi.deep.sa/signup",
-      "API setup": "https://alapi.deep.sa/"
     },
     "verified_on": "2026-12-07"
   },
@@ -1428,18 +1411,19 @@
     "id": "fikra-api",
     "name": "Fikra API (Kenya)",
     "group": "recurring",
-    "offer": "The ongoing tier replaces the former three-day trial. Each account can use `qwen3.8-27b-free` for 200 requests and 2 million tokens per day, with a 1-million-token context window. The account allowance and shared free pool reset at 00:00 UTC. A card is needed only for a paid model or plan.",
+    "offer": "The developer guide and machine-readable price table describe 200 requests and 2 million tokens per day for the card-free Qwen route. The current promotion page describes DeepSeek in Fikra Code as its only free offer. Current public sources disagree on access to free models through a general API key.",
     "models": [
       "qwen3.8-27b-free"
     ],
     "base_url": "https://api.fikraapi.co.ke/v1",
-    "access": "OpenAI-compatible. Sign up with an email address and create an API key from the dashboard. The free model ID is not listed on the unauthenticated model endpoint.",
+    "access": "OpenAI-compatible. The developer guide describes email signup and dashboard API keys. The unauthenticated model list omits both free IDs. General API availability is unconfirmed.",
     "sources": {
-      "Free AI API": "https://fikraapi.co.ke/free-deepseek-api",
+      "Free AI API": "https://docs.fikraapi.co.ke/models/qwen3.8-27b-free",
       "Price table": "https://fikraapi.co.ke/pricing.md",
       "Documentation": "https://docs.fikraapi.co.ke/",
       "Model catalog": "https://api.fikraapi.co.ke/v1/models",
-      "Free-tier change log": "https://fikraapi.co.ke/changelog"
+      "Free-tier change log": "https://fikraapi.co.ke/changelog",
+      "Current promotion and access restrictions": "https://fikraapi.co.ke/free-deepseek-api"
     },
     "verified_on": "2026-12-11"
   },
@@ -1712,7 +1696,7 @@
       "Generate text": "https://docs.subq.ai/using-the-api/generate-text/",
       "Rate limits": "https://docs.subq.ai/markdown/using-the-api/rate-limits.md"
     },
-    "verified_on": "2026-12-13",
+    "verified_on": "2026-12-14",
     "expires_at": "2026-12-14T08:00:00Z"
   },
   {
@@ -2055,7 +2039,7 @@
       "Billing setup": "https://dev.meta.ai/help/billing/set-up-billing",
       "Geographic restrictions": "https://dev.meta.ai/legal/geographic-use-policy"
     },
-    "verified_on": "2026-12-13",
+    "verified_on": "2026-12-14",
     "expires_at": "2026-12-16T00:00:00-08:00"
   },
   {
@@ -2127,7 +2111,7 @@
       "Card-free signup and API setup": "https://aihub.jk.hk/",
       "API documentation": "https://aihub.jk.hk/docs"
     },
-    "verified_on": "2026-12-13",
+    "verified_on": "2026-12-14",
     "expires_at": "2026-12-21T01:11:14+08:00"
   },
   {
@@ -2521,5 +2505,278 @@
       "Public API model catalog": "https://api.ark-labs.cloud/api/v1/models"
     },
     "verified_on": "2026-12-13"
+  },
+  {
+    "id": "qwen-ai-platform",
+    "name": "Qwen AI Platform (China)",
+    "group": "evaluation",
+    "offer": "First-time verified users receive separate real-time inference allowances on eligible models, typically 1 million tokens per model and usually valid for 90 days. The Qwen4-Max documentation confirms a 1 million-token allowance. When a quota expires or runs out, usage becomes metered unless the account enables the stop-at-quota setting for the model. That setting is off by default.",
+    "models": [
+      "qwen4-max"
+    ],
+    "base_url": "https://maas.qianwenaiapi.com/compatible-mode/v1",
+    "access": "OpenAI-compatible for Chat Completions. Use an Alibaba Cloud account, complete real-name verification, activate Qwen AI Platform and create a platform API key. The documented free quota path requires no Token Plan subscription. Check the account's eligibility panel for the granted models and remaining allowance.",
+    "sources": {
+      "Free quota, validity and billing controls": "https://platform.qianwenai.com/docs/resources/free-quota",
+      "Qwen4-Max quota and exact model ID": "https://platform.qianwenai.com/docs/developer-guides/getting-started/latest-model",
+      "API key and endpoint": "https://platform.qianwenai.com/docs/api-reference/preparation/api-key",
+      "Account activation and verification": "https://platform.qianwenai.com/docs/api-reference/preparation/error-messages"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "moss-api",
+    "name": "MOSS API (China)",
+    "group": "promotion",
+    "offer": "Two MOSS-VL visual understanding models and MOSS-Live 1.1 are listed at zero credits for a limited period with no published end date. The MOSS-VL models return text and share limits of 70 requests per minute and 30,000 per day with other eligible APIs. Their individual concurrency limits are four Responses requests and one realtime vision session. MOSS-Live 1.1 returns speech and text and allows up to three connections per user.",
+    "models": [
+      "moss-vl-1.0",
+      "moss-vl-realtime-1.0",
+      "moss-live-1.1"
+    ],
+    "base_url": "https://api.mosi.cn/v1",
+    "access": "Sign in to MOSS and create an API key. Use the Responses API for MOSS-VL 1.0, or the documented realtime WebSocket at wss://api.mosi.cn/v1/realtime for the other two models. The reviewed API pages do not specify a card requirement or a list of eligible countries. Check the console for current availability.",
+    "sources": {
+      "Model catalog and free pricing": "https://platform.moss.cn/docs/models",
+      "Vision Responses model and quotas": "https://platform.moss.cn/docs/models/moss-vl-1.0",
+      "Realtime vision model and quotas": "https://platform.moss.cn/docs/models/moss-vl-realtime-1.0",
+      "Realtime voice and video pricing and quotas": "https://platform.moss.cn/docs/models/moss-live-1.1",
+      "API key and base URL": "https://platform.moss.cn/docs/getting-started/quickstart",
+      "Realtime WebSocket": "https://platform.moss.cn/docs/reference/moss-live/"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "vaaya",
+    "name": "Vaaya (India)",
+    "group": "recurring",
+    "offer": "Eligible accounts receive 200,000 tokens per day across four listed text models, with a 30-request-per-minute limit. The allowance resets at midnight India Standard Time. Free requests above the allowance return HTTP 429. The provider has no published program end date and offers the free models without an uptime commitment.",
+    "models": [
+      "vaaya/free",
+      "openai/gpt-oss-120b:free",
+      "deepseek/deepseek-v4-flash:free",
+      "google/gemma-4-26b-a4b-it:free",
+      "openai/gpt-oss-20b:free"
+    ],
+    "base_url": "https://vaaya.ai/api/llm/v1",
+    "access": "OpenAI-compatible Chat Completions. Sign in to Vaaya and connect a GitHub account at least 90 days old. One free allowance per GitHub account. No card or top-up is required for the free routes. Free models are unavailable in mainland China. The same key can access separately metered models if the account is funded and a paid model is explicitly selected.",
+    "sources": {
+      "Free allowance, eligibility and model IDs": "https://vaaya.ai/free-llm-api",
+      "India terms and region limits": "https://vaaya.ai/india/terms",
+      "Public model catalog": "https://vaaya.ai/api/llm/v1/models",
+      "OpenAI SDK setup": "https://vaaya.ai/docs/reference/quickstart"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "scnet-maas",
+    "name": "SCNet Supercomputing Internet MaaS (China)",
+    "group": "promotion",
+    "offer": "The MaaS campaign offers newly registered accounts 10 million tokens, with GLM-5.3-Flash listed as the initial model. One grant per account, while stock lasts. Claim by December 31, 2026 at 23:59 China Standard Time. Tokens expire 30 days after receipt. The model may vary with supply. Usage beyond an applicable allowance is metered against the cash balance.",
+    "models": [
+      "GLM-5.3-Flash"
+    ],
+    "base_url": "https://api.scnet.cn/api/llm/v1",
+    "access": "OpenAI-compatible. Register, verify your identity and claim the grant on the MaaS campaign page. The free grant terms do not list a purchase or payment card. Create a general model API key and confirm your credited model and balance in the console.",
+    "sources": {
+      "New-user grant and claim deadline": "https://www.scnet.cn/home/subject/maas/index.html",
+      "Credit usage and billing after exhaustion": "https://www.scnet.cn/help/docs/mainsite/maas/tutorial/billing.html",
+      "Model ID": "https://www.scnet.cn/help/docs/mainsite/maas/plans/token-plan.html",
+      "API setup and endpoint": "https://www.scnet.cn/help/docs/mainsite/maas/tutorial/quickstart.html",
+      "Identity verification": "https://www.scnet.cn/help/docs/mainsite/console/faq/"
+    },
+    "verified_on": "2026-12-14",
+    "expires_at": "2026-12-31T23:59:00+08:00"
+  },
+  {
+    "id": "modelbest",
+    "name": "ModelBest MiniCPM API (China)",
+    "group": "promotion",
+    "offer": "The official model price table marks both input and output as temporarily free for two MiniCPM-V 4.7 models. Both accept text, image and video and generate text. The table does not publish an end date or a token allowance for these routes.",
+    "models": [
+      "MiniCPM-V-4.7-1B",
+      "MiniCPM-V-4.7-35B-A3B"
+    ],
+    "base_url": "https://api.modelbest.cn/v1",
+    "access": "OpenAI-compatible. Sign in to the ModelBest console and create a project API key. The reviewed public API and pricing pages do not state a card requirement or publish eligible signup countries. Check model availability and pricing in the console before using a route.",
+    "sources": {
+      "Exact model IDs and limited-time pricing": "https://platform.modelbest.cn/console/docs/models",
+      "OpenAI API base URL and API key setup": "https://platform.modelbest.cn/console/",
+      "Official MiniCPM project and hosted API": "https://github.com/OpenBMB/MiniCPM/blob/main/README-cn.md"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "ctyun-xingchen-tokenhub",
+    "name": "CTyun Xingchen TokenHub (China)",
+    "group": "evaluation",
+    "offer": "Eligible models include 500,000 free real-time inference tokens per model for 14 days. One pack per model can be claimed by the primary account through a CNY 0 order. Activate the pack before enabling that model. With pay-as-you-go disabled, service stops when the pack expires or runs out. Funded or metered accounts should enable the stop-on-exhaustion setting to prevent fallback to metered usage.",
+    "models": [],
+    "base_url": "https://ai.ctaigw.cn/v1",
+    "access": "OpenAI-compatible. Complete individual or enterprise identity verification, then use the primary account to claim and activate a pack in the Online Inference console. The official claim flow uses a CNY 0 checkout and permits free-pack-only operation without pay-as-you-go. The public docs show no card requirement. The console provides the current eligible models, exact IDs, and API key setup.",
+    "sources": {
+      "Free pack claim, validity and automatic stop": "https://www.ctyun.cn/document/11061839/11100599",
+      "500,000-token model offer": "https://www.ctyun.cn/document/11061839/11097250",
+      "Identity verification and API key setup": "https://www.ctyun.cn/document/11061839/11062271",
+      "Model details and OpenAI endpoint": "https://www.ctyun.cn/document/11061839/11062355"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "geb-ai",
+    "name": "Geb AI (Canada)",
+    "group": "recurring",
+    "offer": "The Free plan includes 500 successful developer API calls per UTC calendar month, shared across the account's keys, with a burst limit of 120 requests per minute. The API returns HTTP 429 when the quota is exhausted. The quota is request-based, with no per-token charge. The single hosted Geb model supports Egyptian and Modern Standard Arabic, English, and French.",
+    "models": [
+      "geb"
+    ],
+    "base_url": "https://api.gebai.ca/v2",
+    "access": "OpenAI-compatible Chat Completions. Eligible adults sign up and create a key in Profile. The provider's examples use `geb` as the request model value. The service is unavailable in the EEA, the United Kingdom, Switzerland, and Israel. The Netherlands is an exception to the EEA restriction. The developer guide does not specify card requirements for Free accounts.",
+    "sources": {
+      "Free API quota, base URL, and chat examples": "https://gebai.ca/developers",
+      "Regional availability": "https://gebai.ca/faq",
+      "Account and API terms": "https://gebai.ca/terms",
+      "Operator and data handling": "https://gebai.ca/privacy"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "broadnet-inference",
+    "name": "BroadNet Inference",
+    "group": "evaluation",
+    "offer": "Eligible new accounts receive USD 5 in shared pay-as-you-go or hourly-key credit. The grant covers the documented Gemma chat route, billed against the grant at USD 0.10 input and USD 0.22 output per million tokens. The starter allowance has a 30 requests-per-minute limit. A signup credit can be issued once per IP address or IPv6 /64 every 30 days. The provider does not state when granted credit expires.",
+    "models": [
+      "broadnet/gemma-4-26b-a4b"
+    ],
+    "base_url": "https://inference.broadnet.ai/v1",
+    "access": "OpenAI-compatible. Sign up with Google or an email link and create a pay-as-you-go key. No payment card or top-up is needed for the signup grant. The Acceptable Use Policy requires users to be at least 18 and eligible under applicable law and sanctions. DeepSeek, GLM, and Qwen chat routes require separate funding.",
+    "sources": {
+      "Signup credit and model pricing": "https://inference.broadnet.ai/pricing",
+      "API models, signup limits and requirements": "https://inference.broadnet.ai/docs",
+      "Machine-readable pricing and model eligibility": "https://inference.broadnet.ai/pricing.json",
+      "Signup and card requirements": "https://inference.broadnet.ai/",
+      "Age and jurisdiction requirements": "https://www.broadnet.ai/aup"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "fimaw",
+    "name": "Fimaw AI Gateway",
+    "group": "recurring",
+    "offer": "The general Free plan includes 1,000 API requests and 250,000 tokens per calendar month, one seat, and two API keys. The catalog lists zero input and output prices for the three hosted Fimaw 1.5 models. The gateway documents HTTP 429 when plan limits are reached. Optional web search can incur a separate per-request fee.",
+    "models": [
+      "Fimaw-1.5-Flash",
+      "Fimaw-1.5-Lite",
+      "Fimaw-1.5-Pro"
+    ],
+    "base_url": "https://fimaw.com/v1",
+    "access": "OpenAI- and Anthropic-compatible. Create a free Fimaw account and an API key in the dashboard. The Free plan requires no payment card. Fimaw advertises its hosted workspace worldwide and does not publish a separate country list for the API.",
+    "sources": {
+      "Free plan and monthly allowances": "https://fimaw.com/pricing",
+      "Model IDs, prices and Free availability": "https://fimaw.com/providers",
+      "API base, model codes and search fees": "https://fimaw.com/api",
+      "Calendar-month limits": "https://fimaw.com/docs/platform/ai-gateway",
+      "Card-free signup and availability": "https://fimaw.com/"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "crowllm",
+    "name": "CrowLLM",
+    "group": "recurring",
+    "offer": "The free account can use a rotating set of models at zero input and output prices. Account-level request caps apply. CrowLLM does not publish a fixed cap or end date in the public free plan description. Check current pricing for the exact model, including IDs ending in :free.",
+    "models": [
+      "jais-3-mova-36b-a4b:free",
+      "k2-horizon-375b-a23b:free",
+      "laguna-xs-2.1:free",
+      "typhoon-v2.5-30b-a3b-instruct"
+    ],
+    "base_url": "https://crowllm.com/v1",
+    "access": "OpenAI-compatible. Create an account with email and issue an API key. The documented free routes require no card or purchase. Trade restrictions and upstream eligibility rules apply. Jais supports Arabic and English, and Typhoon is optimized for Thai.",
+    "sources": {
+      "Free signup, access and API documentation": "https://crowllm.com/llms.txt",
+      "Public model IDs": "https://crowllm.com/v1/models",
+      "Live plan groups and prices": "https://crowllm.com/api/pricing",
+      "Jais zero-price model and API example": "https://crowllm.com/models/jais-3-mova-36b-a4b:free/llms.txt",
+      "Typhoon zero-price model and API example": "https://crowllm.com/models/typhoon-v2.5-30b-a3b-instruct/llms.txt",
+      "Terms and geographic restrictions": "https://crowllm.com/legal/terms-of-service.pdf"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "goethe-ai-toollab",
+    "name": "Goethe University AI-ToolLab (Germany)",
+    "group": "evaluation",
+    "offer": "Eligible Goethe University employees can use locally hosted text models and selected GWDG/KissKI models free for experimentation under fair use. Numeric rate limits and an offer end date are unpublished. Azure OpenAI models are unavailable through the API.",
+    "models": [
+      "llama3.1:8b",
+      "gpt-oss:20b",
+      "gemma3:12b"
+    ],
+    "base_url": "https://litellm.s.studiumdigitale.uni-frankfurt.de/v1",
+    "access": "OpenAI-compatible. Use a valid university HRZ account, complete the AI training, and submit the Moodle badge and HRZ username to the ToolLab. Approved applicants receive an individual API key. German campus and GWDG infrastructure serve the free models. Confirm model availability through the authenticated catalog.",
+    "sources": {
+      "Current free scope, application and endpoint": "https://gki.studiumdigitale.uni-frankfurt.de/ai-toollab/llm-api-access/",
+      "English eligibility and local model examples": "https://gki.studiumdigitale.uni-frankfurt.de/ai-toollab-2-0/ai-toollab-llm-api-access/?lang=en",
+      "Access terms and data handling": "https://gki.studiumdigitale.uni-frankfurt.de/ai-toollab-llm-api-access-nutzungs-und-datenschutzbedingungen/"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "gwdg-chat-ai",
+    "name": "GWDG Chat AI / SAIA (Germany)",
+    "group": "evaluation",
+    "offer": "Chat AI Free provides one API key per person for testing and evaluation with selected open-weight models hosted in Göttingen. The API documents new-account limits of 1 request per second, 400 per hour, and 800 per day. Model access is best-effort and depends on the account. No offer end date is published.",
+    "models": [
+      "meta-llama-3.1-8b-instruct",
+      "eurollm-22b-instruct-2512",
+      "qwen3-coder-next"
+    ],
+    "base_url": "https://chat-ai.academiccloud.de/v1",
+    "access": "OpenAI-compatible. Sign in with an Academic ID and valid email and request a SAIA API key. The provider offers free individual access without an additional paid contract. Check which model IDs are available to your key. Public applications and commercial external models have separately documented paid options.",
+    "sources": {
+      "Free eligibility and API key allowance": "https://docs.ai.gwdg.de/en/procurement/chatai_free/",
+      "API base URL, model IDs and request limits": "https://docs.ai.gwdg.de/en/services/saia/technical/api/basics/",
+      "Key request and API documentation": "https://docs.hpc.gwdg.de/services/saia/index.html",
+      "Institutional and production terms": "https://docs.ai.gwdg.de/en/services/chat-ai/procurement/"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "dinum-albert",
+    "name": "DINUM Albert API (France)",
+    "group": "evaluation",
+    "offer": "The Experimentation tier offers zero-price input and output for eligible French state civil servants. GPT-OSS 120B is limited to 10 requests per minute, 1,000 per day, 128,000 tokens per minute and 1,280,000 tokens per day. Other models have their own caps. No offer end date is published.",
+    "models": [
+      "gpt-oss-120b",
+      "ministral-3-8b-instruct-2512"
+    ],
+    "base_url": "https://albert.api.etalab.gouv.fr/v1",
+    "access": "OpenAI-compatible. Use the government account workflow to sign in and create an Albert API key. The published eligibility is for French state public-service personnel. Production and partner access have their own approval or funding conditions.",
+    "sources": {
+      "Experimentation eligibility, pricing and limits": "https://ia.numerique.gouv.fr/outils-ia/albert-api/tarifs-et-limites/",
+      "API reference and base URL": "https://albert.api.etalab.gouv.fr/reference",
+      "Model IDs and aliases": "https://guides.ia.numerique.gouv.fr/albert-api/modeles/available-models",
+      "Operator and service scope": "https://ia.numerique.gouv.fr/outils-ia/albert-api/"
+    },
+    "verified_on": "2026-12-14"
+  },
+  {
+    "id": "edinburgh-elm",
+    "name": "University of Edinburgh ELM (United Kingdom)",
+    "group": "evaluation",
+    "offer": "The University of Edinburgh provides access to ELM for staff and students. Its course materials identify four university-hosted models as free and document the exact EuroLLM API example. The reviewed pages do not publish a numeric free-model quota or an offer end date.",
+    "models": [
+      "utter-project/EuroLLM-22B-Instruct-2512"
+    ],
+    "base_url": "https://elm.edina.ac.uk/api/v1",
+    "access": "OpenAI-compatible. Sign in with an eligible University of Edinburgh account, accept the university's terms, and request an ELM API key with the intended academic or institutional use. Use the university-hosted models marked free. Other models can be subject to separate budget controls.",
+    "sources": {
+      "Eligibility and API key access": "https://information-services.ed.ac.uk/computing/comms-and-collab/elm/elm-competence-centre/introduction-to-elm",
+      "Course guidance for free models and the API": "https://opencourse.inf.ed.ac.uk/sites/default/files/https/opencourse.inf.ed.ac.uk/mls/2026/week4coursework-combined.pdf#page=23",
+      "EuroLLM model ID and base URL": "https://github.com/ed-aisys/edin-mls-26-autumn/blob/main/rag/.env.example",
+      "University API Proxy announcement": "https://blogs.ed.ac.uk/elmaihub/2026/11/30/beyond-the-chatbot-how-university-teams-are-innovating-with-elm-api-keys/"
+    },
+    "verified_on": "2026-12-14"
   }
 ]

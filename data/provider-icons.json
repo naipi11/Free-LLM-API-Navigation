@@ -279,10 +279,6 @@
     "file": "sea-lion.png",
     "source": "https://sea-lion.ai/wp-content/uploads/2024/08/purple_sealion-64x64-1.png"
   },
-  "alapi-deep": {
-    "file": "alapi-deep.png",
-    "source": "https://alapi.deep.sa/favicon.ico"
-  },
   "wekoya-bridge": {
     "file": "wekoya-bridge.png",
     "source": "https://bridge.wekoya.tech/apple-touch-icon.png"
@@ -294,5 +290,9 @@
   "edgeone-makers": {
     "file": "tencent-tokenhub.png",
     "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/tencentcloud-color.png"
+  },
+  "qwen-ai-platform": {
+    "file": "alibaba-cn.png",
+    "source": "https://cdn.jsdelivr.net/npm/@lobehub/icons-static-png@2.13.0/light/bailian-color.png"
   }
 }

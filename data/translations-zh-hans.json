@@ -314,11 +314,12 @@
     },
     "moark": {
       "name": "Moark",
-      "offer": "默认的免费试用 access token 无需购买资源，并受每日限额约束。账户控制台会显示可用于评估的模型。",
-      "access": "兼容 OpenAI。注册并选择免费试用 access token。",
+      "offer": "默认免费体验访问令牌可对精选模型每天调用 100 次，无需购买资源。该令牌限体验使用，当前适用模型以模型广场为准。",
+      "access": "兼容 OpenAI。注册后选择平台默认的免费体验访问令牌。常规 Serverless API 访问需购买全模型资源包，标记为免费的模型也适用该要求。",
       "sources": {
         "Access tokens and free eligibility": "Access token 与免费资格",
-        "Setup instructions": "设置说明"
+        "Setup instructions": "设置说明",
+        "Daily trial quota and production access": "每日体验额度与正式接入要求"
       }
     },
     "xfyun-maas": {
@@ -570,13 +571,14 @@
     },
     "hasa-open": {
       "name": "HASA Open（韩国）",
-      "offer": "免费 Development tier 允许 500 successful general calls per key per day、10 requests per minute，以及 one in-flight request。账户范围的每日上限为 20 million tokens per day。每日配额在 Korea Standard Time 午夜重置。",
-      "access": "OpenAI-compatible。以个人身份注册，并生成用于集成和测试的 Development key。公开目录列出示例 ID。请检查你的 key 可用性。",
+      "offer": "开发档免费，账号限额仍为每日 2,000 万 token、每分钟 10 次请求和 1 个并发请求。从韩国标准时间 2027 年 1 月 1 日起，每枚开发密钥每日最多 300 次成功的通用调用，机构试点密钥每日最多 500 次。此前平台可能仍采用现有限额。成功调用额度在韩国标准时间午夜重置。",
+      "access": "兼容 OpenAI。注册并验证邮箱，领取开发密钥用于接入和测试。机构用户可领取有独立限额的试点密钥。两类免费密钥均不适用于面向客户的生产服务。账号可用模型以密钥权限为准。",
       "sources": {
         "Account tiers and quotas": "账户层级与配额",
         "OpenAI-compatible API guide": "OpenAI-compatible API 指南",
         "Public model catalog": "公开模型目录",
-        "Model card": "模型卡片"
+        "Model card": "模型卡片",
+        "Use restrictions and start date for call limits": "用途限制与调用次数新规生效日"
       }
     },
     "kenari": {
@@ -732,7 +734,7 @@
     },
     "bunyan": {
       "name": "Bunyan（沙特阿拉伯）",
-      "offer": "提供商宣传提供 14-day free trial，其中包含可用于 tokens 和 APIs 的 USD 30 in credits。Riyadh 是目前宣传的上线区域。请查看入门表单，了解当前资格和付款验证要求。",
+      "offer": "平台公布 14 天免费试用，提供 30 美元额度，可用于模型 token 和 API。官网列出利雅得和达曼两个已上线地区。申请资格及支付验证要求以入门表单为准。",
       "access": "OpenAI-compatible。通过提供商的入门表单申请 API key。使用 production inference base URL，并检查你被分配的模型访问权限。",
       "sources": {
         "Trial and live region": "试用与上线区域",
@@ -747,16 +749,6 @@
         "Free API and rate limit": "免费 API 与速率限制",
         "Key setup and chat model example": "密钥设置与聊天模型示例",
         "Trial key purpose": "试用密钥用途"
-      }
-    },
-    "alapi-deep": {
-      "name": "DEEP.SA alAPI（沙特阿拉伯）",
-      "offer": "当前生效的 Starter offer 包含 seven free days、60 requests per minute 和 one concurrent request。它涵盖 Saudi-hosted 和全球模型目录。该 plan 未公布试用专属的 token allowance。",
-      "access": "OpenAI-compatible。注册仅限沙特阿拉伯，并要求使用带 SMS 验证的沙特手机号码和电子邮件地址。创建 API key。Starter trial 无需支付卡。",
-      "sources": {
-        "Current Starter trial and example models": "当前 Starter 试用与示例模型",
-        "Saudi signup requirements": "沙特注册要求",
-        "API setup": "API 设置"
       }
     },
     "wekoya-bridge": {
@@ -804,14 +796,15 @@
     },
     "fikra-api": {
       "name": "Fikra API（肯尼亚）",
-      "offer": "长期免费档已取代三天试用。每账户每天可免费调用 `qwen3.8-27b-free` 200 次、共 200 万 token，上下文窗口为 100 万 token。账户额度和共享免费池均在 UTC 零点重置。仅在选择付费模型或套餐时需要绑卡。",
-      "access": "兼容 OpenAI。使用邮箱注册并在控制面板创建 API key。免费模型 ID 不出现在无需认证的模型接口中。",
+      "offer": "开发文档和机器可读价格表列出免绑卡的 Qwen 路由，每天 200 次请求、200 万 token。当前活动页则称仅 Fikra Code 客户端中的 DeepSeek 免费。关于普通 API 密钥能否访问免费模型，官方公开资料存在冲突。",
+      "access": "兼容 OpenAI。开发文档说明可用邮箱注册并在控制台创建 API 密钥。匿名模型目录两个免费 ID 均未列出，普通 API 密钥能否调用仍待核实。",
       "sources": {
-        "Free AI API": "免费 AI API",
+        "Free AI API": "Qwen 免费模型文档",
         "Price table": "价格表",
         "Documentation": "文档",
         "Model catalog": "模型目录",
-        "Free-tier change log": "免费档更新记录"
+        "Free-tier change log": "免费档更新记录",
+        "Current promotion and access restrictions": "当前活动与访问限制"
       }
     },
     "fanar": {
@@ -1435,6 +1428,165 @@
         "EU hosting and signup": "欧盟部署与注册",
         "Bielik model documentation": "Bielik 模型文档",
         "Public API model catalog": "公开 API 模型目录"
+      }
+    },
+    "qwen-ai-platform": {
+      "name": "千问 AI 平台（中国）",
+      "offer": "首次开通且完成实名认证的用户可获得符合条件模型的独立实时推理额度，通常每个模型 100 万 token，有效期通常为 90 天。Qwen4-Max 文档明确提供 100 万 token。额度到期或用完后将按量计费，可提前打开对应模型的额度用尽即停开关。该开关默认关闭。",
+      "access": "聊天补全接口兼容 OpenAI。使用阿里云账户完成实名认证、开通千问 AI 平台并创建平台 API 密钥。文档所列免费额度无需订阅 Token Plan。具体已获额度的模型和剩余额度以账号权益页为准。",
+      "sources": {
+        "Free quota, validity and billing controls": "免费额度、有效期及计费控制",
+        "Qwen4-Max quota and exact model ID": "Qwen4-Max 免费额度与模型 ID",
+        "API key and endpoint": "API 密钥与接入地址",
+        "Account activation and verification": "平台开通与实名认证"
+      }
+    },
+    "moss-api": {
+      "name": "MOSS 开放平台（中国）",
+      "offer": "两款 MOSS-VL 视觉理解模型与 MOSS-Live 1.1 限时零积分，官方未公布截止日期。两款 MOSS-VL 都输出文本，与适用接口共享每分钟 70 次、每天 30,000 次的限额，分别支持 4 个并发 Responses 请求和 1 个实时视觉会话。MOSS-Live 1.1 输出语音和文本，每位用户最多可保持 3 个连接。",
+      "access": "登录 MOSS 后创建 API 密钥。MOSS-VL 1.0 使用 Responses API，其余两款使用文档所列实时 WebSocket wss://api.mosi.cn/v1/realtime。所查 API 文档未注明绑卡要求或开放国家名单，当前可用性以控制台为准。",
+      "sources": {
+        "Model catalog and free pricing": "模型目录与免费计价",
+        "Vision Responses model and quotas": "视觉 Responses 模型与限额",
+        "Realtime vision model and quotas": "实时视觉模型与限额",
+        "Realtime voice and video pricing and quotas": "实时音视频计价与限额",
+        "API key and base URL": "API 密钥与接入地址",
+        "Realtime WebSocket": "实时 WebSocket 接口"
+      }
+    },
+    "vaaya": {
+      "name": "Vaaya（印度）",
+      "offer": "符合资格的账号可在四款文本模型间共享每日 20 万 token，每分钟最多 30 次请求，额度在印度标准时间午夜重置。免费请求超过限额会返回 HTTP 429。官方未公布免费计划截止日期，也未承诺免费模型的可用率。",
+      "access": "兼容 OpenAI 聊天补全接口。登录 Vaaya 后关联注册满 90 天的 GitHub 账号。每个 GitHub 账号仅可领取一份免费额度。免费线路无需绑卡或充值，中国大陆无法使用免费模型。账号充值后，明确选用付费模型时同一密钥也可调用按量计费线路。",
+      "sources": {
+        "Free allowance, eligibility and model IDs": "免费额度、领取条件与模型 ID",
+        "India terms and region limits": "印度站条款和地区限制",
+        "Public model catalog": "公开模型目录",
+        "OpenAI SDK setup": "OpenAI SDK 接入"
+      }
+    },
+    "scnet-maas": {
+      "name": "国家超算互联网 MaaS（中国）",
+      "offer": "MaaS 活动向新注册账号赠送 1,000 万 token，目前活动页列出的模型为 GLM-5.3-Flash。每个账号限领一次，数量有限。领取截止于北京时间 2026 年 12 月 31 日 23:59，额度到账后 30 天有效，实际发放模型可能随供应变化。超出适用额度后按量从账户现金余额扣费。",
+      "access": "兼容 OpenAI。注册、完成实名认证后，在 MaaS 活动页领取。免费赠送条款未列购买或绑卡要求。创建通用模型 API 密钥，并在控制台确认实际到账的模型及余额。",
+      "sources": {
+        "New-user grant and claim deadline": "新客赠送额度和领取截止日期",
+        "Credit usage and billing after exhaustion": "额度抵扣和用尽后的计费",
+        "Model ID": "模型 ID",
+        "API setup and endpoint": "API 接入与地址",
+        "Identity verification": "实名认证"
+      }
+    },
+    "modelbest": {
+      "name": "面壁智能 MiniCPM API（中国）",
+      "offer": "官方模型价格表显示，两款 MiniCPM-V 4.7 的输入及输出均限时免费。两款模型接受文本、图片和视频输入并生成文本。价格表未公布这些线路的截止日期和 token 额度。",
+      "access": "兼容 OpenAI。登录面壁智能控制台并创建项目 API 密钥。此次查阅的公开 API 和价格页面未说明是否需绑卡，也未公布可注册的国家名单。调用前请在控制台查看模型可用性和当前价格。",
+      "sources": {
+        "Exact model IDs and limited-time pricing": "准确模型 ID 与限时价格",
+        "OpenAI API base URL and API key setup": "OpenAI API 地址和密钥设置",
+        "Official MiniCPM project and hosted API": "MiniCPM 官方项目与托管 API"
+      }
+    },
+    "ctyun-xingchen-tokenhub": {
+      "name": "天翼云星辰 TokenHub（中国）",
+      "offer": "符合条件的模型可获每模型 50 万 token 免费实时推理额度，有效期 14 天。每个主账号可为每个符合条件的模型按 0 元订单领取一次，激活量包后开启模型。未开通按量付费时，额度用尽或到期后服务停止。已开通按量付费的用户可设置用尽或到期自动停用，避免转按量计费。",
+      "access": "兼容 OpenAI。完成个人实名认证或企业认证，用主账号在在线推理控制台领取并激活量包。官方流程为 0 元下单，支持仅使用免费量包而无需开通按量付费。公开文档未列绑卡要求。当前可领取模型、准确的模型 ID 和 API 密钥配置以控制台为准。",
+      "sources": {
+        "Free pack claim, validity and automatic stop": "免费量包领取、有效期和自动停用",
+        "500,000-token model offer": "每模型 50 万 token 活动说明",
+        "Identity verification and API key setup": "实名认证和 API 密钥配置",
+        "Model details and OpenAI endpoint": "模型详情和 OpenAI 接口地址"
+      }
+    },
+    "geb-ai": {
+      "name": "Geb AI（加拿大）",
+      "offer": "免费档每个 UTC 自然月可成功调用开发者 API 500 次，同一账号的 API 密钥共享额度，突发流量上限每分钟 120 次。额度耗尽时返回 HTTP 429。按请求计量，无按 token 费用。托管的 Geb 模型支持埃及阿拉伯语、现代标准阿拉伯语、英语和法语。",
+      "access": "聊天补全兼容 OpenAI。符合资格的成年人可注册并在个人资料页生成 API 密钥。官方示例的模型参数为 `geb`。欧洲经济区、英国、瑞士及以色列目前未开放，荷兰除外。开发者文档未说明免费账号是否需绑卡。",
+      "sources": {
+        "Free API quota, base URL, and chat examples": "免费 API 额度、接入地址和聊天示例",
+        "Regional availability": "开放地区",
+        "Account and API terms": "账户与 API 条款",
+        "Operator and data handling": "运营方与数据处理"
+      }
+    },
+    "broadnet-inference": {
+      "name": "BroadNet Inference",
+      "offer": "符合资格的新账户可获得 5 美元共享体验余额，用于按量调用或小时密钥。其中 Gemma 对话线路可用体验余额按量扣减，每百万 token 输入费用 0.10 美元、输出费用 0.22 美元。注册赠金的调用上限为每分钟 30 次。每个 IP 地址或 IPv6 /64 网段每 30 天最多领取一次，官方未说明已领取额度的有效期。",
+      "access": "兼容 OpenAI。使用 Google 或邮箱链接注册后创建按量 API 密钥。领取注册赠金无需绑卡或充值。可接受使用政策要求用户年满 18 岁，并符合适用法律和制裁规定。DeepSeek、GLM、Qwen 对话线路需另外充值。",
+      "sources": {
+        "Signup credit and model pricing": "注册赠金与模型价格",
+        "API models, signup limits and requirements": "API 模型、注册额度及要求",
+        "Machine-readable pricing and model eligibility": "机器可读定价与模型资格",
+        "Signup and card requirements": "注册与绑卡要求",
+        "Age and jurisdiction requirements": "年龄与属地限制"
+      }
+    },
+    "fimaw": {
+      "name": "Fimaw AI 网关",
+      "offer": "通用免费档每个自然月包含 1,000 次 API 请求、25 万 token、1 个席位和 2 个 API 密钥。目录中的三个 Fimaw 1.5 托管模型输入和输出均为零价。网关文档显示额度耗尽时返回 HTTP 429。可选的联网搜索可能另外按次收费。",
+      "access": "兼容 OpenAI 和 Anthropic。注册免费 Fimaw 账号并在控制台创建 API 密钥，无需绑卡。官方称其托管工作区面向全球用户，未单独公布 API 的适用国家或地区名单。",
+      "sources": {
+        "Free plan and monthly allowances": "免费档和月度额度",
+        "Model IDs, prices and Free availability": "模型 ID、价格和免费档可用性",
+        "API base, model codes and search fees": "API 接入地址、模型代码及搜索费用",
+        "Calendar-month limits": "自然月限额",
+        "Card-free signup and availability": "免绑卡注册和开放范围"
+      }
+    },
+    "crowllm": {
+      "name": "CrowLLM",
+      "offer": "免费账号可调用动态调整的零价模型，输入和输出均不收费。账号有请求上限，免费档公开说明未列固定限额或截止日期。请按准确的模型 ID 核对实时定价，包括以 :free 结尾的型号。",
+      "access": "兼容 OpenAI。使用邮箱注册，再创建 API 密钥。文档所列的免费路由无需绑卡或购买额度。适用贸易限制和上游资格规则。Jais 支持阿拉伯语和英语，Typhoon 针对泰语优化。",
+      "sources": {
+        "Free signup, access and API documentation": "免费注册、访问及 API 文档",
+        "Public model IDs": "公开模型 ID",
+        "Live plan groups and prices": "实时档位及价格",
+        "Jais zero-price model and API example": "Jais 零价模型与 API 示例",
+        "Typhoon zero-price model and API example": "Typhoon 零价模型与 API 示例",
+        "Terms and geographic restrictions": "服务条款与地区限制"
+      }
+    },
+    "goethe-ai-toollab": {
+      "name": "法兰克福歌德大学 AI-ToolLab（德国）",
+      "offer": "符合资格的歌德大学员工可在合理使用条件下，免费试验校内托管的文本模型和部分 GWDG/KissKI 模型。具体调用限额及活动截止日期未公开。Azure OpenAI 模型暂未通过该 API 开放。",
+      "access": "兼容 OpenAI。使用有效的校内 HRZ 账号完成 AI 培训，再向 ToolLab 提交 Moodle 结业徽章和 HRZ 用户名。审核通过后发放个人 API 密钥。免费模型由德国校内及 GWDG 基础设施提供。可用模型以登录后的目录为准。",
+      "sources": {
+        "Current free scope, application and endpoint": "当前免费范围、申请方式及接入地址",
+        "English eligibility and local model examples": "英文资格说明及校内模型示例",
+        "Access terms and data handling": "使用条款与数据处理规则"
+      }
+    },
+    "gwdg-chat-ai": {
+      "name": "GWDG Chat AI / SAIA（德国）",
+      "offer": "Chat AI Free 为每人提供一个 API 密钥，可测试和评估托管在哥廷根的部分开放权重模型。文档列出的新账号限额为每秒 1 次、每小时 400 次、每天 800 次。服务按可用资源提供，可用模型以账号权限为准。官方未公布结束日期。",
+      "access": "兼容 OpenAI。使用 Academic ID 和有效邮箱登录后申请 SAIA API 密钥。个人免费访问无需另签付费合同。请核对密钥可用的模型 ID。面向公众的应用和外部商业模型另有付费方案。",
+      "sources": {
+        "Free eligibility and API key allowance": "免费资格与 API 密钥数量",
+        "API base URL, model IDs and request limits": "API 地址、模型 ID 与请求限额",
+        "Key request and API documentation": "密钥申请与 API 文档",
+        "Institutional and production terms": "机构与生产用途条款"
+      }
+    },
+    "dinum-albert": {
+      "name": "法国 DINUM Albert API",
+      "offer": "实验档向符合资格的法国国家公务人员提供输入和输出零价的调用。GPT-OSS 120B 的限额为每分钟 10 次、每天 1,000 次、每分钟 128,000 token、每天 1,280,000 token。其他模型各有限额。官方未公布结束日期。",
+      "access": "兼容 OpenAI。通过政府账号流程登录并创建 Albert API 密钥。公布的使用对象为法国国家公共部门人员。生产和合作机构的访问另有审批或出资条件。",
+      "sources": {
+        "Experimentation eligibility, pricing and limits": "实验档资格、价格与限额",
+        "API reference and base URL": "API 参考与接入地址",
+        "Model IDs and aliases": "模型 ID 与别名",
+        "Operator and service scope": "运营方与服务范围"
+      }
+    },
+    "edinburgh-elm": {
+      "name": "爱丁堡大学 ELM（英国）",
+      "offer": "爱丁堡大学向教职工和学生提供 ELM。校方课程资料标明四个由大学托管的模型可免费使用，并提供了 EuroLLM 的准确 API 示例。已查阅的公开资料未列具体免费限额或结束日期。",
+      "access": "兼容 OpenAI。使用符合资格的爱丁堡大学账号登录，同意校方条款，并说明教学、研究或校内用途以申请 ELM API 密钥。请使用校方托管且标为免费的模型，其他模型可能适用单独的预算限制。",
+      "sources": {
+        "Eligibility and API key access": "使用资格与 API 密钥申请",
+        "Course guidance for free models and the API": "课程资料所列免费模型与 API",
+        "EuroLLM model ID and base URL": "EuroLLM 模型 ID 与 API 地址",
+        "University API Proxy announcement": "校方 API 代理说明"
       }
     }
   },
