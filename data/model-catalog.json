@@ -1,6 +1,6 @@
 {
   "bazaarlink": {
-    "checked_on": "2026-12-14",
+    "checked_on": "2026-12-15",
     "models": [
       {
         "id": "auto:free"
@@ -26,13 +26,13 @@
     ]
   },
   "exosai": {
-    "checked_on": "2026-12-14",
+    "checked_on": "2026-12-15",
     "models": [
       {
-        "id": "deepseek-v4.1-flash:free"
+        "id": "deepseek-v4.1-flash-1214:free"
       },
       {
-        "id": "ergo-1.0"
+        "id": "deepseek-v4.1-flash:free"
       },
       {
         "id": "gpt-6.2-sol:free"
@@ -49,7 +49,7 @@
     ]
   },
   "kilo": {
-    "checked_on": "2026-12-14",
+    "checked_on": "2026-12-15",
     "models": [
       {
         "id": "kilo-auto/free"
@@ -81,7 +81,7 @@
     ]
   },
   "openrouter": {
-    "checked_on": "2026-12-14",
+    "checked_on": "2026-12-15",
     "models": [
       {
         "id": "google/gemma-4-26b-a4b-it:free"
@@ -128,7 +128,7 @@
     ]
   },
   "requesty": {
-    "checked_on": "2026-12-14",
+    "checked_on": "2026-12-15",
     "models": [
       {
         "id": "google/gemma-4-31b-it"
@@ -145,7 +145,7 @@
     ]
   },
   "vercel": {
-    "checked_on": "2026-12-14",
+    "checked_on": "2026-12-15",
     "models": [
       {
         "id": "meta/muse-ember-1.1"
@@ -164,11 +164,14 @@
       },
       {
         "id": "stealth/glyph-cluster"
+      },
+      {
+        "id": "subquadratic/subq-savant-1.4"
       }
     ]
   },
   "xkiro": {
-    "checked_on": "2026-12-14",
+    "checked_on": "2026-12-15",
     "models": [
       {
         "id": "cohere/aya-expanse-32b"
