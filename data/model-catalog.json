@@ -1,6 +1,6 @@
 {
   "bazaarlink": {
-    "checked_on": "2026-12-15",
+    "checked_on": "2026-12-16",
     "models": [
       {
         "id": "auto:free"
@@ -26,7 +26,7 @@
     ]
   },
   "exosai": {
-    "checked_on": "2026-12-15",
+    "checked_on": "2026-12-16",
     "models": [
       {
         "id": "deepseek-v4.1-flash-1214:free"
@@ -35,7 +35,7 @@
         "id": "deepseek-v4.1-flash:free"
       },
       {
-        "id": "gpt-6.2-sol:free"
+        "id": "glm-5.3-flash:free"
       },
       {
         "id": "grok-4.5:free"
@@ -49,7 +49,7 @@
     ]
   },
   "kilo": {
-    "checked_on": "2026-12-15",
+    "checked_on": "2026-12-16",
     "models": [
       {
         "id": "kilo-auto/free"
@@ -73,6 +73,9 @@
         "id": "recursive/flint-v1.1:free"
       },
       {
+        "id": "scaledown/toolcall-fast:free"
+      },
+      {
         "id": "scaledown/toolcall:free"
       },
       {
@@ -85,7 +88,7 @@
     ]
   },
   "openrouter": {
-    "checked_on": "2026-12-15",
+    "checked_on": "2026-12-16",
     "models": [
       {
         "id": "google/gemma-4-26b-a4b-it:free"
@@ -118,6 +121,9 @@
         "id": "recursive/flint-v1.1:free"
       },
       {
+        "id": "scaledown/toolcall-fast:free"
+      },
+      {
         "id": "scaledown/toolcall:free"
       },
       {
@@ -132,7 +138,7 @@
     ]
   },
   "requesty": {
-    "checked_on": "2026-12-15",
+    "checked_on": "2026-12-16",
     "models": [
       {
         "id": "google/gemma-4-31b-it"
@@ -149,13 +155,16 @@
     ]
   },
   "vercel": {
-    "checked_on": "2026-12-15",
+    "checked_on": "2026-12-16",
     "models": [
       {
         "id": "meta/muse-ember-1.1"
       },
       {
         "id": "nvidia/nemotron-3.5-lightning-free"
+      },
+      {
+        "id": "quiverai/arrow-2.5"
       },
       {
         "id": "recursive/flint-v1.1"
@@ -175,7 +184,7 @@
     ]
   },
   "xkiro": {
-    "checked_on": "2026-12-15",
+    "checked_on": "2026-12-16",
     "models": [
       {
         "id": "cohere/aya-expanse-32b"
