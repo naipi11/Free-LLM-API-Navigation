@@ -2,6 +2,7 @@ from copy import deepcopy
 from datetime import datetime, timezone
 import unittest
 
+from scripts.refresh import KILO_SOLAR_ID, KILO_SOLAR_OFFER
 from scripts.verify_starnav import CheckError, approval_routes, candidates_at, check_chat, check_directory
 
 
@@ -106,3 +107,36 @@ class IntegrationCheckTests(unittest.TestCase):
         self.manifest["routes"][0]["id"] = "scaledown/toolcall:free"
         with self.assertRaisesRegex(CheckError, "does not support direct chat"):
             approval_routes(self.manifest, NOW)
+
+    def test_reviewed_solar_is_text_only_and_stops_at_the_cutoff(self):
+        route = self.manifest["routes"][0]
+        route.update(id=KILO_SOLAR_ID, evidence=[KILO_SOLAR_OFFER])
+        entry = {"id": KILO_SOLAR_ID, "expires_at": "2026-12-21T00:00:00Z"}
+        feed = {"kilo": {"models": [entry]}}
+        before = datetime.fromisoformat("2026-12-20T23:59:59+00:00")
+        end = datetime.fromisoformat("2026-12-21T00:00:00+00:00")
+        chat = {"commit": COMMIT, "approvalVersion": 1, "models": [model_entry(f"kilo:{KILO_SOLAR_ID}", enabled=True)]}
+        candidates = candidates_at(self.providers, feed, before)
+        self.assertEqual(check_chat(chat, COMMIT, candidates, approval_routes(self.manifest, before)), (1, 0, 1, 0))
+        self.assertEqual(candidates_at(self.providers, feed, end), set())
+        self.assertEqual(approval_routes(self.manifest, end), {})
+        empty = {**chat, "models": []}
+        self.assertEqual(check_chat(empty, COMMIT, set(), approval_routes(self.manifest, before)), (0, 0, 1, 0))
+        with self.assertRaisesRegex(CheckError, "unapproved"):
+            check_chat(chat, COMMIT, candidates, approval_routes(self.manifest, end))
+        for field in ("audio", "image"):
+            route["capabilities"][field] = True
+            with self.assertRaisesRegex(CheckError, "text only"):
+                approval_routes(self.manifest, before)
+            route["capabilities"][field] = False
+        for wrong in ("upstage/solar-mini-4-5", "vendor/free-free", "other/solar-mini-4-5-free"):
+            route["id"] = wrong
+            with self.assertRaisesRegex(CheckError, "Invalid or duplicate"):
+                approval_routes(self.manifest, before)
+
+    def test_solar_snapshot_needs_a_bounded_expiration(self):
+        for expiry in (None, "2026-12-21T00:00:01Z"):
+            self.feeds["kilo"]["models"] = [{"id": KILO_SOLAR_ID, "expires_at": expiry}]
+            self.directory["feeds"] = deepcopy(self.feeds)
+            with self.assertRaisesRegex(CheckError, "Solar promotion"):
+                check_directory(self.directory, COMMIT, self.providers, self.feeds, NOW)

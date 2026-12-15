@@ -1,7 +1,7 @@
 import unittest
 from datetime import datetime, timezone
 
-from scripts.refresh import collect_models, keep_active, model_document, navigation, refresh_one
+from scripts.refresh import KILO_SOLAR_ID, collect_models, keep_active, model_document, navigation, refresh_one
 
 
 NOW = datetime(2026, 12, 4, tzinfo=timezone.utc)
@@ -14,6 +14,14 @@ def openrouter_row(model, prompt="0", completion="0", **extra):
         "pricing": {"prompt": prompt, "completion": completion},
         **extra,
     }
+
+
+def solar_row():
+    return openrouter_row(
+        KILO_SOLAR_ID, isFree=True, canonical_slug=KILO_SOLAR_ID, inference_provider_ids=["upstage"],
+        architecture={"input_modalities": ["text"], "output_modalities": ["text"]},
+        pricing={"prompt": "0", "completion": "0", "request": "0", "input_cache_read": "0"},
+    )
 
 
 class RefreshTests(unittest.TestCase):
@@ -66,6 +74,49 @@ class RefreshTests(unittest.TestCase):
             openrouter_row("vendor/paid:free", prompt="1", isFree=True),
         ]
         self.assertEqual(collect_models("kilo", {"data": rows}, NOW), [{"id": "vendor/yes:free"}])
+
+    def test_solar_requires_exact_kilo_route_and_upstage_text_only(self):
+        row = solar_row()
+        self.assertEqual(collect_models("openrouter", {"data": [row]}, NOW), [])
+        for edit in (
+            {"id": "upstage/solar-mini-4-5"}, {"id": "other/solar-mini-4-5-free"},
+            {"canonical_slug": "upstage/solar-mini-4-5"}, {"autoRouting": {"models": ["other"]}},
+            {"inference_provider_ids": ["upstage", "other"]}, {"isAlias": True}, {"alias_target": "upstage/solar-mini-4-5"}, {"isFree": False},
+            {"architecture": {"input_modalities": ["text"], "output_modalities": ["image"]}},
+        ):
+            with self.subTest(edit=edit):
+                self.assertEqual(collect_models("kilo", {"data": [{**row, **edit}]}, NOW), [])
+
+    def test_solar_promotion_uses_earliest_expiry_including_exact_boundary(self):
+        before = datetime.fromisoformat("2026-12-21T07:59:59+08:00")
+        end = datetime.fromisoformat("2026-12-21T08:00:00+08:00")
+        for upstream in (None, "2027-01-01", "2026-12-20T23:59:59Z"):
+            data = {"data": [{**solar_row(), "expiration_date": upstream}]}
+            with self.subTest(upstream=upstream):
+                expected = [] if upstream == "2026-12-20T23:59:59Z" else [
+                    {"id": "upstage/solar-mini-4-5-free", "expires_at": "2026-12-21T00:00:00Z"},
+                ]
+                self.assertEqual(collect_models("kilo", data, before), expected)
+                self.assertEqual(collect_models("kilo", data, end), [])
+                self.assertEqual(keep_active(expected, end), [])
+
+    def test_solar_is_removed_if_prices_change_or_cannot_be_confirmed(self):
+        row = solar_row()
+        valid = openrouter_row("vendor/yes:free", isFree=True)
+        previous = {"checked_on": "2026-12-03", "models": collect_models("kilo", {"data": [row, valid]}, NOW)}
+        for change in ({"prompt": "1"}, {"completion": "0.01"}, {"request": "1"}, {"image": "0.01"},
+                       {"input_cache_read": "0.1"}, {"request": False}, {"request": None}):
+            paid = {**row, "pricing": {**row["pricing"], **change}}
+            for rows in ([paid, valid], [row, paid, valid]):
+                with self.subTest(change=change, duplicate=len(rows) > 2):
+                    snapshot, error = refresh_one("kilo", previous, NOW, lambda url: {"data": rows})
+                    self.assertIsNone(error)
+                    self.assertEqual(snapshot["models"], [{"id": valid["id"]}])
+        del row["pricing"]["request"]
+        self.assertEqual(collect_models("kilo", {"data": [row]}, NOW), [])
+        snapshot, error = refresh_one("kilo", previous, NOW, lambda url: {"data": []})
+        self.assertTrue(error)
+        self.assertEqual(snapshot["models"], [{"id": valid["id"]}])
 
     def test_vercel_catalog_ignores_audio_and_credit_only_routes(self):
         rows = [

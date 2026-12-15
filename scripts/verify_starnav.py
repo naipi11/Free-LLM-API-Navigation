@@ -12,7 +12,7 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
 
-from scripts.refresh import BEIJING, FEEDS, keep_active
+from scripts.refresh import BEIJING, FEEDS, KILO_SOLAR_END, KILO_SOLAR_ID, KILO_SOLAR_OFFER, keep_active
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -138,6 +138,11 @@ def check_directory(actual, commit, providers, feeds, now):
     status = {}
     for name, feed in feeds.items():
         feed_date = checked_date(feed.get("checked_on"), today, f"{name} feed")
+        if name == "kilo":
+            for row in feed["models"]:
+                if row["id"] == KILO_SOLAR_ID:
+                    require(checked_instant(row.get("expires_at"), "Solar promotion") <= KILO_SOLAR_END,
+                            "Solar promotion exceeds the reviewed end date")
         if name in active_feeds:
             require(feed_date >= today - timedelta(days=1), f"The {name} feed snapshot is older than yesterday in UTC+08:00")
         status[name] = feed_date.isoformat()
@@ -162,6 +167,8 @@ def candidates_at(providers, feeds, now):
 
 
 def official_evidence(url):
+    if url == KILO_SOLAR_OFFER:
+        return True
     if not isinstance(url, str) or not url.startswith("https://") or len(url) > 2048 or re.search(r"[\s\x00-\x1f\x7f\\]", url):
         return False
     try:
@@ -182,7 +189,7 @@ def approval_routes(manifest, now):
         require(isinstance(route, dict) and set(route) == APPROVAL_FIELDS, "Invalid reviewed route")
         model = route["id"]
         require(isinstance(model, str) and len(model) <= 160 and
-                (model == "kilo-auto/free" or KILO_ID.fullmatch(model)) and model not in routes,
+                (model in {"kilo-auto/free", KILO_SOLAR_ID} or KILO_ID.fullmatch(model)) and model not in routes,
                 "Invalid or duplicate reviewed Kilo model ID")
         if model != "kilo-auto/free":
             owner, name = model.removesuffix(":free").split("/")
@@ -198,7 +205,11 @@ def approval_routes(manifest, now):
         flags = route.get("capabilities")
         require(isinstance(flags, dict) and set(flags) == CAPABILITIES and all(type(value) is bool for value in flags.values()),
                 "Invalid reviewed capability flags")
+        if model == KILO_SOLAR_ID:
+            require(not flags["image"] and not flags["audio"], "Solar Mini 4.5 supports text only")
         routes[model] = flags
+    if now >= KILO_SOLAR_END:
+        routes.pop(KILO_SOLAR_ID, None)
     return routes
 
 
@@ -232,7 +243,9 @@ def check_chat(actual, commit, candidates, approvals, *, require_policy=False):
                     and model["reason"].strip() and not any(flags.values()), "Invalid unavailable chat status or reason")
             unavailable.add(public_id)
     require(available | unavailable == candidates, "The public chat list does not cover the recurring directory candidates")
-    require(available or (approval_version == 1 and approvals == {}), "No approved chat route is available")
+    # An expired or removed promotion cannot be served, even before the next manual review.
+    solar_removed = approvals is not None and set(approvals) == {KILO_SOLAR_ID} and f"kilo:{KILO_SOLAR_ID}" not in candidates
+    require(available or (approval_version == 1 and (approvals == {} or solar_removed)), "No approved chat route is available")
     legacy_extra = 0
     if approvals is not None:
         expected = {f"kilo:{model}" for model in approvals}.intersection(candidates)

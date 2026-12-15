@@ -18,6 +18,10 @@ CHANNELS = ROOT / "data" / "providers.json"
 SNAPSHOT = ROOT / "data" / "model-catalog.json"
 RESOURCES = ROOT / "data" / "free-ai-resources.json"
 BEIJING = timezone(timedelta(hours=8))
+KILO_SOLAR_ID = "upstage/solar-mini-4-5-free"
+KILO_SOLAR_OFFER = "https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for"
+# Kilo lists a separate paid ID. Stop at the start of its announced end date.
+KILO_SOLAR_END = datetime(2026, 12, 21, tzinfo=timezone.utc)
 MAX_BYTES = 8 * 1024 * 1024
 MODEL_ID = re.compile(r"[A-Za-z0-9_~@][A-Za-z0-9/_.:+@~-]{0,159}\Z")
 RESOURCE_ID = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
@@ -132,6 +136,21 @@ def price_bands(feed, row):
 
 
 def free_route(feed, row):
+    if feed == "kilo" and row["id"] == KILO_SOLAR_ID:
+        pricing = row.get("pricing")
+        architecture = row.get("architecture")
+        return (
+            row.get("isFree") is True
+            and row.get("canonical_slug") == KILO_SOLAR_ID
+            and row.get("inference_provider_ids") == ["upstage"]
+            and not any(row.get(key) for key in ("autoRouting", "alias", "isAlias", "alias_of", "alias_target"))
+            and isinstance(architecture, dict)
+            and architecture.get("input_modalities") == ["text"]
+            and architecture.get("output_modalities") == ["text"]
+            and isinstance(pricing, dict)
+            and {"prompt", "completion", "request"} <= pricing.keys()
+            and all(zero(value) for value in pricing.values())
+        )
     if feed == "vercel":
         return row.get("type") == "language"
     if feed == "xkiro":
@@ -218,6 +237,8 @@ def collect_models(feed, payload, now):
     if not any(route_fields[feed] in row for row in rows):
         raise ValueError("The catalog is missing the expected route type field")
 
+    # A duplicate ID could hide a second, non-free route behind a zero-price row.
+    unique_solar = feed == "kilo" and sum(row["id"] == KILO_SOLAR_ID for row in rows) == 1
     models = {}
     for row in rows:
         model = row["id"]
@@ -229,8 +250,12 @@ def collect_models(feed, payload, now):
         if not all(zero(price.get(input_key)) and zero(price.get(output_key)) for price in limits):
             continue
         entry = {"id": model}
-        if row.get("expiration_date"):
-            expiry = parse_expiry(row["expiration_date"])
+        expiry = parse_expiry(row["expiration_date"]) if row.get("expiration_date") else None
+        if feed == "kilo" and model == KILO_SOLAR_ID:
+            if not unique_solar:
+                continue
+            expiry = min(expiry or KILO_SOLAR_END, KILO_SOLAR_END)
+        if expiry:
             entry["expires_at"] = expiry.astimezone(timezone.utc).isoformat().replace("+00:00", "Z")
         if model in models and models[model] != entry:
             raise ValueError("A model has conflicting expiration dates")
@@ -245,7 +270,11 @@ def refresh_one(feed, previous, now, fetch=fetch_json):
     except (URLError, OSError, ValueError, TypeError, AttributeError) as error:
         if not previous:
             return None, str(error)
-        return {**previous, "models": keep_active(previous["models"], now)}, str(error)
+        models = keep_active(previous["models"], now)
+        if feed == "kilo":
+            # This promotion reverts to paid service. Require a fresh price check.
+            models = [row for row in models if row["id"] != KILO_SOLAR_ID]
+        return {**previous, "models": models}, str(error)
     return {"checked_on": now.astimezone(BEIJING).date().isoformat(), "models": models}, None
 
 

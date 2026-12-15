@@ -42,3 +42,5 @@ Review on 2026-12-14 (UTC+08:00): The live Kilo catalog still includes all eight
 已撤下 `z-ai/glm-5.3:free`，恢复空审批表。正式站的同一临时访客会话两次均收到上游 HTTP 429，没有收到模型回复。Kilo 将此路线列为零价，但其上游 [Decart 的服务条款](https://cogito.decart.ai/legal/terms.pdf) 第 3.5 至 3.7 节对向第三方供应、内容审核及用户告知另有要求，尚未确认星屿获得相应授权。
 
 [四条 NVIDIA 路线仅供试用](https://kilo.ai/docs/getting-started/using-kilo-for-free)，自动路由也可能选到它们。ScaleDown 仅用于选择工具。[Meta](https://dev.meta.ai/legal/terms-of-service) 和 [Recursive](https://recursive.com/legal/model-terms) 的转发限制仍未解除。
+
+[星屿目录补录的限免路线](https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for)为 `upstage/solar-mini-4-5-free`。只有 Kilo 返回唯一且匹配原名的纯文字路线、单一 Upstage 上游、免费标志及全部零价时才收录。若定时同步无法复核价格，或已达到上游截止时间和北京时间 12 月 21 日 08:00 中较早者，目录将移除此路线。聊天网关仍须单独审核和实测。

@@ -76,6 +76,10 @@
         "id": "scaledown/toolcall:free"
       },
       {
+        "expires_at": "2026-12-21T00:00:00Z",
+        "id": "upstage/solar-mini-4-5-free"
+      },
+      {
         "id": "z-ai/glm-5.3:free"
       }
     ]

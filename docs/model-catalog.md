@@ -28,7 +28,7 @@ Last successful sync on 2026-12-15 (UTC+08:00). Matching routes: 14.
 
 [Official catalog API](https://ai-gateway.kilo.ai/api/v1/models) · [Free routes](https://kilo.ai/docs/gateway/usage-and-billing)
 
-Last successful sync on 2026-12-15 (UTC+08:00). Matching routes: 9.
+Last successful sync on 2026-12-15 (UTC+08:00). Matching routes: 10.
 
 - <img src="../assets/model-icons/kilo.png" width="18" height="18" alt=""> `kilo-auto/free`
 - `meta/muse-ember-1.1:free`
@@ -38,6 +38,7 @@ Last successful sync on 2026-12-15 (UTC+08:00). Matching routes: 9.
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3.5-super-vl:free`
 - <img src="../assets/model-icons/recursive.png" width="18" height="18" alt=""> `recursive/flint-v1.1:free`
 - <img src="../assets/model-icons/scaledown.png" width="18" height="18" alt=""> `scaledown/toolcall:free`
+- `upstage/solar-mini-4-5-free` · Expires 2026-12-21T00:00:00Z
 - <img src="../assets/model-icons/glm.png" width="18" height="18" alt=""> `z-ai/glm-5.3:free`
 
 ## <img src="../assets/provider-icons/bazaarlink.png" width="18" height="18" alt=""> BazaarLink
