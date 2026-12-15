@@ -44,3 +44,9 @@ Review on 2026-12-14 (UTC+08:00): The live Kilo catalog still includes all eight
 [四条 NVIDIA 路线仅供试用](https://kilo.ai/docs/getting-started/using-kilo-for-free)，自动路由也可能选到它们。ScaleDown 仅用于选择工具。[Meta](https://dev.meta.ai/legal/terms-of-service) 和 [Recursive](https://recursive.com/legal/model-terms) 的转发限制仍未解除。
 
 [星屿目录补录的限免路线](https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for)为 `upstage/solar-mini-4-5-free`。只有 Kilo 返回唯一且匹配原名的纯文字路线、单一 Upstage 上游、免费标志及全部零价时才收录。若定时同步无法复核价格，或已达到上游截止时间和北京时间 12 月 21 日 08:00 中较早者，目录将移除此路线。聊天网关仍须单独审核和实测。
+
+### 星屿限免网关
+
+在隔离预览中验证了无账号 Magpie 可注册 Solar 的独立免费 ID，正式站已部署对应的截止时间检查。为星屿自有网页聊天和站内推荐启用该路线，仅接受文本及转为文字的文档。网关使用固定 ID、仅免费及错误直传，禁止回退到付费模型。是否能收到回复还受上游实时容量和限流影响。
+
+[Kilo 使用条款](https://kilo.ai/terms)和[匿名访问规则](https://kilo.ai/docs/gateway/authentication)适用于网页访客。模型提供方可能保留输入或将其用于训练，勿提交个人信息或敏感内容。上游使用条件见 [Upstage 服务条款](https://www.upstage.ai/terms-of-service/update-november-30-2026)。
