@@ -1,4 +1,21 @@
 {
   "version": 1,
-  "routes": []
+  "routes": [
+    {
+      "id": "z-ai/glm-5.3:free",
+      "reviewed_on": "2026-12-15",
+      "evidence": [
+        "https://ai-gateway.kilo.ai/api/v1/models",
+        "https://kilo.ai/terms",
+        "https://kilo.ai/docs/gateway/authentication",
+        "https://kilo.ai/docs/gateway/usage-and-billing",
+        "https://kilo.ai/docs/getting-started/using-kilo-for-free"
+      ],
+      "public_use": true,
+      "zero_cost": true,
+      "no_paid_fallback": true,
+      "max_tokens": 1024,
+      "capabilities": {"file": true, "image": false, "audio": false}
+    }
+  ]
 }
