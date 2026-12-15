@@ -947,7 +947,7 @@
     },
     "subq": {
       "name": "SubQ（美国）",
-      "offer": "SubQ Savant 1.4 的输入、缓存输入和输出可免费使用至美西时间 2026 年 12 月 13 日结束。活动截止后恢复标准价，每百万 token 输入 0.10 美元、缓存输入 0.01 美元、输出 0.50 美元。该版本的组织限额为每分钟 250 次请求、550 万 token 和 10 个并发请求。",
+      "offer": "节日限免覆盖 Savant 1.4 的文本、图片、缓存输入及输出。官方尚未公布截止时间，使用前请核对价格。组织默认每分钟 250 次请求、550 万 token，最多并发 10 次。",
       "access": "兼容 OpenAI。注册后创建组织 API key。更新日志称任何组织均可调用 Savant，无需另行申请。活动未公布绑卡或开放地区要求。",
       "sources": {
         "Free promotion": "限时免费活动",
@@ -1587,6 +1587,25 @@
         "Course guidance for free models and the API": "课程资料所列免费模型与 API",
         "EuroLLM model ID and base URL": "EuroLLM 模型 ID 与 API 地址",
         "University API Proxy announcement": "校方 API 代理说明"
+      }
+    },
+    "vt-arc": {
+      "name": "弗吉尼亚理工大学 ARC（美国）",
+      "offer": "学校为本校学生和教职员工承担 API 费用。每人每个模型最多 10 个请求，所有模型合计最多 20 个，含排队请求。",
+      "access": "兼容 OpenAI。在学校门户创建个人密钥，不得共享。无需单独申请 ARC 账号。",
+      "sources": {
+        "Access, models and limits": "使用资格、模型及限额",
+        "University portal": "学校门户"
+      }
+    },
+    "muenster-unigpt": {
+      "name": "明斯特大学 uniGPT（德国）",
+      "offer": "本校成员免费。每个密钥默认支持 4 个并发请求，密钥请求限额和滚动预算与网页聊天分开计算。",
+      "access": "兼容 OpenAI。学生和教职员工使用学校账号自助创建密钥，调用校内托管模型。其他模型需要申请。",
+      "sources": {
+        "Eligibility": "使用资格",
+        "API setup and models": "API 设置和模型",
+        "Usage limits": "用量限制"
       }
     }
   },

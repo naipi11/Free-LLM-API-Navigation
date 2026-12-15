@@ -167,7 +167,7 @@
       "Authentication and anonymous limits": "https://kilo.ai/docs/gateway/authentication",
       "Billing": "https://kilo.ai/docs/gateway/usage-and-billing"
     },
-    "verified_on": "2026-12-09"
+    "verified_on": "2026-12-15"
   },
   {
     "id": "requesty",
@@ -596,12 +596,12 @@
     "group": "recurring",
     "offer": "The public catalog identifies chat routes with free billing, the free rate group, and explicit zero input and output prices. Account and model rate limits still apply.",
     "models": [
+      "deepseek-v4.1-flash-1214:free",
       "deepseek-v4.1-flash:free",
-      "ergo-1.0",
+      "gpt-6.2-sol:free",
       "grok-4.5:free",
       "grok-4.6:free",
-      "grok-4.7:free",
-      "gpt-6.2-sol:free"
+      "grok-4.7:free"
     ],
     "base_url": "https://api.exosai.tech/v1",
     "access": "OpenAI-compatible. Sign up and create an API key. Free routes require no top-up, but account, key, and model rate limits apply.",
@@ -611,7 +611,7 @@
       "Rate limits": "https://docs.exosai.tech/rate-limits",
       "Public catalog": "https://api.exosai.tech/v1/catalog"
     },
-    "verified_on": "2026-12-14",
+    "verified_on": "2026-12-15",
     "use_live_examples": true
   },
   {
@@ -1520,7 +1520,8 @@
       "Chat request and model ID": "https://www.teleai.com.cn/doc/cQo5DXMRNoHECdaPasOv/hjQ3zhABy0YZFlT3o42b",
       "OpenAI-compatible base URL": "https://www.teleai.com.cn/doc/efishKT14hYeEVR1FvYN/KoM0ZAIbiP6UkC0y1LHA"
     },
-    "verified_on": "2026-12-13"
+    "verified_on": "2026-12-15",
+    "expires_at": "2026-12-16T00:00:00+08:00"
   },
   {
     "id": "ilmu-claw",
@@ -1683,21 +1684,20 @@
     "id": "subq",
     "name": "SubQ (United States)",
     "group": "promotion",
-    "offer": "SubQ Savant 1.4 has free input, cached input, and output through December 13, 2026 Pacific time. Standard rates resume at the cutoff: USD 0.10 input, USD 0.01 cached input, and USD 0.50 output per million tokens. Organization limits for this version are 250 requests per minute, 5.5 million tokens per minute, and 10 concurrent requests.",
+    "offer": "The holiday promotion covers text and image input, cached input and output for Savant 1.4. No end date is published. Check pricing before use. Default organization limits are 250 requests and 5.5 million tokens per minute with 10 concurrent requests.",
     "models": [
       "subq-savant-1.4"
     ],
     "base_url": "https://api.subq.ai/v1",
     "access": "OpenAI-compatible. Register and create an organization API key. The release notes say every organization can call Savant without requesting access. The promotion does not publish card or country eligibility requirements.",
     "sources": {
-      "Free promotion": "https://subq.ai/contextmax",
+      "Free promotion": "https://subq.ai/",
       "Model availability": "https://docs.subq.ai/markdown/using-the-api/release-notes.md",
       "Models and pricing": "https://docs.subq.ai/markdown/using-the-api/models.md",
       "Generate text": "https://docs.subq.ai/using-the-api/generate-text/",
       "Rate limits": "https://docs.subq.ai/markdown/using-the-api/rate-limits.md"
     },
-    "verified_on": "2026-12-14",
-    "expires_at": "2026-12-14T08:00:00Z"
+    "verified_on": "2026-12-15"
   },
   {
     "id": "freeinference",
@@ -2039,7 +2039,7 @@
       "Billing setup": "https://dev.meta.ai/help/billing/set-up-billing",
       "Geographic restrictions": "https://dev.meta.ai/legal/geographic-use-policy"
     },
-    "verified_on": "2026-12-14",
+    "verified_on": "2026-12-15",
     "expires_at": "2026-12-16T00:00:00-08:00"
   },
   {
@@ -2778,5 +2778,39 @@
       "University API Proxy announcement": "https://blogs.ed.ac.uk/elmaihub/2026/11/30/beyond-the-chatbot-how-university-teams-are-innovating-with-elm-api-keys/"
     },
     "verified_on": "2026-12-14"
+  },
+  {
+    "id": "vt-arc",
+    "name": "Virginia Tech ARC (United States)",
+    "group": "recurring",
+    "offer": "University funding covers API use for Virginia Tech students, faculty and staff. Each user may have 10 requests per model and 20 across models, including queued requests.",
+    "models": [
+      "gpt-oss-120b",
+      "GLM-5.3"
+    ],
+    "base_url": "https://llm-api.arc.vt.edu/api/v1",
+    "access": "OpenAI-compatible. Generate a personal key in the university portal. Key sharing is prohibited. No separate ARC account is required.",
+    "sources": {
+      "Access, models and limits": "https://www.docs.arc.vt.edu/ai/011_llm_api_arc_vt_edu.html",
+      "University portal": "https://llm.arc.vt.edu/"
+    },
+    "verified_on": "2026-12-15"
+  },
+  {
+    "id": "muenster-unigpt",
+    "name": "University of Münster uniGPT (Germany)",
+    "group": "recurring",
+    "offer": "Free for university members. Each API key allows four parallel requests by default. Per-key request limits and rolling budgets are separate from web chat.",
+    "models": [
+      "Qwen3.8-27B"
+    ],
+    "base_url": "https://gpt.uni-muenster.de/v1",
+    "access": "OpenAI-compatible. Students and employees use their university account to create a self-service key for internal models. Additional models require approval.",
+    "sources": {
+      "Eligibility": "https://gpt.uni-muenster.de/docs/faq/",
+      "API setup and models": "https://gpt.uni-muenster.de/docs/api-usage/",
+      "Usage limits": "https://gpt.uni-muenster.de/docs/usage-limits/"
+    },
+    "verified_on": "2026-12-15"
   }
 ]
