@@ -39,8 +39,6 @@ Review on 2026-12-14 (UTC+08:00): The live Kilo catalog still includes all eight
 
 ## 2026 年 12 月 15 日 · 星屿访客聊天复核
 
-仅启用 Kilo 的 `z-ai/glm-5.3:free`。按[服务条款第 1 和第 5 节](https://kilo.ai/terms)，应用可以向同意条款的终端用户提供服务。星屿保留年龄、条款确认、限额和内容提示。[模型目录](https://ai-gateway.kilo.ai/api/v1/models)将这个精确 ID 标为免费，输入输出均为零价，后端为 Decart。它接受文本，文本文件由站点转为文字，不支持识图或语音。免费上游可能留存或使用输入，请勿提交敏感信息。
+已撤下 `z-ai/glm-5.3:free`，恢复空审批表。正式站的同一临时访客会话两次均收到上游 HTTP 429，没有收到模型回复。Kilo 将此路线列为零价，但其上游 [Decart 的服务条款](https://cogito.decart.ai/legal/terms.pdf) 第 3.5 至 3.7 节对向第三方供应、内容审核及用户告知另有要求，尚未确认星屿获得相应授权。
 
-[匿名调用](https://kilo.ai/docs/gateway/authentication)只允许免费模型。[计费说明](https://kilo.ai/docs/gateway/usage-and-billing)列明免费模型的限制。Magpie 使用隔离的匿名配置、固定 ID、仅免费和错误直传，不使用带余额的账户、最新别名或自动回退。每日目录失去该精确 ID 或数据过期时，站点停止选用该路线。
-
-本次未开放其余八条 Kilo 路线。[四条 NVIDIA 路线仅供试用](https://kilo.ai/docs/getting-started/using-kilo-for-free)，自动路由也可能选到它们。ScaleDown 仅用于选择工具。[Meta](https://dev.meta.ai/legal/terms-of-service) 和 [Recursive](https://recursive.com/legal/model-terms) 的转发限制仍未解除。
+[四条 NVIDIA 路线仅供试用](https://kilo.ai/docs/getting-started/using-kilo-for-free)，自动路由也可能选到它们。ScaleDown 仅用于选择工具。[Meta](https://dev.meta.ai/legal/terms-of-service) 和 [Recursive](https://recursive.com/legal/model-terms) 的转发限制仍未解除。
