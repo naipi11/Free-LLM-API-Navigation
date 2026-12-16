@@ -167,7 +167,7 @@
       "Authentication and anonymous limits": "https://kilo.ai/docs/gateway/authentication",
       "Billing": "https://kilo.ai/docs/gateway/usage-and-billing"
     },
-    "verified_on": "2026-12-15"
+    "verified_on": "2026-12-16"
   },
   {
     "id": "requesty",
@@ -598,7 +598,7 @@
     "models": [
       "deepseek-v4.1-flash-1214:free",
       "deepseek-v4.1-flash:free",
-      "gpt-6.2-sol:free",
+      "glm-5.3-flash:free",
       "grok-4.5:free",
       "grok-4.6:free",
       "grok-4.7:free"
@@ -611,7 +611,7 @@
       "Rate limits": "https://docs.exosai.tech/rate-limits",
       "Public catalog": "https://api.exosai.tech/v1/catalog"
     },
-    "verified_on": "2026-12-15",
+    "verified_on": "2026-12-16",
     "use_live_examples": true
   },
   {
@@ -1224,26 +1224,6 @@
     "verified_on": "2026-12-07"
   },
   {
-    "id": "packet-ai",
-    "name": "packet.ai Token Factory",
-    "group": "promotion",
-    "offer": "Token Factory input and output are free until December 16, 2026 at 00:00 UTC, according to the billing guide. The marketing page countdown shows a later time. Metered pricing starts at the billing cutoff. The wallet can go negative, and Token Factory usage is outside its budget controls.",
-    "models": [
-      "minimaxai-minimax-m3-1-flash"
-    ],
-    "base_url": "https://api.packet.ai/v1",
-    "access": "OpenAI-compatible. Sign up, verify your phone number, and create a Token Factory API key where the feature is available in your dashboard. The promotion requires no payment card.",
-    "sources": {
-      "Promotion deadline and billing": "https://dash.packet.ai/docs/token-factory-billing",
-      "Card-free promotion": "https://packet.ai/token-factory-free",
-      "Signup and API setup": "https://dash.packet.ai/docs/token-factory-quickstart",
-      "Current model IDs": "https://dash.packet.ai/docs/token-factory-models",
-      "OpenAI-compatible launch notes": "https://packet.ai/blog/openai-compatible-api-quickstart-token-factory"
-    },
-    "verified_on": "2026-12-13",
-    "expires_at": "2026-12-16T00:00:00Z"
-  },
-  {
     "id": "bigiverse",
     "name": "Bigiverse (Nigeria)",
     "group": "recurring",
@@ -1502,26 +1482,6 @@
     },
     "verified_on": "2026-12-13",
     "expires_at": "2027-01-01T00:00:00+08:00"
-  },
-  {
-    "id": "teleai-xing",
-    "name": "China Telecom TeleAI Xing (China)",
-    "group": "promotion",
-    "offer": "The campaign offers a one-time voucher for 1 billion Xing4.1-Preview tokens. Claims are open through December 15, 2026 at 23:59 as shown on the campaign page, subject to availability. Redeem the voucher within 10 days of receipt for a CNY 0 resource pack.",
-    "models": [
-      "Xing4.1-Preview"
-    ],
-    "base_url": "https://api-maas.teleai.com.cn/v1",
-    "access": "OpenAI-compatible. Sign in to claim once per primary account. Redeem in Activation Management in the desktop Xing MaaS console and create an API key with the model enabled.",
-    "sources": {
-      "China Telecom offer announcement": "https://www.chinatelecom.com.cn/ct/news/jtxw/169720.html",
-      "Coupon claim and terms": "https://console.teleai.com.cn/model-service-web/coupon",
-      "Official campaign page rules": "https://maas-cdn.teleai.com.cn/maas-service/static/js/coupon-DkWXl4H9.js",
-      "Chat request and model ID": "https://www.teleai.com.cn/doc/cQo5DXMRNoHECdaPasOv/hjQ3zhABy0YZFlT3o42b",
-      "OpenAI-compatible base URL": "https://www.teleai.com.cn/doc/efishKT14hYeEVR1FvYN/KoM0ZAIbiP6UkC0y1LHA"
-    },
-    "verified_on": "2026-12-15",
-    "expires_at": "2026-12-16T00:00:00+08:00"
   },
   {
     "id": "ilmu-claw",
@@ -2039,7 +1999,7 @@
       "Billing setup": "https://dev.meta.ai/help/billing/set-up-billing",
       "Geographic restrictions": "https://dev.meta.ai/legal/geographic-use-policy"
     },
-    "verified_on": "2026-12-15",
+    "verified_on": "2026-12-16",
     "expires_at": "2026-12-16T00:00:00-08:00"
   },
   {
@@ -2812,5 +2772,26 @@
       "Usage limits": "https://gpt.uni-muenster.de/docs/usage-limits/"
     },
     "verified_on": "2026-12-15"
+  },
+  {
+    "id": "uky-ccs",
+    "name": "University of Kentucky CCS AI Inference Gateway (United States)",
+    "group": "recurring",
+    "offer": "Local ccs/ models are free for approved researchers. There is no daily request or token quota. Per-key rate and concurrency limits apply. The service is in testing. Azure project models are billed separately.",
+    "models": [
+      "ccs/gpt-oss:120b",
+      "ccs/deepseek-r1:32b",
+      "ccs/llama3.1:8b",
+      "ccs/Qwen/Qwen3.8-27B-FP8",
+      "ccs/Qwen/Qwen3.6-35B-A3B-FP8",
+      "ccs/Qwen/Qwen3.6-35B-A3B-FP8-nothink"
+    ],
+    "base_url": "https://llm.ccs.uky.edu/v1",
+    "access": "OpenAI-compatible Chat Completions. Sign in to Locksmith through a participating institution. The principal investigator must request CCS access before you can create a personal key. No compute allocation is required. The setup guide lists no payment card step.",
+    "sources": {
+      "Access and model status": "https://llm.ccs.uky.edu/",
+      "API usage and limits": "https://llm.ccs.uky.edu/help"
+    },
+    "verified_on": "2026-12-16"
   }
 ]

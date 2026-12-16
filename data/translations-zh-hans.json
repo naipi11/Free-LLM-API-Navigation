@@ -690,18 +690,6 @@
         "Public model catalog": "公开模型目录"
       }
     },
-    "packet-ai": {
-      "name": "packet.ai Token Factory",
-      "offer": "按计费文档，Token Factory 的输入和输出免费至北京时间 2026 年 12 月 16 日 08:00。活动宣传页倒计时显示的时间较晚。到达计费文档所列时间后开始按量计费，钱包余额可能变为负数，且 Token Factory 的使用不受其预算控制约束。",
-      "access": "OpenAI-compatible。注册、验证电话号码，并在控制台中该功能可用的位置创建 Token Factory API key。促销无需支付卡。",
-      "sources": {
-        "Promotion deadline and billing": "促销截止日期与计费",
-        "Card-free promotion": "无需银行卡的促销",
-        "Signup and API setup": "注册与 API 设置",
-        "Current model IDs": "当前模型 ID",
-        "OpenAI-compatible launch notes": "OpenAI-compatible 发布说明"
-      }
-    },
     "bigiverse": {
       "name": "Bigiverse（尼日利亚）",
       "offer": "提供商列出了以 `free/` 为前缀的专用零价路由。访问要求账户至少充值 NGN 100。其他路由按已公布价格计费。",
@@ -845,18 +833,6 @@
       "sources": {
         "Campaign and eligibility": "活动条款及参加资格",
         "Model and API example": "模型和 API 示例"
-      }
-    },
-    "teleai-xing": {
-      "name": "中国电信天翼 AI 星辰（中国）",
-      "offer": "活动提供一次性 10 亿个 Xing4.1-Preview tokens 的资源包券。活动页显示券可领至 2026 年 12 月 15 日 23:59，领完为止。领取后 10 天内核销，可用 0 元兑换资源包。",
-      "access": "兼容 OpenAI API。登录后每个主账号限领一次。通过电脑端星辰 MaaS 控制台的开通管理核销，并创建开通该模型的 API 密钥。",
-      "sources": {
-        "China Telecom offer announcement": "中国电信活动公告",
-        "Coupon claim and terms": "领券入口及条款",
-        "Official campaign page rules": "官方活动页规则",
-        "Chat request and model ID": "对话请求及模型 ID",
-        "OpenAI-compatible base URL": "OpenAI 兼容 API 地址"
       }
     },
     "ilmu-claw": {
@@ -1606,6 +1582,15 @@
         "Eligibility": "使用资格",
         "API setup and models": "API 设置和模型",
         "Usage limits": "用量限制"
+      }
+    },
+    "uky-ccs": {
+      "name": "肯塔基大学 CCS 推理网关（美国）",
+      "offer": "获批研究人员可免费调用 ccs/ 开头的校内模型。无每日请求或 token 配额，按密钥限制请求速率和并发数。服务处于测试期，Azure 项目模型另行计费。",
+      "access": "兼容 OpenAI Chat Completions。通过参与机构账号登录 Locksmith，由项目负责人向 CCS 申请权限，获批后创建个人密钥。无需计算资源配额，接入指南未列出绑卡步骤。",
+      "sources": {
+        "Access and model status": "申请资格和模型状态",
+        "API usage and limits": "API 用法及限制"
       }
     }
   },

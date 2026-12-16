@@ -3,7 +3,7 @@
   "routes": [
     {
       "id": "upstage/solar-mini-4-5-free",
-      "reviewed_on": "2026-12-15",
+      "reviewed_on": "2026-12-16",
       "evidence": [
         "https://ai-gateway.kilo.ai/api/v1/models",
         "https://kilo.ai/terms",
