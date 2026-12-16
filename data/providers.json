@@ -115,14 +115,13 @@
     "id": "siliconflow",
     "name": "SiliconFlow (China)",
     "group": "recurring",
-    "offer": "The China price table lists 10 text or vision routes at zero input and output prices. `THUDM/GLM-Z1-9B-0414` has no listed time limit. `XingChenAGI/Xing4.1-Preview` is free through December 15, 2026, with a paid discount announced for December 16 to 20. `tencent/Hunyuan-MT-7B` and `deepseek-ai/DeepSeek-OCR` are also marked limited-time free.",
+    "offer": "The China price table lists several text or vision routes at zero input and output prices. `THUDM/GLM-Z1-9B-0414` has no listed time limit. `XingChenAGI/Xing4.1-Preview` ended its free period on December 15, 2026; discounted paid pricing applies December 16 to 20. `tencent/Hunyuan-MT-7B` and `deepseek-ai/DeepSeek-OCR` are also marked limited-time free.",
     "models": [
       "THUDM/GLM-Z1-9B-0414",
       "THUDM/GLM-4-9B-0414",
       "Qwen/Qwen3-8B",
       "Qwen/Qwen3.5-4B",
       "Qwen/Qwen2.5-7B-Instruct",
-      "XingChenAGI/Xing4.1-Preview",
       "tencent/Hunyuan-MT-7B",
       "deepseek-ai/DeepSeek-R1-0528-Qwen3-8B"
     ],
@@ -133,7 +132,7 @@
       "Quickstart": "https://docs.siliconflow.com/cn/userguide/quickstart",
       "Xing4.1 campaign dates": "https://www.siliconflow.cn/news/aa52fbe4-3577-4929-8934-b4f3d4981e91"
     },
-    "verified_on": "2026-12-13"
+    "verified_on": "2026-12-17"
   },
   {
     "id": "sambanova",

@@ -61,7 +61,7 @@
     },
     "siliconflow": {
       "name": "SiliconFlow（中国）",
-      "offer": "中国站定价表列出 10 条输入与输出均为零价的文本或视觉线路。`THUDM/GLM-Z1-9B-0414` 未标注截止时间。`XingChenAGI/Xing4.1-Preview` 免费至 2026 年 12 月 15 日，12 月 16 至 20 日转为折扣付费。`tencent/Hunyuan-MT-7B` 和 `deepseek-ai/DeepSeek-OCR` 也标为限时免费。",
+      "offer": "中国站定价表列出多条输入与输出均为零价的文本或视觉线路。`THUDM/GLM-Z1-9B-0414` 未标注截止时间。`XingChenAGI/Xing4.1-Preview` 已于 2026 年 12 月 15 日结束免费，12 月 16 至 20 日按折扣价付费。`tencent/Hunyuan-MT-7B` 和 `deepseek-ai/DeepSeek-OCR` 也标为限时免费。",
       "access": "OpenAI-compatible。注册并创建 API key。",
       "sources": {
         "Model pricing": "模型定价",
