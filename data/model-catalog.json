@@ -55,9 +55,6 @@
         "id": "kilo-auto/free"
       },
       {
-        "id": "meta/muse-ember-1.1:free"
-      },
-      {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
       },
       {
@@ -98,9 +95,6 @@
       },
       {
         "id": "liquid/lfm-3-1.7b:free"
-      },
-      {
-        "id": "meta/muse-ember-1.1:free"
       },
       {
         "id": "nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free"
@@ -157,9 +151,6 @@
   "vercel": {
     "checked_on": "2026-12-16",
     "models": [
-      {
-        "id": "meta/muse-ember-1.1"
-      },
       {
         "id": "nvidia/nemotron-3.5-lightning-free"
       },

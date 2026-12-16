@@ -7,12 +7,11 @@ The [provider directory](../README.md) covers quotas, access requirements, and t
 
 [Official catalog API](https://openrouter.ai/api/v1/models) · [Free routes](https://openrouter.ai/collections/free-models/)
 
-Last successful sync on 2026-12-16 (UTC+08:00). Matching routes: 15.
+Last successful sync on 2026-12-16 (UTC+08:00). Matching routes: 14.
 
 - <img src="../assets/model-icons/gemma.png" width="18" height="18" alt=""> `google/gemma-4-26b-a4b-it:free`
 - <img src="../assets/model-icons/gemma.png" width="18" height="18" alt=""> `google/gemma-4-31b-it:free`
 - <img src="../assets/model-icons/liquid.png" width="18" height="18" alt=""> `liquid/lfm-3-1.7b:free`
-- `meta/muse-ember-1.1:free`
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3-ultra-550b-a55b:free`
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3.5-lightning:free`
@@ -29,10 +28,9 @@ Last successful sync on 2026-12-16 (UTC+08:00). Matching routes: 15.
 
 [Official catalog API](https://ai-gateway.kilo.ai/api/v1/models) · [Free routes](https://kilo.ai/docs/gateway/usage-and-billing)
 
-Last successful sync on 2026-12-16 (UTC+08:00). Matching routes: 11.
+Last successful sync on 2026-12-16 (UTC+08:00). Matching routes: 10.
 
 - <img src="../assets/model-icons/kilo.png" width="18" height="18" alt=""> `kilo-auto/free`
-- `meta/muse-ember-1.1:free`
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3-nano-omni-30b-a3b-reasoning:free`
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3-ultra-550b-a55b:free`
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3.5-lightning:free`
@@ -61,9 +59,8 @@ Last successful sync on 2026-12-16 (UTC+08:00). Matching routes: 7.
 
 [Official catalog API](https://ai-gateway.vercel.sh/v1/models) · [Zero-price promotions](https://vercel.com/ai-gateway/models?features=free)
 
-Last successful sync on 2026-12-16 (UTC+08:00). Matching routes: 8.
+Last successful sync on 2026-12-16 (UTC+08:00). Matching routes: 7.
 
-- `meta/muse-ember-1.1`
 - <img src="../assets/model-icons/nvidia.png" width="18" height="18" alt=""> `nvidia/nemotron-3.5-lightning-free`
 - `quiverai/arrow-2.5`
 - <img src="../assets/model-icons/recursive.png" width="18" height="18" alt=""> `recursive/flint-v1.1`
