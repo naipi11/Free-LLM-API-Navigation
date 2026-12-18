@@ -1981,27 +1981,6 @@
     "verified_on": "2026-12-11"
   },
   {
-    "id": "meta-model-api",
-    "name": "Meta Model API",
-    "group": "promotion",
-    "offer": "Meta offers Muse Ember 1.1 inference at no charge through December 15, 2026 at 11:59 p.m. PST. The published team limits are 150 requests per minute and 3 million tokens per minute. Standard token rates apply after the promotion. Web search grounding is separately priced.",
-    "models": [
-      "muse-ember-1.1"
-    ],
-    "base_url": "https://api.meta.ai/v1",
-    "access": "Register as an eligible adult, add a payment card, and create a Model API key. Meta restricts access by country and territory, including China, Hong Kong, and Macau. Supports the Responses API and OpenAI-compatible clients.",
-    "sources": {
-      "Promotion and limits": "https://dev.meta.ai/docs/pricing-rate-limits",
-      "Model announcement": "https://research.meta.ai/blog/muse-ember-1-1",
-      "API overview": "https://dev.meta.ai/docs/overview",
-      "Account and payment requirements": "https://dev.meta.ai/help/accounts-and-login/sign-up",
-      "Billing setup": "https://dev.meta.ai/help/billing/set-up-billing",
-      "Geographic restrictions": "https://dev.meta.ai/legal/geographic-use-policy"
-    },
-    "verified_on": "2026-12-16",
-    "expires_at": "2026-12-16T00:00:00-08:00"
-  },
-  {
     "id": "vikasit",
     "name": "Vikasit AI (India)",
     "group": "recurring",
@@ -2792,5 +2771,23 @@
       "API usage and limits": "https://llm.ccs.uky.edu/help"
     },
     "verified_on": "2026-12-16"
+  },
+  {
+    "id": "blablador",
+    "name": "BLABLADOR (Helmholtz AI, Germany)",
+    "group": "evaluation",
+    "offer": "Helmholtz Cloud describes BLABLADOR as an experimental evaluation server with free access and no published token restriction. Access requires a Helmholtz ID and an individual Helmholtz Codebase token. The service is for experiments and is not ready for production use.",
+    "models": [
+      "alias-fast",
+      "alias-code"
+    ],
+    "base_url": "https://api.blablador.fz-juelich.de/v1",
+    "access": "OpenAI-compatible REST API. Sign in with a Helmholtz ID, let the account provision automatically, and create an individual Helmholtz Codebase token with read_user scope. The Helmholtz Cloud terms prohibit private or economic use. The service is experimental.",
+    "sources": {
+      "Helmholtz Cloud service card": "https://helmholtz.cloud/services/?serviceID=d7d5c597-a2f6-4bd1-b71e-4d6499d98570",
+      "HIFIS free-use and privacy overview": "https://www.hifis.net/tips/2025/05/05/tip-llm/",
+      "API client and model aliases": "https://pypi.org/project/blablador/"
+    },
+    "verified_on": "2026-12-18"
   }
 ]

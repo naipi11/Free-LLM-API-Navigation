@@ -1123,19 +1123,6 @@
         "Featured models": "精选模型"
       }
     },
-    "meta-model-api": {
-      "name": "Meta Model API",
-      "offer": "Muse Ember 1.1 的模型推理免费至北京时间 2026 年 12 月 16 日 15:59。官方团队限额为每分钟 150 次请求、300 万 token。活动结束后恢复标准 token 费率，网页搜索功能单独计费。",
-      "access": "符合资格的成年人可注册，添加支付卡并创建 Model API 密钥。地区限制包含中国大陆、香港和澳门。支持 Responses API 和兼容 OpenAI 的客户端。",
-      "sources": {
-        "Promotion and limits": "活动时间与限额",
-        "Model announcement": "模型公告",
-        "API overview": "API 概览",
-        "Account and payment requirements": "账号与支付要求",
-        "Billing setup": "账单设置",
-        "Geographic restrictions": "地区限制"
-      }
-    },
     "vikasit": {
       "name": "Vikasit AI（印度）",
       "offer": "Vikasit Nova 每天提供 200 万免费 token，受每账户公平使用限制。官方未公布每日重置时间或活动截止日期。",
@@ -1591,6 +1578,16 @@
       "sources": {
         "Access and model status": "申请资格和模型状态",
         "API usage and limits": "API 用法及限制"
+      }
+    },
+    "blablador": {
+      "name": "BLABLADOR（Helmholtz AI，德国）",
+      "offer": "Helmholtz Cloud 将 BLABLADOR 定义为实验性评估服务器，免费使用且未公布 token 限额。需要 Helmholtz ID 和个人 Helmholtz Codebase token。该服务面向实验，不适合生产使用。",
+      "access": "兼容 OpenAI 的 REST API。使用 Helmholtz ID 登录并自动开通账号，再创建带 read_user 权限的个人 Helmholtz Codebase token。Helmholtz Cloud 条款禁止私人或经济用途。该服务处于实验阶段。",
+      "sources": {
+        "Helmholtz Cloud service card": "Helmholtz Cloud 服务卡",
+        "HIFIS free-use and privacy overview": "HIFIS 免费使用与隐私说明",
+        "API client and model aliases": "API 客户端与模型别名"
       }
     }
   },
