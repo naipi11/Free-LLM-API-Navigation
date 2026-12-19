@@ -1702,7 +1702,7 @@
     "id": "plugsky",
     "name": "Plugsky (United States)",
     "group": "recurring",
-    "offer": "The Free tier includes Plugsky Micro and Lite. The pricing page gives new accounts about 21 requests and 10,400 tokens per rolling five-hour window, with 100 requests and 50,000 tokens per day as reference figures. It lists one concurrent request, 30 requests per minute, and two keys. Official descriptions differ on when any higher allowance begins.",
+    "offer": "The Free tier includes Plugsky Micro and Lite. The pricing page describes about 21 requests and 10,400 tokens per rolling five-hour window, with 100 requests and 50,000 tokens per day as reference figures. It lists one concurrent request, 30 requests per minute, and two keys. The free-key page and pricing page differ on when higher allowances begin, so both figures are retained as published references.",
     "models": [
       "plugsky-micro",
       "plugsky-lite"
@@ -1714,7 +1714,7 @@
       "Free API key setup": "https://plugsky.com/free-api-key",
       "Terms of service": "https://plugsky.com/legal/terms"
     },
-    "verified_on": "2026-12-10"
+    "verified_on": "2026-12-19"
   },
   {
     "id": "langa",
