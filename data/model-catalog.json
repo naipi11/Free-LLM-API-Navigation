@@ -1,6 +1,6 @@
 {
   "bazaarlink": {
-    "checked_on": "2026-12-21",
+    "checked_on": "2026-12-22",
     "models": [
       {
         "id": "auto:free"
@@ -23,7 +23,7 @@
     ]
   },
   "exosai": {
-    "checked_on": "2026-12-21",
+    "checked_on": "2026-12-22",
     "models": [
       {
         "id": "deepseek-v4.1-flash-1214:free"
@@ -40,7 +40,7 @@
     ]
   },
   "kilo": {
-    "checked_on": "2026-12-21",
+    "checked_on": "2026-12-22",
     "models": [
       {
         "id": "kilo-auto/free"
@@ -78,7 +78,7 @@
     ]
   },
   "openrouter": {
-    "checked_on": "2026-12-21",
+    "checked_on": "2026-12-22",
     "models": [
       {
         "id": "google/gemma-4-26b-a4b-it:free"
@@ -128,7 +128,7 @@
     ]
   },
   "requesty": {
-    "checked_on": "2026-12-21",
+    "checked_on": "2026-12-22",
     "models": [
       {
         "id": "google/gemma-4-31b-it"
@@ -145,7 +145,7 @@
     ]
   },
   "vercel": {
-    "checked_on": "2026-12-21",
+    "checked_on": "2026-12-22",
     "models": [
       {
         "id": "nvidia/nemotron-3.5-lightning-free"
@@ -161,14 +161,11 @@
       },
       {
         "id": "stealth/glyph-cluster"
-      },
-      {
-        "id": "subquadratic/subq-savant-1.4"
       }
     ]
   },
   "xkiro": {
-    "checked_on": "2026-12-21",
+    "checked_on": "2026-12-22",
     "models": [
       {
         "id": "cohere/aya-expanse-32b"
