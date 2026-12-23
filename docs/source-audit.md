@@ -238,3 +238,11 @@ The scheduled refresh initially had incomplete Beijing-date snapshots, so one ma
 - [Prime Intellect's official INTELLECT-4 announcement](https://www.primeintellect.ai/blog/intellect-4) links to both paid and free OpenRouter access. [OpenRouter's catalog](https://openrouter.ai/api/v1/models) and the [Kilo catalog](https://ai-gateway.kilo.ai/api/v1/models) report zero input and output prices for the free route. Prime Intellect's own serverless inference page lists paid pricing, so the directory treats the zero-price route as a hosted free-model route through those gateways and does not claim that Prime Intellect's first-party API is free.
 - The new route is text-only and can generate text. It was not added to the StarNav approval manifest because a zero-price catalog entry alone does not prove public forwarding permission or the absence of a paid fallback under the chat policy. The existing Solar Mini approval remains unchanged through its documented December 21 cutoff.
 - No new provider with stronger first-party free-plan evidence was found. No generation request was made.
+
+## December 23, 2026 Review
+
+The scheduled refresh and one manual refresh completed successfully. All seven active feeds carry December 23 dates.
+
+- Removed the expired [JK AI Hub](https://aihub-api.jk.hk/v1/models) promotion after its last free allowance ended on December 21 at 01:11 Beijing time.
+- The automated feeds removed the December 21 Solar Mini snapshot and no longer list the temporary route. The StarNav approval manifest is now empty because its only approved route expired. Kilo's current zero-price catalog entries include `particle-ai/particle-1:free` and `prime-intellect/intellect-4:free`, but the review found no evidence satisfying public forwarding, no paid fallback, and visitor-chat authorization for StarNav. Trial-only NVIDIA routes, automatic routing, tool-only routes and provider terms with forwarding restrictions remain excluded.
+- No new provider with sufficient first-party free-plan evidence was found. No generation request was made.

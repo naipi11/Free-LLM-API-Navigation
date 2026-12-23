@@ -2034,25 +2034,6 @@
     "verified_on": "2026-12-11"
   },
   {
-    "id": "jk-ai-hub",
-    "name": "JK AI Hub (Hong Kong)",
-    "group": "promotion",
-    "offer": "The public catalog gives every account 20 free calls per day on each listed model and 1 request per minute per model. The free allowance ends for `jk-glm-4.7-flash` on December 21, 2026 at 01:07:18 and for `jk-deepseek-v4-flash` at 01:11:14 (UTC+08:00). Once the allowance is used up, additional calls are refused without credits and billed at the catalog price with credits.",
-    "models": [
-      "jk-glm-4.7-flash",
-      "jk-deepseek-v4-flash"
-    ],
-    "base_url": "https://aihub-api.jk.hk/v1",
-    "access": "OpenAI-compatible. Sign up for an API key without a credit card. The provider advertises separate signup credits and does not publish their amount or expiry.",
-    "sources": {
-      "Public model catalog and free limits": "https://aihub-api.jk.hk/v1/models",
-      "Card-free signup and API setup": "https://aihub.jk.hk/",
-      "API documentation": "https://aihub.jk.hk/docs"
-    },
-    "verified_on": "2026-12-14",
-    "expires_at": "2026-12-21T01:11:14+08:00"
-  },
-  {
     "id": "siliconflow-intl",
     "name": "SiliconFlow (International)",
     "group": "evaluation",

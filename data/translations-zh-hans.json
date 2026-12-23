@@ -1155,16 +1155,6 @@
         "China free key limits": "中国站免费密钥限制"
       }
     },
-    "jk-ai-hub": {
-      "name": "JK AI Hub（中国香港）",
-      "offer": "官方模型目录为每个账户的两款示例模型分别提供每天 20 次免费调用，每款模型每分钟最多 1 次。`jk-glm-4.7-flash` 的免费额度于北京时间 2026 年 12 月 21 日 01:07:18 截止，`jk-deepseek-v4-flash` 于同日 01:11:14 截止。额度用完后，无余额的请求会被拒绝，有余额的请求按目录标价扣费。",
-      "access": "兼容 OpenAI。注册即可获取 API 密钥，无需绑定信用卡。平台另有注册赠金，金额和有效期未公开。",
-      "sources": {
-        "Public model catalog and free limits": "公开模型目录与免费限额",
-        "Card-free signup and API setup": "免卡注册与 API 接入",
-        "API documentation": "API 文档"
-      }
-    },
     "siliconflow-intl": {
       "name": "硅基流动（国际站）",
       "offer": "国际站定价常见问题列有 1 美元入门赠金。国际站模型卡另将 `XingChenAGI/Xing4.1-Preview` 的输入、缓存输入和输出均标为零价。国际站公开页面未公布该模型的零价截止日期或入门赠金的有效期。",
