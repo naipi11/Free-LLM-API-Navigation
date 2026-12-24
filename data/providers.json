@@ -156,17 +156,18 @@
     "id": "kilo",
     "name": "Kilo Gateway",
     "group": "recurring",
-    "offer": "The official gateway permits anonymous access to free models, with 200 requests per hour per IP address. Select a specific free model or `kilo-auto/free`.",
+    "offer": "Free models share a request allowance per IP for anonymous callers or per account for signed-in users. The gateway returns HTTP 429 when exhausted. Current documentation gives no fixed hourly count.",
     "models": [
       "kilo-auto/free"
     ],
     "base_url": "https://ai-gateway.kilo.ai/api/v1",
-    "access": "OpenAI-compatible. Follow the official instructions for anonymous access to free models or use an account API key. The public anonymous route returned a complete text response in verification.",
+    "access": "OpenAI-compatible. Use a free model ID anonymously or with a Kilo key. Auto Free may select trial-only NVIDIA endpoints. Avoid sending personal or confidential data.",
     "sources": {
       "Authentication and anonymous limits": "https://kilo.ai/docs/gateway/authentication",
-      "Billing": "https://kilo.ai/docs/gateway/usage-and-billing"
+      "Billing": "https://kilo.ai/docs/gateway/usage-and-billing",
+      "Trial restrictions": "https://kilo.ai/docs/getting-started/using-kilo-for-free"
     },
-    "verified_on": "2026-12-16"
+    "verified_on": "2026-12-24"
   },
   {
     "id": "requesty",
@@ -595,9 +596,10 @@
     "group": "recurring",
     "offer": "The public catalog identifies chat routes with free billing, the free rate group, and explicit zero input and output prices. Account and model rate limits still apply.",
     "models": [
+      "deepseek-v4.1-flash-1017-abliterated-stable:free",
+      "deepseek-v4.1-flash-1214-abliterated:free",
+      "deepseek-v4.1-flash-1214-stable:free",
       "deepseek-v4.1-flash-1214:free",
-      "deepseek-v4.1-flash:free",
-      "glm-5.3-flash:free",
       "grok-4.5:free",
       "grok-4.6:free",
       "grok-4.7:free"
@@ -610,7 +612,7 @@
       "Rate limits": "https://docs.exosai.tech/rate-limits",
       "Public catalog": "https://api.exosai.tech/v1/catalog"
     },
-    "verified_on": "2026-12-16",
+    "verified_on": "2026-12-24",
     "use_live_examples": true
   },
   {

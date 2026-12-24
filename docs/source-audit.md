@@ -246,3 +246,17 @@ The scheduled refresh and one manual refresh completed successfully. All seven a
 - Removed the expired [JK AI Hub](https://aihub-api.jk.hk/v1/models) promotion after its last free allowance ended on December 21 at 01:11 Beijing time.
 - The automated feeds removed the December 21 Solar Mini snapshot and no longer list the temporary route. The StarNav approval manifest is now empty because its only approved route expired. Kilo's current zero-price catalog entries include `particle-ai/particle-1:free` and `prime-intellect/intellect-4:free`, but the review found no evidence satisfying public forwarding, no paid fallback, and visitor-chat authorization for StarNav. Trial-only NVIDIA routes, automatic routing, tool-only routes and provider terms with forwarding restrictions remain excluded.
 - No new provider with sufficient first-party free-plan evidence was found. No generation request was made.
+
+## December 24, 2026 Review
+
+The last scheduled run covered December 23 Beijing time. One [manual refresh](https://github.com/naipi11/Free-LLM-API-Navigation/actions/runs/51483514575) updated all seven feeds.
+
+- [ExosAI](https://api.exosai.tech/v1/catalog) added `deepseek-v4.1-flash-1017-abliterated-stable:free`, `deepseek-v4.1-flash-1214-abliterated:free` and `deepseek-v4.1-flash-1214-stable:free`. All seven included routes passed the free billing, chat and explicit zero input and output price checks. The separate billing and rate guides returned 403. No numeric quota was inferred.
+- [OpenRouter](https://openrouter.ai/api/v1/models) dropped the January 7 expiration metadata for `z-ai/glm-5.3:free` and `~z-ai/glm-latest:free`. Both remain zero-priced with no guaranteed duration.
+- [Kilo authentication](https://kilo.ai/docs/gateway/authentication) and [billing](https://kilo.ai/docs/gateway/usage-and-billing) now describe shared free limits by IP or account without the previous 200 requests per hour figure. The actual capacity change is unknown.
+
+### StarNav visitor chat
+
+The [live Kilo catalog](https://ai-gateway.kilo.ai/api/v1/models) matched the eleven snapshot routes after applying the [Solar cutoff](https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for). Solar still shows zero prices but lacks a verified extension. [Auto Free](https://kilo.ai/docs/getting-started/using-kilo-for-free) can select NVIDIA Super VL. All four NVIDIA routes remain trial-only. [Recursive](https://recursive.com/legal/model-terms) restricts proxy use, including the Flint alias. Toolcall only selects tools. For Liquid, Particle and INTELLECT-4, the [gateway terms](https://kilo.ai/terms) and catalog did not establish both visitor eligibility and exclusion of paid fallback for each route.
+
+Particle accepts images, Super VL accepts images and video, and Nano Omni also accepts audio. The other tracked routes advertise text input only. None lists native file input or audio output. No routes were approved for visitor text, file, image or voice use. No generation requests were made.

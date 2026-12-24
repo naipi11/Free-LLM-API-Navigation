@@ -81,11 +81,12 @@
     },
     "kilo": {
       "name": "Kilo Gateway",
-      "offer": "官方网关允许匿名访问免费模型，每个 IP 地址每小时可请求 200 次。选择指定的免费模型或 `kilo-auto/free`。",
-      "access": "OpenAI-compatible。按照官方说明匿名访问免费模型，或使用账户 API key。验证时，公开匿名路由返回了完整的文本响应。",
+      "offer": "免费模型共用请求额度，匿名访问按 IP 地址计算，登录后按账号计算。额度用尽时网关返回 HTTP 429。当前文档未列出固定的每小时请求次数。",
+      "access": "兼容 OpenAI。可匿名指定免费模型，也可使用 Kilo 密钥。Auto Free 可能选中仅供试用的 NVIDIA 线路，请勿提交个人信息或机密数据。",
       "sources": {
         "Authentication and anonymous limits": "身份验证和匿名限制",
-        "Billing": "计费"
+        "Billing": "计费",
+        "Trial restrictions": "试用限制"
       }
     },
     "requesty": {
@@ -1696,10 +1697,11 @@
       "name": "Kilo Code Auto Free",
       "offer": "Auto Free 是 Kilo 提供的层级，无需配置即可将请求路由到可用的最佳免费模型。提供方可能会记录提示和输出并用于改进其服务，Auto Free 还可能路由到仅供试用的 NVIDIA 免费端点。请勿提交个人或机密数据。",
       "eligibility": "任何拥有 Kilo Code 账户的人都可以使用 Auto Free。",
-      "requirements": "需要账户。匿名网关访问限制为每个 IP 地址每小时 200 次请求。",
+      "requirements": "使用 Kilo Code 应用需要账号。匿名访问网关时，同一 IP 共享免费额度。限流指南未列出固定的每小时请求次数。",
       "official_sources": {
         "Using Kilo for free": "免费使用 Kilo",
-        "Gateway authentication": "网关认证"
+        "Gateway authentication": "网关认证",
+        "Rate limits": "速率限制"
       }
     },
     "elevenlabs-free": {

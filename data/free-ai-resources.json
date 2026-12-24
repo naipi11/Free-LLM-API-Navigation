@@ -175,14 +175,15 @@
     "category": "coding",
     "offer": "Auto Free is a Kilo-provided tier that routes requests to the best available free models with no configuration. Providers may log prompts and outputs and use them to improve their services, and Auto Free may route to NVIDIA free endpoints that are for trial use only. Do not submit personal or confidential data.",
     "eligibility": "Anyone with a Kilo Code account can use Auto Free.",
-    "requirements": "An account is required. Anonymous gateway access is limited to 200 requests per hour per IP address.",
+    "requirements": "Use a Kilo Code account for the app. Anonymous gateway requests share a free allowance per IP. The gateway does not publish a fixed hourly count in its rate-limit guide.",
     "official_sources": {
       "Using Kilo for free": "https://kilo.ai/docs/getting-started/using-kilo-for-free",
-      "Gateway authentication": "https://kilo.ai/docs/gateway/authentication"
+      "Gateway authentication": "https://kilo.ai/docs/gateway/authentication",
+      "Rate limits": "https://kilo.ai/docs/gateway/usage-and-billing"
     },
     "discovery_source": "https://vibefather.ai/free-ai.md",
     "verification_status": "verified",
-    "verified_on": "2026-12-08"
+    "verified_on": "2026-12-24"
   },
   {
     "id": "elevenlabs-free",
