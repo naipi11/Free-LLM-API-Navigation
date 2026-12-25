@@ -260,3 +260,10 @@ The last scheduled run covered December 23 Beijing time. One [manual refresh](ht
 The [live Kilo catalog](https://ai-gateway.kilo.ai/api/v1/models) matched the eleven snapshot routes after applying the [Solar cutoff](https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for). Solar still shows zero prices but lacks a verified extension. [Auto Free](https://kilo.ai/docs/getting-started/using-kilo-for-free) can select NVIDIA Super VL. All four NVIDIA routes remain trial-only. [Recursive](https://recursive.com/legal/model-terms) restricts proxy use, including the Flint alias. Toolcall only selects tools. For Liquid, Particle and INTELLECT-4, the [gateway terms](https://kilo.ai/terms) and catalog did not establish both visitor eligibility and exclusion of paid fallback for each route.
 
 Particle accepts images, Super VL accepts images and video, and Nano Omni also accepts audio. The other tracked routes advertise text input only. None lists native file input or audio output. No routes were approved for visitor text, file, image or voice use. No generation requests were made.
+
+## December 25, 2026 Review
+
+The scheduled refresh did not yet carry December 25 dates when this check started, so one manual refresh was dispatched. It completed successfully and the seven active feed snapshots were updated.
+
+- Added [Inferaft](https://inferaft.com/pricing) as a time-limited promotion. Its official pricing page offers DeepSeek V4.1 Flash without a paid plan or card. The published allowance is 5 million combined tokens per day and 2 million tokens per rolling five-hour window through March 30, 2027. The [API documentation](https://inferaft.com/docs) confirms the OpenAI-compatible base URL `https://inferaft.com/v1` and the `/v1/models` and `/v1/chat/completions` endpoints. Other models are paid. No login or inference request was made.
+- [Kilo](https://ai-gateway.kilo.ai/api/v1/models) continues to list free text routes including Particle-1 and INTELLECT-4. None has verified public-forwarding permission and no-paid-fallback evidence for StarNav. No route was approved. No generation request was made.

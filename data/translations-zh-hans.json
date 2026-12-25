@@ -1580,6 +1580,17 @@
         "HIFIS free-use and privacy overview": "HIFIS 免费使用与隐私说明",
         "API client and model aliases": "API 客户端与模型别名"
       }
+    },
+    "inferaft": {
+      "name": "Inferaft（韩国）",
+      "offer": "Inferaft 无需付费套餐或银行卡即可使用 DeepSeek V4.1 Flash。官方额度为每天 500 万 token 合计，以及每个滚动 5 小时窗口 200 万 token，有效至 2027 年 3 月 30 日。其他模型和高速通道需要付费。",
+      "access": "兼容 OpenAI。登录并创建账户 API key 后调用 /v1/chat/completions。免费预览需要账户，无需银行卡。",
+      "sources": {
+        "Free pricing and limits": "免费定价与限额",
+        "API documentation": "API 文档",
+        "Model page": "模型页面",
+        "Terms": "服务条款"
+      }
     }
   },
   "resources": {

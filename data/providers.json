@@ -2772,5 +2772,24 @@
       "API client and model aliases": "https://pypi.org/project/blablador/"
     },
     "verified_on": "2026-12-18"
+  },
+  {
+    "id": "inferaft",
+    "name": "Inferaft (South Korea)",
+    "group": "promotion",
+    "offer": "Inferaft offers DeepSeek V4.1 Flash without a paid plan or card. The published allowance is 5 million combined input and output tokens per day and 2 million tokens per rolling five-hour window through March 30, 2027. Other models and the speed lane are paid.",
+    "models": [
+      "deepseek-v4.1-flash"
+    ],
+    "base_url": "https://inferaft.com/v1",
+    "access": "OpenAI-compatible. Sign in, create an account API key, and use /v1/chat/completions. The free preview requires an account. No payment card is required.",
+    "sources": {
+      "Free pricing and limits": "https://inferaft.com/pricing",
+      "API documentation": "https://inferaft.com/docs",
+      "Model page": "https://inferaft.com/models/deepseek-v4.1-flash",
+      "Terms": "https://inferaft.com/terms"
+    },
+    "verified_on": "2026-12-25",
+    "expires_at": "2027-03-30T00:00:00Z"
   }
 ]
