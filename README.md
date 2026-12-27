@@ -18,7 +18,7 @@ A global directory of free large language model (LLM) APIs for developers. It co
 
 <!-- provider directory start -->
 
-The directory lists **150 providers**. Each row shows when the offer was last checked against official sources (UTC+08:00).
+The directory lists **151 providers**. Each row shows when the offer was last checked against official sources (UTC+08:00).
 
 ## Ongoing free plans
 
@@ -94,6 +94,7 @@ The directory lists **150 providers**. Each row shows when the offer was last ch
 | [Virginia Tech ARC (United States)](#api-vt-arc) | University funding covers API use for Virginia Tech students, faculty and staff. Each user may have 10 requests per model and 20 across models, including queued requests. | <img src="assets/model-icons/openai.png" width="18" height="18" alt=""> `gpt-oss-120b`, <img src="assets/model-icons/glm.png" width="18" height="18" alt=""> `GLM-5.3` | [Access, models and limits](https://www.docs.arc.vt.edu/ai/011_llm_api_arc_vt_edu.html) · [University portal](https://llm.arc.vt.edu/) | 2026-12-15 |
 | [University of Münster uniGPT (Germany)](#api-muenster-unigpt) | Free for university members. Each API key allows four parallel requests by default. Per-key request limits and rolling budgets are separate from web chat. | <img src="assets/model-icons/qwen.png" width="18" height="18" alt=""> `Qwen3.8-27B` | [Eligibility](https://gpt.uni-muenster.de/docs/faq/) · [API setup and models](https://gpt.uni-muenster.de/docs/api-usage/) · [Usage limits](https://gpt.uni-muenster.de/docs/usage-limits/) | 2026-12-15 |
 | [University of Kentucky CCS AI Inference Gateway (United States)](#api-uky-ccs) | Local ccs/ models are free for approved researchers. There is no daily request or token quota. Per-key rate and concurrency limits apply. The service is in testing. Azure project models are billed separately. | <img src="assets/model-icons/openai.png" width="18" height="18" alt=""> `ccs/gpt-oss:120b`, <img src="assets/model-icons/deepseek.png" width="18" height="18" alt=""> `ccs/deepseek-r1:32b`, `ccs/llama3.1:8b`, <img src="assets/model-icons/qwen.png" width="18" height="18" alt=""> `ccs/Qwen/Qwen3.8-27B-FP8`, <img src="assets/model-icons/qwen.png" width="18" height="18" alt=""> `ccs/Qwen/Qwen3.6-35B-A3B-FP8`, <img src="assets/model-icons/qwen.png" width="18" height="18" alt=""> `ccs/Qwen/Qwen3.6-35B-A3B-FP8-nothink` | [Access and model status](https://llm.ccs.uky.edu/) · [API usage and limits](https://llm.ccs.uky.edu/help) | 2026-12-16 |
+| [Inpherio (United Kingdom)](#api-inpherio) | The free tier is available after email verification and two-factor sign-in, with no card or credit required. Each free model has its own hourly allowance of up to 20 calls, while all free models share 25 calls and 20,000 tokens per day and one concurrent free request. Free traffic can be preempted by paid traffic. The free model list changes dynamically, so gemma4:e4b is an example model ID rather than a permanent guarantee. | `gemma4:e4b` | [Free models and limits](https://inpherio.co.uk/free-models) · [API documentation](https://inpherio.co.uk/developers) · [Free-use terms](https://inpherio.co.uk/terms) | 2026-12-27 |
 
 ## Developer access and trial credits
 
@@ -339,6 +340,7 @@ The directory lists **150 providers**. Each row shows when the offer was last ch
 | <a id="api-uky-ccs"></a>University of Kentucky CCS AI Inference Gateway (United States) | `https://llm.ccs.uky.edu/v1` | OpenAI-compatible Chat Completions. Sign in to Locksmith through a participating institution. The principal investigator must request CCS access before you can create a personal key. No compute allocation is required. The setup guide lists no payment card step. |
 | <a id="api-blablador"></a>BLABLADOR (Helmholtz AI, Germany) | `https://api.blablador.fz-juelich.de/v1` | OpenAI-compatible REST API. Sign in with a Helmholtz ID, let the account provision automatically, and create an individual Helmholtz Codebase token with read_user scope. The Helmholtz Cloud terms prohibit private or economic use. The service is experimental. |
 | <a id="api-inferaft"></a>Inferaft (South Korea) | `https://inferaft.com/v1` | OpenAI-compatible. Sign in, create an account API key, and use /v1/chat/completions. The free preview requires an account. No payment card is required. |
+| <a id="api-inpherio"></a>Inpherio (United Kingdom) | `https://inpherio.co.uk/v1` | OpenAI-compatible. Verify an email, enable 2FA, create an API key and select a model currently marked Free on the provider grid. No card or credit is required. Past free limits are refused without credit and may be billed when credit is available. |
 
 <!-- provider directory end -->
 

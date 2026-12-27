@@ -267,3 +267,10 @@ The scheduled refresh did not yet carry December 25 dates when this check starte
 
 - Added [Inferaft](https://inferaft.com/pricing) as a time-limited promotion. Its official pricing page offers DeepSeek V4.1 Flash without a paid plan or card. The published allowance is 5 million combined tokens per day and 2 million tokens per rolling five-hour window through March 30, 2027. The [API documentation](https://inferaft.com/docs) confirms the OpenAI-compatible base URL `https://inferaft.com/v1` and the `/v1/models` and `/v1/chat/completions` endpoints. Other models are paid. No login or inference request was made.
 - [Kilo](https://ai-gateway.kilo.ai/api/v1/models) continues to list free text routes including Particle-1 and INTELLECT-4. None has verified public-forwarding permission and no-paid-fallback evidence for StarNav. No route was approved. No generation request was made.
+
+## December 27, 2026 Review
+
+The scheduled refresh did not yet carry December 27 dates when this review began, so one manual refresh was dispatched and completed successfully. All seven feed snapshots now carry December 27 dates.
+
+- Added [Inpherio](https://inpherio.co.uk/free-models) as a recurring free tier. The official page requires a verified email and 2FA, states that no card or credit is needed, and publishes up to 20 calls per model per hour plus 25 calls and 20,000 tokens per day across free models. Developer documentation confirms the OpenAI-compatible base URL https://inpherio.co.uk/v1, /v1/models and /v1/chat/completions. The provider can change its free model grid dynamically, so gemma4:e4b is recorded as an example current model and users must recheck the Free marker before calling. Paid traffic may preempt free requests.
+- Kilo continues to list Particle-1 and INTELLECT-4 at zero prices. Their public forwarding permissions and no-paid-fallback status remain unverified for StarNav. No visitor-chat route was approved and no generation request was made.

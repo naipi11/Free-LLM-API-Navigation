@@ -2791,5 +2791,22 @@
     },
     "verified_on": "2026-12-25",
     "expires_at": "2027-03-30T00:00:00Z"
+  },
+  {
+    "id": "inpherio",
+    "name": "Inpherio (United Kingdom)",
+    "group": "recurring",
+    "offer": "The free tier is available after email verification and two-factor sign-in, with no card or credit required. Each free model has its own hourly allowance of up to 20 calls, while all free models share 25 calls and 20,000 tokens per day and one concurrent free request. Free traffic can be preempted by paid traffic. The free model list changes dynamically, so gemma4:e4b is an example model ID rather than a permanent guarantee.",
+    "models": [
+      "gemma4:e4b"
+    ],
+    "base_url": "https://inpherio.co.uk/v1",
+    "access": "OpenAI-compatible. Verify an email, enable 2FA, create an API key and select a model currently marked Free on the provider grid. No card or credit is required. Past free limits are refused without credit and may be billed when credit is available.",
+    "sources": {
+      "Free models and limits": "https://inpherio.co.uk/free-models",
+      "API documentation": "https://inpherio.co.uk/developers",
+      "Free-use terms": "https://inpherio.co.uk/terms"
+    },
+    "verified_on": "2026-12-27"
   }
 ]

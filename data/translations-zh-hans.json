@@ -1591,6 +1591,16 @@
         "Model page": "模型页面",
         "Terms": "服务条款"
       }
+    },
+    "inpherio": {
+      "name": "Inpherio（英国）",
+      "offer": "完成邮箱验证并启用双重验证后可使用免费档，无需银行卡或充值。每个免费模型每小时最多 20 次请求，所有免费模型合计每天 25 次请求和 20,000 token，免费请求同时只能进行 1 次。付费流量可能优先，免费模型列表会动态变化，gemma4:e4b 只是示例模型 ID。",
+      "access": "兼容 OpenAI。验证邮箱、启用双重验证并创建 API key 后，选择服务网格中当前标记为 Free 的模型。无需银行卡或充值。免费额度用尽且没有余额时请求会被拒绝，有余额时可能按价计费。",
+      "sources": {
+        "Free models and limits": "免费模型与限额",
+        "API documentation": "API 文档",
+        "Free-use terms": "免费使用条款"
+      }
     }
   },
   "resources": {
