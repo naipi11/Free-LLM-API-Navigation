@@ -274,3 +274,16 @@ The scheduled refresh did not yet carry December 27 dates when this review began
 
 - Added [Inpherio](https://inpherio.co.uk/free-models) as a recurring free tier. The official page requires a verified email and 2FA, states that no card or credit is needed, and publishes up to 20 calls per model per hour plus 25 calls and 20,000 tokens per day across free models. Developer documentation confirms the OpenAI-compatible base URL https://inpherio.co.uk/v1, /v1/models and /v1/chat/completions. The provider can change its free model grid dynamically, so gemma4:e4b is recorded as an example current model and users must recheck the Free marker before calling. Paid traffic may preempt free requests.
 - Kilo continues to list Particle-1 and INTELLECT-4 at zero prices. Their public forwarding permissions and no-paid-fallback status remain unverified for StarNav. No visitor-chat route was approved and no generation request was made.
+
+## December 28, 2026 Review
+
+The latest scheduled snapshot covered December 27 in Beijing. One [manual refresh](https://github.com/naipi11/Free-LLM-API-Navigation/actions/runs/52203058740) updated all seven feeds. The [ExosAI catalog](https://api.exosai.tech/v1/catalog) added `glm-5.3-flash-abliterated:free` with explicit zero input and output pricing. The provider examples also drop the previously withdrawn `deepseek-v4.1-flash-1214-abliterated:free`.
+
+- The [Inferaft pricing page](https://inferaft.com/pricing) and [API documentation](https://inferaft.com/docs) supersede the December 25 entry. The current Google sign-in campaign for `deepseek-v4.1-flash` covers up to 25,000 workspaces, with 10 million tokens daily, 4 million per five hours and two concurrent requests. It ends January 9 at 08:00 Beijing time. Standard limits resume then. Neither remaining capacity nor the previously reported March deadline was confirmed.
+- Removed the direct [SubQ holiday offer](https://subq.ai/). The [model guide](https://docs.subq.ai/markdown/using-the-api/models.md) now charges for Savant input and output. Snap also charges for input.
+
+### StarNav visitor chat
+
+All 11 tracked [Kilo routes](https://ai-gateway.kilo.ai/api/v1/models) matched the live zero-price selection after applying the [Solar promotion cutoff](https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for). No extension was confirmed. Auto still includes Super VL and the four [NVIDIA endpoints remain trial-only](https://kilo.ai/docs/getting-started/using-kilo-for-free). Both Flint IDs remain subject to [proxy restrictions](https://recursive.com/legal/model-terms). Toolcall only selects tools. [Anonymous access](https://kilo.ai/docs/gateway/authentication) and [billing rules](https://kilo.ai/docs/gateway/usage-and-billing) did not establish both public visitor permission and a guarantee against paid fallback for Liquid, Particle or INTELLECT-4.
+
+Particle accepts images. Super VL accepts images and video. Nano Omni accepts images, video and audio. Other tracked routes list text input only. None advertises native file input. The approval list remains empty. No generation requests were sent.

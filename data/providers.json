@@ -597,9 +597,9 @@
     "offer": "The public catalog identifies chat routes with free billing, the free rate group, and explicit zero input and output prices. Account and model rate limits still apply.",
     "models": [
       "deepseek-v4.1-flash-1017-abliterated-stable:free",
-      "deepseek-v4.1-flash-1214-abliterated:free",
       "deepseek-v4.1-flash-1214-stable:free",
       "deepseek-v4.1-flash-1214:free",
+      "glm-5.3-flash-abliterated:free",
       "grok-4.5:free",
       "grok-4.6:free",
       "grok-4.7:free"
@@ -612,7 +612,7 @@
       "Rate limits": "https://docs.exosai.tech/rate-limits",
       "Public catalog": "https://api.exosai.tech/v1/catalog"
     },
-    "verified_on": "2026-12-24",
+    "verified_on": "2026-12-28",
     "use_live_examples": true
   },
   {
@@ -1640,25 +1640,6 @@
       "Model examples and API": "https://docs.ksyun.com/documents/45814"
     },
     "verified_on": "2026-12-10"
-  },
-  {
-    "id": "subq",
-    "name": "SubQ (United States)",
-    "group": "promotion",
-    "offer": "The holiday promotion covers text and image input, cached input and output for Savant 1.4. No end date is published. Check pricing before use. Default organization limits are 250 requests and 5.5 million tokens per minute with 10 concurrent requests.",
-    "models": [
-      "subq-savant-1.4"
-    ],
-    "base_url": "https://api.subq.ai/v1",
-    "access": "OpenAI-compatible. Register and create an organization API key. The release notes say every organization can call Savant without requesting access. The promotion does not publish card or country eligibility requirements.",
-    "sources": {
-      "Free promotion": "https://subq.ai/",
-      "Model availability": "https://docs.subq.ai/markdown/using-the-api/release-notes.md",
-      "Models and pricing": "https://docs.subq.ai/markdown/using-the-api/models.md",
-      "Generate text": "https://docs.subq.ai/using-the-api/generate-text/",
-      "Rate limits": "https://docs.subq.ai/markdown/using-the-api/rate-limits.md"
-    },
-    "verified_on": "2026-12-15"
   },
   {
     "id": "freeinference",
@@ -2777,20 +2758,20 @@
     "id": "inferaft",
     "name": "Inferaft (South Korea)",
     "group": "promotion",
-    "offer": "Inferaft offers DeepSeek V4.1 Flash without a paid plan or card. The published allowance is 5 million combined input and output tokens per day and 2 million tokens per rolling five-hour window through March 30, 2027. Other models and the speed lane are paid.",
+    "offer": "The first 25,000 workspaces can use up to 10 million DeepSeek V4.1 Flash tokens per day and 4 million in any five hours, subject to capacity. Two requests may run concurrently. Standard limits resume January 9, 2027 at 00:00 UTC.",
     "models": [
       "deepseek-v4.1-flash"
     ],
     "base_url": "https://inferaft.com/v1",
-    "access": "OpenAI-compatible. Sign in, create an account API key, and use /v1/chat/completions. The free preview requires an account. No payment card is required.",
+    "access": "OpenAI-compatible. Sign in with Google and create a key. No card is required for the promotion. Use the standard deepseek-v4.1-flash route. The speed lane is paid and paid requests have priority.",
     "sources": {
       "Free pricing and limits": "https://inferaft.com/pricing",
       "API documentation": "https://inferaft.com/docs",
       "Model page": "https://inferaft.com/models/deepseek-v4.1-flash",
       "Terms": "https://inferaft.com/terms"
     },
-    "verified_on": "2026-12-25",
-    "expires_at": "2027-03-30T00:00:00Z"
+    "verified_on": "2026-12-28",
+    "expires_at": "2027-01-09T00:00:00Z"
   },
   {
     "id": "inpherio",

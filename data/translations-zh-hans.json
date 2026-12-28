@@ -922,18 +922,6 @@
         "Model examples and API": "模型示例及 API"
       }
     },
-    "subq": {
-      "name": "SubQ（美国）",
-      "offer": "节日限免覆盖 Savant 1.4 的文本、图片、缓存输入及输出。官方尚未公布截止时间，使用前请核对价格。组织默认每分钟 250 次请求、550 万 token，最多并发 10 次。",
-      "access": "兼容 OpenAI。注册后创建组织 API key。更新日志称任何组织均可调用 Savant，无需另行申请。活动未公布绑卡或开放地区要求。",
-      "sources": {
-        "Free promotion": "限时免费活动",
-        "Model availability": "模型可用性",
-        "Models and pricing": "模型与定价",
-        "Generate text": "文本生成",
-        "Rate limits": "速率限制"
-      }
-    },
     "freeinference": {
       "name": "哈佛大学工程与应用科学学院 FreeInference（美国）",
       "offer": "项目提供三个免费聊天模型。每日额度按使用情况和系统负载调整，于 00:00 UTC 重置。额度用完后请求返回 HTTP 429。项目未公布固定 token 额度或结束日期。",
@@ -1583,8 +1571,8 @@
     },
     "inferaft": {
       "name": "Inferaft（韩国）",
-      "offer": "Inferaft 无需付费套餐或银行卡即可使用 DeepSeek V4.1 Flash。官方额度为每天 500 万 token 合计，以及每个滚动 5 小时窗口 200 万 token，有效至 2027 年 3 月 30 日。其他模型和高速通道需要付费。",
-      "access": "兼容 OpenAI。登录并创建账户 API key 后调用 /v1/chat/completions。免费预览需要账户，无需银行卡。",
+      "offer": "限前 25,000 个工作区，视可用容量而定。DeepSeek V4.1 Flash 每天最多 1,000 万 token，任意 5 小时最多 400 万 token，最多同时发起 2 个请求。北京时间 2027 年 1 月 9 日 08:00 恢复常规限额。",
+      "access": "兼容 OpenAI。用 Google 登录后创建密钥，活动无需绑卡。请选择标准线路 deepseek-v4.1-flash。高速线路收费，付费请求优先。",
       "sources": {
         "Free pricing and limits": "免费定价与限额",
         "API documentation": "API 文档",
