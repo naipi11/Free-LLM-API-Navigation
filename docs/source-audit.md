@@ -287,3 +287,11 @@ The latest scheduled snapshot covered December 27 in Beijing. One [manual refres
 All 11 tracked [Kilo routes](https://ai-gateway.kilo.ai/api/v1/models) matched the live zero-price selection after applying the [Solar promotion cutoff](https://blog.kilo.ai/p/solar-mini-45-is-free-in-kilo-for). No extension was confirmed. Auto still includes Super VL and the four [NVIDIA endpoints remain trial-only](https://kilo.ai/docs/getting-started/using-kilo-for-free). Both Flint IDs remain subject to [proxy restrictions](https://recursive.com/legal/model-terms). Toolcall only selects tools. [Anonymous access](https://kilo.ai/docs/gateway/authentication) and [billing rules](https://kilo.ai/docs/gateway/usage-and-billing) did not establish both public visitor permission and a guarantee against paid fallback for Liquid, Particle or INTELLECT-4.
 
 Particle accepts images. Super VL accepts images and video. Nano Omni accepts images, video and audio. Other tracked routes list text input only. None advertises native file input. The approval list remains empty. No generation requests were sent.
+
+## December 29, 2026 Review
+
+The scheduled refresh covered December 29 in Beijing. The seven feed snapshots are current and the live catalogs were rechecked.
+
+- [ExosAI](https://api.exosai.tech/v1/catalog) added `glm-5.3-flash-abliterated:free` with explicit zero input and output prices. The model remains a catalog route, while the directory does not infer any broader free access beyond ExosAI's published account and model limits.
+- Kilo removed `nvidia/nemotron-3-ultra-550b-a55b:free` from its current free catalog. The route remains present in OpenRouter's directory, but it is no longer part of Kilo's tracked list. The remaining NVIDIA routes and Auto Free restrictions are unchanged.
+- No new provider with sufficient first-party free-plan evidence was found. Mistral's free account does not include API access, Hugging Face does not publish a free monthly inference allowance, and Together requires a paid balance. No generation request was made.
