@@ -334,8 +334,8 @@
     },
     "exosai": {
       "name": "ExosAI",
-      "offer": "公开目录标记的聊天路线使用 free 计费组，并明确列出零输入和零输出价格。当前免费路线包括 GLM-5.3 Flash Abliterated。账户、密钥和模型限额仍适用。",
-      "access": "兼容 OpenAI。注册并创建 API 密钥。免费路由无需充值，但账户、密钥和模型速率限制仍然适用。",
+      "offer": "The public catalog marks chat routes as free and explicitly lists zero input and output prices. Current examples include GPT-6.3 Astra, DeepSeek V4.1 Flash stable routes and GLM-5.3 Flash Abliterated. Account, key and model limits apply.",
+      "access": "OpenAI-compatible. Sign up and create an API key, then use the free routes. ExosAI account, key and model limits apply.",
       "sources": {
         "Pricing": "定价",
         "Free billing": "免费计费",

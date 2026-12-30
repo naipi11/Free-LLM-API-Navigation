@@ -295,3 +295,11 @@ The scheduled refresh covered December 29 in Beijing. The seven feed snapshots a
 - [ExosAI](https://api.exosai.tech/v1/catalog) added `glm-5.3-flash-abliterated:free` with explicit zero input and output prices. The model remains a catalog route, while the directory does not infer any broader free access beyond ExosAI's published account and model limits.
 - Kilo removed `nvidia/nemotron-3-ultra-550b-a55b:free` from its current free catalog. The route remains present in OpenRouter's directory, but it is no longer part of Kilo's tracked list. The remaining NVIDIA routes and Auto Free restrictions are unchanged.
 - No new provider with sufficient first-party free-plan evidence was found. Mistral's free account does not include API access, Hugging Face does not publish a free monthly inference allowance, and Together requires a paid balance. No generation request was made.
+
+## December 30, 2026 Review
+
+The scheduled refresh initially lacked December 30 Beijing-date snapshots, so one manual refresh was dispatched and completed successfully. All seven feeds now carry December 30 dates.
+
+- [ExosAI](https://api.exosai.tech/v1/catalog) added GPT-6.3 Astra as a free route. Its official catalog lists chat and image capability, 1.05M context, 20 RPM, zero input and output prices and no minimum balance. The catalog describes usage as Free Credits and provides the model-specific rate limit. No inference request was made.
+- Kilo removed the NVIDIA Nemotron Ultra free route from its catalog. Auto Free still can select a trial-only NVIDIA route. StarNav approval remains empty because no current route has complete public-forwarding and no-paid-fallback evidence.
+- No additional provider with sufficient official free-plan evidence was found. The English and Chinese sites were rebuilt from the same reviewed data.

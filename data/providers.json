@@ -600,6 +600,7 @@
       "deepseek-v4.1-flash-1214-stable:free",
       "deepseek-v4.1-flash-1214:free",
       "glm-5.3-flash-abliterated:free",
+      "gpt-6.3-astra:free",
       "grok-4.5:free",
       "grok-4.6:free",
       "grok-4.7:free"
@@ -612,7 +613,7 @@
       "Rate limits": "https://docs.exosai.tech/rate-limits",
       "Public catalog": "https://api.exosai.tech/v1/catalog"
     },
-    "verified_on": "2026-12-29",
+    "verified_on": "2026-12-30",
     "use_live_examples": true
   },
   {
