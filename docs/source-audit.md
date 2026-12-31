@@ -303,3 +303,12 @@ The scheduled refresh initially lacked December 30 Beijing-date snapshots, so on
 - [ExosAI](https://api.exosai.tech/v1/catalog) added GPT-6.3 Astra as a free route. Its official catalog lists chat and image capability, 1.05M context, 20 RPM, zero input and output prices and no minimum balance. The catalog describes usage as Free Credits and provides the model-specific rate limit. No inference request was made.
 - Kilo removed the NVIDIA Nemotron Ultra free route from its catalog. Auto Free still can select a trial-only NVIDIA route. StarNav approval remains empty because no current route has complete public-forwarding and no-paid-fallback evidence.
 - No additional provider with sufficient official free-plan evidence was found. The English and Chinese sites were rebuilt from the same reviewed data.
+
+## December 31, 2026 Review
+
+The scheduled refresh initially lacked December 31 Beijing-date snapshots, so one manual refresh was dispatched and completed successfully. All seven feeds now carry December 31 dates.
+
+- ExosAI added five free chat routes in its official catalog. They are DeepSeek V4.1 Flash 1214, GLM-5.3 Flash, Hy4 Flash, Kimi K2.6 and MiniMax M3. Each route is marked free, chat-capable and explicitly zero-priced for input and output. Each has a six RPM model limit and shared provider capacity.
+- Kilo removed its ScaleDown Toolcall route from the current free snapshot. StarNav approval remains empty. Auto Free can still select a trial-only NVIDIA route, and the remaining provider terms do not establish public visitor forwarding with no paid fallback.
+- No new provider with stronger first-party evidence was found. The English and Chinese sites were rebuilt from the reviewed catalog, and no generation request was made.
+

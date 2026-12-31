@@ -599,6 +599,11 @@
       "deepseek-v4.1-flash-1017-abliterated-stable:free",
       "deepseek-v4.1-flash-1214-stable:free",
       "deepseek-v4.1-flash-1214:free",
+      "exosai/deepseek-v4.1-flash-1214:free",
+      "exosai/glm-5.3-flash:free",
+      "exosai/hy4-flash:free",
+      "exosai/kimi-k2.6:free",
+      "exosai/minimax-m3:free",
       "glm-5.3-flash-abliterated:free",
       "gpt-6.3-astra:free",
       "grok-4.5:free",
@@ -613,7 +618,7 @@
       "Rate limits": "https://docs.exosai.tech/rate-limits",
       "Public catalog": "https://api.exosai.tech/v1/catalog"
     },
-    "verified_on": "2026-12-30",
+    "verified_on": "2026-12-31",
     "use_live_examples": true
   },
   {
