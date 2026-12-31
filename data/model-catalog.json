@@ -1,6 +1,6 @@
 {
   "bazaarlink": {
-    "checked_on": "2026-12-31",
+    "checked_on": "2027-01-01",
     "models": [
       {
         "id": "auto:free"
@@ -23,8 +23,11 @@
     ]
   },
   "exosai": {
-    "checked_on": "2026-12-31",
+    "checked_on": "2027-01-01",
     "models": [
+      {
+        "id": "claude-sonnet-5.6:free"
+      },
       {
         "id": "deepseek-v4.1-flash-1017-abliterated-stable:free"
       },
@@ -50,9 +53,6 @@
         "id": "exosai/minimax-m3:free"
       },
       {
-        "id": "glm-5.3-flash-abliterated:free"
-      },
-      {
         "id": "gpt-6.3-astra:free"
       },
       {
@@ -63,11 +63,14 @@
       },
       {
         "id": "grok-4.7:free"
+      },
+      {
+        "id": "qwen/qwen4-35b-a3b-cyber:free"
       }
     ]
   },
   "kilo": {
-    "checked_on": "2026-12-31",
+    "checked_on": "2027-01-01",
     "models": [
       {
         "id": "kilo-auto/free"
@@ -102,7 +105,7 @@
     ]
   },
   "openrouter": {
-    "checked_on": "2026-12-31",
+    "checked_on": "2027-01-01",
     "models": [
       {
         "id": "google/gemma-4-26b-a4b-it:free"
@@ -152,7 +155,7 @@
     ]
   },
   "requesty": {
-    "checked_on": "2026-12-31",
+    "checked_on": "2027-01-01",
     "models": [
       {
         "id": "google/gemma-4-31b-it"
@@ -169,7 +172,7 @@
     ]
   },
   "vercel": {
-    "checked_on": "2026-12-31",
+    "checked_on": "2027-01-01",
     "models": [
       {
         "id": "nvidia/nemotron-3.5-lightning-free"
@@ -186,7 +189,7 @@
     ]
   },
   "xkiro": {
-    "checked_on": "2026-12-31",
+    "checked_on": "2027-01-01",
     "models": [
       {
         "id": "cohere/aya-expanse-32b"
