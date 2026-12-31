@@ -312,3 +312,9 @@ The scheduled refresh initially lacked December 31 Beijing-date snapshots, so on
 - Kilo removed its ScaleDown Toolcall route from the current free snapshot. StarNav approval remains empty. Auto Free can still select a trial-only NVIDIA route, and the remaining provider terms do not establish public visitor forwarding with no paid fallback.
 - No new provider with stronger first-party evidence was found. The English and Chinese sites were rebuilt from the reviewed catalog, and no generation request was made.
 
+## January 1, 2027 Review
+
+The scheduled refresh had not yet produced January 1 Beijing-date snapshots, so one manual refresh completed successfully. All seven feeds now carry January 1 dates.
+
+- ExosAI added Claude Sonnet 5.6 and Qwen4 35B A3B Cyber to its zero-price catalog. The official catalog says Sonnet requires cumulative top-ups of USD 1 or USD 5 for its daily allowance, and Qwen Cyber requires a confirmed top-up of at least USD 1. Both were excluded from the free provider pool because payment is required to unlock the offer.
+- Kilo still has no route satisfying the public StarNav visitor-chat policy. No generation request was made.

@@ -594,7 +594,7 @@
     "id": "exosai",
     "name": "ExosAI",
     "group": "recurring",
-    "offer": "The public catalog identifies chat routes with free billing, the free rate group, and explicit zero input and output prices. Account and model rate limits still apply.",
+    "offer": "The public catalog identifies chat routes with free billing, the free rate group and explicit zero input and output prices. Routes that require cumulative top-ups are excluded from this free directory. Current eligible examples include DeepSeek V4.1 Flash, GLM-5.3 Flash, Hy4 Flash, Kimi K2.6, MiniMax M3 and GPT-6.3 Astra. Account, key and model limits apply.",
     "models": [
       "deepseek-v4.1-flash-1017-abliterated-stable:free",
       "deepseek-v4.1-flash-1214-stable:free",
