@@ -322,3 +322,10 @@ The scheduled refresh had not yet produced January 1 Beijing-date snapshots, so 
 ## January 1, 2027 Expiration Review
 
 Removed three promotion entries after their published December 31 claim deadlines: Tencent Cloud TokenHub, Qiniu Cloud Conatus and SCNet Supercomputing Internet MaaS. Existing accounts may have separate token expiration dates, but the public new-user campaigns are no longer active. No new community submissions were open during this check, and no generation request was made.
+
+## January 2, 2027 Review
+
+The scheduled refresh had not yet produced January 2 Beijing-date snapshots, so one manual refresh completed successfully. All seven feeds now carry January 2 dates.
+
+- ExosAI added many zero-price routes, but the official catalog marks them as Free+ or Free-Pro and requires cumulative top-ups, usually USD 1 or USD 5, before the allowance unlocks. Those routes were excluded from the free provider pool. This includes Claude Opus 5.6, Claude Sonnet 5.6, the Gemini preview family, GLM-5.4, Kimi K3.2 Flash and Qwen4 Max.
+- The free directory keeps only ExosAI routes whose official catalog does not require a minimum top-up. No new Kilo route met the StarNav visitor-chat policy. No generation request was made.
