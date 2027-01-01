@@ -318,3 +318,7 @@ The scheduled refresh had not yet produced January 1 Beijing-date snapshots, so 
 
 - ExosAI added Claude Sonnet 5.6 and Qwen4 35B A3B Cyber to its zero-price catalog. The official catalog says Sonnet requires cumulative top-ups of USD 1 or USD 5 for its daily allowance, and Qwen Cyber requires a confirmed top-up of at least USD 1. Both were excluded from the free provider pool because payment is required to unlock the offer.
 - Kilo still has no route satisfying the public StarNav visitor-chat policy. No generation request was made.
+
+## January 1, 2027 Expiration Review
+
+Removed three promotion entries after their published December 31 claim deadlines: Tencent Cloud TokenHub, Qiniu Cloud Conatus and SCNet Supercomputing Internet MaaS. Existing accounts may have separate token expiration dates, but the public new-user campaigns are no longer active. No new community submissions were open during this check, and no generation request was made.

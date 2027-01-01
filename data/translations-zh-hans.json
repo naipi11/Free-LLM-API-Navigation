@@ -239,15 +239,6 @@
         "Quickstart": "快速入门"
       }
     },
-    "tencent-tokenhub": {
-      "name": "Tencent Cloud TokenHub",
-      "offer": "官方文档列出语言模型和多模态模型可获得 1 million 个免费 tokens，有效期一年。请在主账户中确认实际模型额度。如果后付费保持关闭，额度用尽后服务会停止。新用户可在 2026-12-31 前领取当前优惠。已发放的 credits 有各自的到期日期。",
-      "access": "OpenAI-compatible。激活 TokenHub，创建 API key，并查看当前模型和剩余 credits。",
-      "sources": {
-        "New-user offer": "新用户优惠",
-        "API and models": "API 和模型"
-      }
-    },
     "baidu-aistudio": {
       "name": "Baidu PaddlePaddle AI Studio",
       "offer": "每位开发者可获得 1 million 个免费 tokens。不同模型按不同速率从额度中扣减。额度用尽后，可按平台条款购买更多 tokens。",
@@ -827,15 +818,6 @@
         "Getting started": "快速开始"
       }
     },
-    "qiniu-conatus": {
-      "name": "七牛云 Conatus（中国）",
-      "offer": "实名认证账户每天免费获得 1 亿 tokens，活动持续至北京时间 2026 年 12 月 31 日 23:59。单笔到账充值超过 100 元可将每日额度提高至 10 亿 tokens。额度每日零点重置，用完或活动结束后停止调用。",
-      "access": "兼容 OpenAI API。登录并完成实名认证后使用七牛云 AI API 密钥。基础实名认证额度无需充值。",
-      "sources": {
-        "Campaign and eligibility": "活动条款及参加资格",
-        "Model and API example": "模型和 API 示例"
-      }
-    },
     "ilmu-claw": {
       "name": "YTL AI Labs ILMU Claw（马来西亚）",
       "offer": "Claw Free 提供一次性 token 额度，领取后 30 天到期。官方当前未公布赠送总量，名额有限。较大模型消耗额度的速度为 ILMU Nemo Nano 的 3 倍。",
@@ -1405,18 +1387,6 @@
         "India terms and region limits": "印度站条款和地区限制",
         "Public model catalog": "公开模型目录",
         "OpenAI SDK setup": "OpenAI SDK 接入"
-      }
-    },
-    "scnet-maas": {
-      "name": "国家超算互联网 MaaS（中国）",
-      "offer": "MaaS 活动向新注册账号赠送 1,000 万 token，目前活动页列出的模型为 GLM-5.3-Flash。每个账号限领一次，数量有限。领取截止于北京时间 2026 年 12 月 31 日 23:59，额度到账后 30 天有效，实际发放模型可能随供应变化。超出适用额度后按量从账户现金余额扣费。",
-      "access": "兼容 OpenAI。注册、完成实名认证后，在 MaaS 活动页领取。免费赠送条款未列购买或绑卡要求。创建通用模型 API 密钥，并在控制台确认实际到账的模型及余额。",
-      "sources": {
-        "New-user grant and claim deadline": "新客赠送额度和领取截止日期",
-        "Credit usage and billing after exhaustion": "额度抵扣和用尽后的计费",
-        "Model ID": "模型 ID",
-        "API setup and endpoint": "API 接入与地址",
-        "Identity verification": "实名认证"
       }
     },
     "modelbest": {
