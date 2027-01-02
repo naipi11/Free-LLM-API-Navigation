@@ -82,7 +82,7 @@ Last successful sync on 2027-01-02 (UTC+08:00). Matching routes: 4.
 
 [Official catalog API](https://api.xkiro.com/v1/models) · [Free-tier pricing](https://docs.xkiro.com/models/pricing/)
 
-Last successful sync on 2027-01-02 (UTC+08:00). Matching routes: 42.
+Last successful sync on 2027-01-02 (UTC+08:00). Matching routes: 44.
 
 - <img src="../assets/model-icons/cohere.png" width="18" height="18" alt=""> `cohere/aya-expanse-32b`
 - <img src="../assets/model-icons/cohere.png" width="18" height="18" alt=""> `cohere/aya-vision-32b`
@@ -126,18 +126,17 @@ Last successful sync on 2027-01-02 (UTC+08:00). Matching routes: 42.
 - `stealth/crux-alpha:free`
 - `stealth/glyph-cluster:free`
 - `stealth/iceman:free`
+- <img src="../assets/model-icons/grok.png" width="18" height="18" alt=""> `x-ai/grok-4.5`
+- <img src="../assets/model-icons/grok.png" width="18" height="18" alt=""> `x-ai/grok-4.7`
 
 ## <img src="../assets/provider-icons/exosai.png" width="18" height="18" alt=""> ExosAI
 
 [Official catalog API](https://api.exosai.tech/v1/catalog) · [Free billing](https://docs.exosai.tech/credits-and-billing)
 
-Last successful sync on 2027-01-02 (UTC+08:00). Matching routes: 27.
+Last successful sync on 2027-01-02 (UTC+08:00). Matching routes: 25.
 
-- <img src="../assets/model-icons/claude.png" width="18" height="18" alt=""> `claude-opus-5.6:free`
-- <img src="../assets/model-icons/claude.png" width="18" height="18" alt=""> `claude-sonnet-5.6:free`
 - <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `deepseek-v4.1-flash-1214:free`
 - <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `deepseek-v4.1-flash-1214:stable`
-- <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `exosai/deepseek-v4.1-flash-1214-abliterated:free`
 - <img src="../assets/model-icons/deepseek.png" width="18" height="18" alt=""> `exosai/deepseek-v4.1-flash-1214:free`
 - <img src="../assets/model-icons/gemini.png" width="18" height="18" alt=""> `exosai/gemini-3-flash-preview:free`
 - <img src="../assets/model-icons/gemini.png" width="18" height="18" alt=""> `exosai/gemini-3.1-flash-lite-preview:free`
@@ -152,6 +151,7 @@ Last successful sync on 2027-01-02 (UTC+08:00). Matching routes: 27.
 - <img src="../assets/model-icons/gemini.png" width="18" height="18" alt=""> `exosai/gemini-4-neon:free`
 - <img src="../assets/model-icons/gemini.png" width="18" height="18" alt=""> `exosai/gemini-flash-lite:free`
 - <img src="../assets/model-icons/glm.png" width="18" height="18" alt=""> `exosai/glm-5.4:free`
+- <img src="../assets/model-icons/openai.png" width="18" height="18" alt=""> `exosai/gpt-6.3-astra:free`
 - <img src="../assets/model-icons/kimi.png" width="18" height="18" alt=""> `exosai/kimi-k3.2-flash:free`
 - <img src="../assets/model-icons/qwen.png" width="18" height="18" alt=""> `exosai/qwen4-35b-a3b-uncensored:free`
 - <img src="../assets/model-icons/qwen.png" width="18" height="18" alt=""> `exosai/qwen4-max:free`
