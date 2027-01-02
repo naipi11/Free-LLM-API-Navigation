@@ -325,7 +325,7 @@
     },
     "exosai": {
       "name": "ExosAI",
-      "offer": "公开目录标记的聊天路线使用 free 计费组，并明确列出零输入和零输出价格。需要累计充值才能解锁的路线不计入免费目录。当前可收录示例包括 DeepSeek V4.1 Flash 和 GPT-6.2 Sol。账户、密钥和模型限额仍适用。",
+      "offer": "公开目录标记的聊天路线使用 free 计费组，并明确列出零输入和零输出价格。需要累计充值才能解锁的路线全部排除。当前仅保留官方未公布最低充值要求的路线。账户、密钥和模型限额仍适用。",
       "access": "OpenAI-compatible. Sign up and create an API key, then use the free routes. ExosAI account, key and model limits apply, and free routes have shared provider capacity.",
       "sources": {
         "Pricing": "定价",

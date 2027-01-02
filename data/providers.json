@@ -575,12 +575,11 @@
     "id": "exosai",
     "name": "ExosAI",
     "group": "recurring",
-    "offer": "The public catalog identifies chat routes with free billing and explicit zero input and output prices. Routes that require cumulative top-ups are excluded from this free directory. Current eligible examples include DeepSeek V4.1 Flash and GPT-6.2 Sol. Account, key and model limits apply.",
+    "offer": "The public catalog identifies chat routes with free billing and explicit zero input and output prices. Routes that require cumulative top-ups are excluded. Current eligible examples are limited to routes without a published minimum top-up. Account, key and model limits apply.",
     "models": [
       "deepseek-v4.1-flash-1017-abliterated-stable:free",
       "deepseek-v4.1-flash-1214-stable:free",
       "deepseek-v4.1-flash-1214:free",
-      "exosai/deepseek-v4.1-flash-1214:free",
       "exosai/glm-5.3-flash:free",
       "exosai/hy4-flash:free",
       "exosai/kimi-k2.6:free",
@@ -599,7 +598,7 @@
       "Rate limits": "https://docs.exosai.tech/rate-limits",
       "Public catalog": "https://api.exosai.tech/v1/catalog"
     },
-    "verified_on": "2026-12-31",
+    "verified_on": "2027-01-02",
     "use_live_examples": true
   },
   {
